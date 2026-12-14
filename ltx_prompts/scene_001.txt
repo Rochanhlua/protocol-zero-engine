@@ -1,0 +1,25 @@
+=== SCENE 001: Aegis Tower Exterior ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. High-angle extreme wide shot tilting down through torrential rain against the monolithic black glass façade of Aegis Tower, emergency strobe lights bathing wet alleys in pulsing crimson hues. Klaxons reverberate through the concrete corridor below as rain whips violently across puddles reflecting warning beacons. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle dynamic tracking shot framing a reinforced industrial emergency exit door. The heavy pressure-lock door bursts open with a metallic crash; @Kael emerges supporting an injured, limping @Nyx, clutching a ruggedized hardware security module tucked against his chest harness. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium two-shot tracking backward with Kael and Nyx as they stumble through sheets of rain. @Nyx clutches a bleeding graze on her shoulder, grimacing against the cold water, while @Kael sweeps his gaze across the alley toward an idling black transport van. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Tight macro close-up on the stolen hardware security module secured to Kael's utility rig. Water cascades over the sealed translucent casing, where miniature status LEDs flicker amber and cyan beneath cryptographic hash indicators. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low tracking shot following splashing tactical boots as corporate spotlight beams sweep across the asphalt. High-intensity automated security spotlights sweep the alley walls from above, barely missing the pair as distant automated gunfire rattles inside the stairwell. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide over-the-shoulder shot rushing toward the matte-black getaway van parked beneath a rusted fire escape. @Kael hauls @Nyx toward the van's rear double doors, slamming his fist onto the manual release catch as exhaust steam billows into the downpour. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (pained and urgent): "Don't stop... Aegis tactical is already flooding the lower perimeter."
+• Kael (steady and focused): "Van's thirty meters out. Stay on your feet, Nyx."
+• Nyx (strained and breathless): "The payload... did the root key extraction hold?"
+• Kael (determined): "Key's intact. Move!"

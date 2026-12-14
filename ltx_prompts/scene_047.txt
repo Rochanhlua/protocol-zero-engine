@@ -1,0 +1,23 @@
+=== SCENE 047: Underground Parking Garage ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Interior wide shot of the van's cargo bay as Nyx tumbles inside across the metal flooring. @Nyx hits the deck hard, stifling a sharp gasp of pain as blood begins soaking through the tactical wrap on her shoulder.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up shot of Kael's hands violently shifting the heavy gear lever into drive while checking the rearview mirrors. Sparks fly from the rear bumper as enemy rounds rake across the body panels, puncturing the taillight housing.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium-wide exterior shot of the van executing a rapid 180-degree turn under heavy suppressive fire. The vehicle tears rubber across the oil-slicked concrete, dodging concrete support pillars as security guards close in.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Internal medium shot focusing on Nyx pressing her palm hard against her bleeding shoulder wound. @Nyx grits her teeth against the agony, using her free hand to slam the heavy sliding door shut until the locking mechanism engages.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle tracking shot of the van as it accelerates down the interior lane toward the exit ramp. The engine roars to maximum RPM, kicking up a spray of water and exhaust fumes as it charges the final security gate.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Kael's face, illuminated by the flashing red security strobes reflecting off the dashboard. @Kael grips the steering wheel with white knuckles, locking his eyes on the ramp leading up to the street level.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (strained, pained): "Ah—damn it, got me. I'm in, seal the door!"
+• Kael (urgent, resolute): "Hang on, holding pressure. We're breaking out now!"

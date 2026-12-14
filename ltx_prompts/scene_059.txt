@@ -1,0 +1,24 @@
+=== SCENE 059: Safehouse Warehouse ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the dimly lit warehouse interior, shadows stretching across concrete floors as rain patters on the corrugated roof. @Kael stands by the central workbench, staring down at the glowing terminal screen reflecting off his glasses.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael's face, jaw set in deep contemplation as he reviews the final parameters of the exploit script. He hesitates for a fraction of a second, his finger hovering over the mouse before clicking to open a secondary terminal window.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium two-shot of Kael and Nyx standing together by the workbench, lit by the amber glow of a single desk lamp. @Nyx rests her good hand against the edge of the table, turning her head to study @Kael's serious expression.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder view of the monitor displaying a command-line interface with the root authority access toggles. A cursor blinks next to a prompt asking whether to seize or destroy the global encryption master keys.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Nyx as she looks intently at the screen, her tone unyielding and entirely practical. She nods slowly in agreement, emphasizing the gravity of their irreversible choice.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Kael pressing a final key sequence to lock in the destructive payload, sealing their course of action. He pulls the USB drive containing the exploit from the terminal and slips it securely into his jacket pocket.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (inquisitive, serious): "Have you decided what we do once we have root access? We could reroute the master keys. Control the entire infrastructure ourselves."
+• Kael (resolute, firm): "No. If we seize the root authority, we just become Vance. Power like that corrupts absolute. We don't steal the keys... we burn them."
+• Nyx (approving, strong): "Permanent revocation. Total system wipe. I like it. Let's make sure Aegis never breathes again."

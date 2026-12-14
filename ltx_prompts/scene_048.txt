@@ -1,0 +1,23 @@
+=== SCENE 048: Aegis Tower Exit Ramp ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle exterior tracking shot of the van's front bumper smashing through the reinforced security arm barrier. The metal arm shatters into a dozen pieces as the van launches upward off the concrete ramp into the open air. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium interior shot of Kael and Nyx inside the cab as the vehicle transitions from subterranean gloom to torrential rain. Overhead streetlights streak across the windshield in long red and white arcs as the van slams back down onto the street. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide cinematic shot from behind the speeding van as it merges dangerously into fast-moving downtown traffic. The van weaves sharply between commuter cars, its tires hydroplaning across the rain-slicked asphalt under a canopy of neon. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up tracking shot of the driver's side mirror showing the Aegis security checkpoint shrinking into the distance. Flashing red strobe lights fade behind a wall of grey rain and heavy urban traffic spray. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Interior close-up of Kael's profile, illuminated by the dashboard instruments and passing street lamps. @Kael takes a deep, steadying breath, scanning the navigation display for their next waypoint. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide angle shot of the van disappearing into a sweeping elevated highway curve under the stormy night sky. The vehicle's taillights blur into streaks of red as it accelerates away from the corporate district. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (focused, breathless): "We're clear of the perimeter. How's the shoulder, Nyx?"
+• Nyx (grittily determined, pained): "Feels like a hot poker, but I'm functional. Just keep us moving."

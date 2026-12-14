@@ -1,0 +1,23 @@
+=== SCENE 043: Aegis Sub-Level Maintenance Shaft ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. High-angle vertical shot looking down into a dark, claustrophobic industrial utility shaft filled with vertical pipes and thick cabling. @Nyx drops hard through the open access hatch, grabbing onto a vertical ladder rung to break her fall. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium-close shot facing upward from inside the shaft as stray bullets punch through the metal rim above. Sparks rain down around @Nyx's shoulders as she lets go of the ladder and slides down a grease-slicked conduit. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Dynamic side tracking shot moving alongside Nyx as she plummets through the vertical maze of infrastructure. She slams her booted heels against a junction box to redirect her trajectory, dodging a massive bundle of high-voltage lines. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide low-angle shot at the base of the utility shaft where it opens up into the sub-basement parking tier. @Nyx bursts out of the lower chute, tucking into a rolling landing on the cold concrete floor. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Nyx springing back to her feet, checking her tactical gear and gripping her sidearm. She sprints across the shadow-drenched garage toward the flickering glow of the exit ramps. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up tracking shot on Kael's comms receiver glowing on his wrist rig inside the waiting van. Static crackles over the audio feed as @Nyx's voice cuts through the background hum of revving engines. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (strained, focused): "Down the maintenance chute. I'm hitting the sub-basement parking tier now."
+• Kael (urgent, resolute): "Copy that, Nyx. Get to the rendezvous pillar. I'm bringing the van right to you."

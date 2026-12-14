@@ -1,0 +1,24 @@
+=== SCENE 028: Security Sub-Station ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of a compact, cluttered security sub-station room filled with flickering monitors, network racks, and active routing terminals. @Nyx slips through the access panel and immediately kneels beside the primary localized circuit junction box. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Nyx's gloved hands drawing a cylindrical micro-EMP disruptor device from her tactical utility belt. She primes the rotary magnetic charge dial, setting the localized frequency to sub-GHz dampening. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot as Nyx presses the micro-EMP unit directly against the auxiliary logic board of the circuit panel. She triggers the activation switch, sending a controlled localized magnetic pulse through the monitoring hardware. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the security sub-station's master wall display monitors flickering violently as static lines sweep across the feeds. The live camera feeds and motion detection indicators abruptly freeze, locking into static images of empty corridors. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot of Nyx checking her wrist-mounted terminal as the local network status indicators turn solid green. She verifies that the motion sensors and local alarms in the outer vault corridor are successfully disabled. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Nyx standing up from the circuit console, slinging her tool kit securely across her back. She turns toward the reinforced security door leading directly into the air-gapped vault antechamber. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (whisper, focused): "Kael, I'm inside the secondary sub-station. Deploying the micro-EMP payload now."
+• Kael (analytical, low): "Telemetry confirms it. All motion sensors and optical tripwires on the outer corridor are looping on frozen frames."
+• Nyx (confident): "Acknowledged. Moving on to the vault antechamber deadbolts. Keep watching my back."

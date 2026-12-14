@@ -1,0 +1,24 @@
+=== SCENE 067: Station Security Core ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the cavernous upper hallway in the security core, lined with brushed steel doors and flashing amber warning strobes. @Nyx sprints up the metal-grate staircase, reaching the upper corridor intersection just as corporate tactical patrols round the far corner. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot focusing on Nyx's hands as she unclips a heavy cylindrical device from her tactical belt. She arms the acoustic flash decoy, setting a short three-second countdown fuse. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle shot looking up at the heavily armored security guards advancing down the corridor with raised rifles. The lead guard shouts hand signals to halt as a sudden high-intensity sound and blinding flash detonate behind them. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the security squad leader as his tactical HUD glitches violently from the intense acoustic blast. The guards pivot instantly in the opposite direction, firing suppression rounds down an empty side hallway toward the decoy. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Nyx sliding smoothly behind a heavy concrete structural pillar while the guards are distracted. She taps her comms link to update @Kael on their diverted pursuers, keeping her weapon trained on the corridor. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the upper hallway as the smoke clears, showing the tactical unit completely disoriented and moving away from the central core. @Nyx slips silently out of cover, moving swiftly toward the catwalk leading back to the lower server vault. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (taunting, sharp): "Hey boys, look over here! You're barking up the wrong tunnel."
+• Kael (tense, focused): "Status, Nyx? Did they take the bait?"
+• Nyx (confident, urgent): "Hook, line, and sinker. The entire squad is heading down the east wing. Clear your end for another sixty seconds."

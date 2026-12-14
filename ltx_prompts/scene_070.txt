@@ -1,0 +1,25 @@
+=== SCENE 070: Central Core Terminal ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the central terminal monitor showing a stark graphical countdown clock flashing in bold red digits. The timer numbers tick downward rapidly from '00:04:00', indicating the imminent universal distribution of @Vance's backdoored firmware.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Kael leaning over the console, eyes locked on the countdown timer with growing urgency. He quickly inputs a sequence of override commands, his fingers blurring across the mechanical keys.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder angle facing the main screen displaying diagnostic logs of the global rollout daemon. A status bar labeled 'AEGIS_GLOBAL_PUSH_DAEMON' fills up, showing distribution nodes activating across multiple continents simultaneously.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the server core room as massive overhead status lights shift from amber to a blinding, high-alert crimson. Automated warning sirens begin to emit a low, rhythmic pulse that echoes through the cavernous subterranean facility.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael's face illuminated by the harsh red glow of the terminal screen, jaw set in determination. He hits a macro key sequence to queue the final cryptographic revocation routine, sweat dripping down his temple.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Dynamic tracking shot pulling back from the terminal interface as global node connection links flash red on the world map display. The system issues a terminal warning prompt demanding physical confirmation for master key destruction.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (urgent, panicked): "Kael, look at the global telemetry! The rollout countdown just dropped to four minutes!"
+• Kael (focused, strained): "I see it. The distribution daemon is attempting to force-push the master signing update worldwide."
+• Nyx (tense, demanding): "Can we intercept the push before it hits the primary satellite relays?"
+• Kael (determined, resolute): "Not unless we pull the trigger on the kernel exploit right now. Hang on, I'm bypassing their fail-safes."

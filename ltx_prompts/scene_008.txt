@@ -1,0 +1,24 @@
+=== SCENE 008: Neon Alleys ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle exterior tracking shot following a heavy rusted metal fire door kicking open into a narrow, rain-drenched alleyway. @Kael steps into the downpour, flicking up the collar of a high-density weatherproof coat while water cascades down corroded drainage pipes. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot through reflections in iridescent oil puddles as neon signs flicker in amber and cyan overhead. A motorized Aegis municipal surveillance pod hums thirty feet up a utility pole, sweeping a wide cone of infrared light across the intersection. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Kael's collar where an array of high-intensity 940nm infrared LEDs pulses silently to bloom out optical sensor lenses. @Kael hugs the brick wall along the shadow of an overhead HVAC duct, timing his strides against the mechanical rotation of the camera turret. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. High-angle crane shot looking down into the claustrophobic urban trench between tenement buildings choked with steam vents. @Kael slips through a broken chain-link fence into a decommissioned maintenance corridor, completely vanishing from street-level sensor coverage. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium profile tracking shot moving with Kael as he jogs through the rain, his breath condensing in the frigid night air. He checks an analog mechanical wrist stopwatch, verifying his zero-emission transit window before approaching the transit plaza. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing shot framing the cracked concrete descent to the Night Metro station glowing beneath flickering yellow tube lights. @Kael rounds the final corner, scans the desolate street behind him for tailing drones or headlights, and descends quickly into the subway entrance. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (focused and whispered): "Aegis municipal sensors sweep the corridor every forty-eight seconds. Blind spot in the utility cut."
+• Kael (tense and analytical): "Total radio silence. No cellular baseband, no rogue beacons. Just physical footprints."
+• Kael (ominous and determined): "If Vex is breaking cover on an open platform, he knows the deployment clock has already started."

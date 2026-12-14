@@ -1,0 +1,24 @@
+=== SCENE 024: Aegis Tower Security Checkpoint ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot looking down a sterile, brightly lit security corridor lined with white composite panels and recessed LED strips. @Nyx approaches a secondary security checkpoint flanked by floor-to-ceiling glass partitions and an automated optical scanning terminal. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up insert shot of the biometric optical scanner emitting a pulsed blue laser grid across the polished glass scanning plate. An automated voice prompt from the terminal requests identity verification, halting @Nyx's advance. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder macro shot framing Nyx's hand as she pulls a hyper-realistic silicone fingerprint overlay from her inner pocket. She slips the custom prosthetic over her gloved index finger with practiced precision, matching the ridge patterns to the corporate database record. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle close-up shot capturing Nyx pressing her index finger firmly onto the glowing blue optical scanner surface. The scanner pulses rapidly as internal algorithms cross-reference the synthetic dermal ridges against the master clearance registry. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Insert shot of the scanner interface displaying a green verification checkmark accompanied by a dual-tone chime. The heavy electromagnetic sliding door ahead unlatches, releasing a soft pneumatic hiss as it retracts into the bulkhead. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium profile shot tracking Nyx as she steps briskly through the newly opened portal into the restricted service corridor beyond. She exhales slowly, adjusting the strap of her maintenance bag before disappearing around a reinforced concrete corner. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (low, tense, warning): "Biometric checkpoint coming up at five meters. Optical scanner is tied directly to the HR database."
+• Nyx (steady, focused): "Silicone overlay is seated. Handing the sensor my engineered prints now."
+• Kael (relieved, approving): "Match confirmed by local subnet. Door unlocked. You're clear into the restricted zone."

@@ -1,0 +1,23 @@
+=== SCENE 038: Aegis Operations Center ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing shot of the vast, high-ceilinged Aegis Operations Center filled with glowing wall monitors and frantic engineers. Red security lights flash overhead, casting a sweeping crimson hue across the sprawling tactical command floor. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot of Director Vance stepping out from his private glass-walled office onto the central balcony. @Vance strides forward with cold authority, looking down at the rows of frantic system operators below. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Director Vance's calculating face as he receives the incoming broker transmission on his wrist terminal. He reads the decrypted text containing the exact extraction route, a chilling smile touching the corner of his mouth. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of a lead tactical commander at the main console gesturing urgently toward the floor layout maps. Operators frantically type commands into their terminals, rerouting tactical units to seal off all subterranean exits. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle dynamic shot looking up at Director Vance as he leans over the balcony railing to issue his commands. He speaks into a direct-line broadcast mic, activating the facility-wide lockdown protocols across every zone. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on heavy-duty motorized blast doors dropping down along the sub-level corridors. Thick steel bulkheads slam shut with a thunderous mechanical crash, completely sealing the subterranean vault levels. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Director Vance (cold, authoritarian): "The broker has delivered their exact coordinates. Seal every bulkhead and lock down Sub-Level 4 immediately."
+• Director Vance (calculated, ruthless): "Do not let a single intruder leave this facility alive. Eradicate them all."

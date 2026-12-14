@@ -1,0 +1,23 @@
+=== SCENE 039: Air-Gapped Server Vault ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing shot of the sub-zero air-gapped server vault as flashing red emergency klaxons wash over the frosted server racks. Thick frost coats the floor while warning lights pulse frantically, reflecting off the polished chrome casings. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot of Nyx reacting to the sudden piercing sound of sirens echoing through the vault antechamber. @Nyx drops her acoustic-optical transducer gear, eyes darting toward the heavy entrance doors as warning klaxons blare. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on the massive reinforced perimeter blast doors grinding downward on hydraulic tracks. Steel locking pins slam into place with deafening mechanical thuds, sealing the exits completely. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium-close shot of Nyx rushing toward the primary vault door and slamming her hand against the electronic keypad. The screen flashes bright red with an 'ACCESS DENIED: LOCKDOWN ACTIVE' prompt in raw terminal text. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle shot looking up at Nyx as she pulls her ruggedized multi-tool from her tactical utility belt. She rips off the maintenance access panel beneath the keypad, exposing the tangled pneumatic and electrical control wires. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Nyx's focused eyes and steady hands as she connects a manual bypass jumper into the relay board. Sparks fly from the exposed circuitry as the system attempts to reject her override command, filling the air with ozone. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (urgent, tense): "Kael, they've slammed the primary bulkheads. The vault is locked down tight."
+• Nyx (determined, sharp): "I'm routing around the mag-lock controller now. Give me a clean diagnostic feed from your end."

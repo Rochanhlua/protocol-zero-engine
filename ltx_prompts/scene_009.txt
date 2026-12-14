@@ -1,0 +1,24 @@
+=== SCENE 009: Night Metro Station ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Slow descending low-angle tracking shot beneath cracked industrial tile archways leading onto the deserted underground platform. @Kael steps down the salt-stained concrete steps, his boots barely making a sound against the damp ground while a single overhead fluorescent fixture buzzes erratically. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide panoramic tracking shot along the curved edge of the empty subway platform, framing steel rails slick with seepage and grease. Distant tunnel rumblings echo down the tube; an analog departure board flickers with dead amber pixels while condensation drips steadily into track drainage culverts. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium profile tracking shot following Kael as he maneuvers past a sequence of heavy hexagonal structural pillars clad in discolored white subway tiles. @Kael keeps one hand inside his coat near a compact spectrum detector, his eyes systematically checking sightlines, blind spots, and ceiling-mounted CCTV dome covers. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot framing a heavy pillar as a disheveled figure steps abruptly out from the shadows into the sickly yellow tube light. @Vex emerges, shivering inside an oilskin trench coat, gray stubble lining his hollow face, clutching a battered satchel against his ribs with white-knuckled tension. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium two-shot capturing the tense standstill between Kael and Vex amidst the cavernous concrete subway hall. @Kael freezes, his shoulders dropping slightly in recognition, while @Vex dartingly scans the empty escalators and the dark tunnel mouth behind @Kael. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up cut between Vex's bloodshot, hyper-vigilant eyes and Kael's stoic, analytical expression beneath the low platform brim. @Vex steps closer, his breath ragged, pulling his collar tighter as the ambient sound of ventilation fans groans through the subterranean station. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Vex (paranoid and breathless): "Tell me you didn't carry a live handset. Tell me you didn't ping off a municipal eNodeB tower coming down."
+• Kael (calm and reassuring): "RF-shielded pocket, cold boot since eighteen hundred. We're completely off-grid, Vex. What's happening?"
+• Vex (urgent and raspy): "The forty-two millisecond anomaly in the Aegis networking stack. You thought it was a timing leak. It isn't a leak, Kael... it's a deliberate synchronization hook."

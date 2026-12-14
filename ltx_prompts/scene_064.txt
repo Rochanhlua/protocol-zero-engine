@@ -1,0 +1,24 @@
+=== SCENE 064: Station Maintenance Conduit ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide angle shot inside a cramped, circular concrete maintenance conduit dripping with sea spray and lit only by the faint glow of emergency backup strips. @Kael and @Nyx scramble on hands and knees through the low-ceilinged tunnel, navigating slick corrosion deposits and exposed cabling. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Nyx pulling herself forward, water splashing around her tactical boots as they near the ocean intake grate. She checks her wrist display, confirming their proximity to the central facility foundation directly beneath the undersea cables. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael inspecting a heavy mechanical access hatch set into the concrete wall of the conduit. He uses a compact pneumatic wedge to pop the manual locking latch, breaking the hermetic sea-seal with a loud hiss. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot as the heavy steel hatch swings inward, revealing the vast, subterranean gallery echoing with the deep resonance of ocean waves. @Kael slides through the opening first, turning to offer a steadying hand to @Nyx as she hauls herself up. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the subterranean transition junction where seawater laps against concrete pylons beneath massive overhead cable channels. Both operatives crouch low behind a concrete structural support, wiping moisture from their faces and assessing their gear. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Extreme close-up of Kael's terminal as he decrypts the internal facility map to locate the central server room access. He highlights a secure maintenance elevator shaft just fifty meters down the lower gallery corridor. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (strained, focused): "Saltwater intake is clear, but the humidity is going to wreak havoc on the extraction interface if we don't case it."
+• Kael (calm, analytical): "We're past the perimeter barrier. The main server vault is directly above us through this service access hatch."
+• Nyx (sharp, resolute): "Then let's climb. Vance's automated rollout sequence is ticking down by the minute."

@@ -1,0 +1,24 @@
+=== SCENE 014: Safe House Workshop ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle tracking shot pushing backward as the heavy steel security door slams shut with a metallic thud. @Kael stumbles inside the subterranean workshop, his coat drenched from the rain, frantically throwing three heavy mechanical deadbolts into place before leaning his forehead against the cold iron plate, chest heaving.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide atmospheric dolly shot gliding past racks of vintage diagnostic equipment, oscilloscopes, and spooling cable drums. Amber halogen work lamps hum to life under a toggle switch; @Kael strips off his sodden outer jacket, throwing it onto a steel rack before moving directly toward an anti-static central workbench.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Top-down medium close-up shot focused on the rubberized ESD workbench mat. @Kael carefully lays down @Vex's encrypted matte-black hardware token under a magnifying ring lamp, his scarred fingers trembling slightly as he aligns precision micro-grabber probes beside it.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Extreme macro close-up with shallow depth of field tracking precision test leads. With steadying breath, @Kael attaches gold-plated bus sniffers and insulated diagnostic test clips onto the recessed interface points along the periphery of the token's alloy casing.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder medium shot behind Kael framing the diagnostic terminal array. @Kael flips the master bus switch on an isolated logic analyzer; amber power rails pulse, and green pseudo-terminal trace buffers begin cascading across the dual monochrome CRT displays.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Slow forward push-in on Kael's face, illuminated by the rhythmic flicker of diagnostic hex addresses. @Kael's expression hardens from raw exhaustion into razor-sharp analytical concentration as the sandbox board beeps twice, confirming secure bus interception without tripping anti-tamper circuitry.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (breathless, ragged whisper trying to regain composure): "Deep breath. Door's locked. Radio silence. They didn't track the transit car."
+• Kael (focused, clinical mutter under his breath): "Let's see what you died for, Vex. Sandboxed bus isolation... anti-tamper shunt engaged."
+• Kael (tense, grim anticipation): "Logic taps alive. Intercepting the boot sequence now... show me what's locked inside."

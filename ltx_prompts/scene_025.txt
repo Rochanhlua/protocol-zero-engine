@@ -1,0 +1,24 @@
+=== SCENE 025: Getaway Van ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot inside the dark, cramped cargo area of the getaway van, illuminated only by the cold blue glow of multiple ruggedized monitors. @Kael hunches over his workstation, rapidly typing commands into an open terminal while keeping a watchful eye on building schematics.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up insert shot of a multi-pane software interface displaying live security camera feeds and floor telemetry from Aegis Tower. A tracking cursor highlights @Nyx's real-time position moving through the sub-level corridors.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot framing Kael's hands as he executes a script to inject a temporary timing delay into local security cameras. Lines of real-world packet routing code scroll across the screen alongside RFC 5737 dummy IP configurations.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium-close shot focusing on Kael's face as he leans closer to his headset mic, his expression tight with concentration. He tracks the building's guard patrol rotations, cross-referencing their movements with @Nyx's current trajectory.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Insert shot of a command-line interface running a custom Rust network utility displaying active socket connections. Data packets stream steadily, confirming the telemetry bridge to @Nyx's field hardware remains stable.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the van interior as rain drums heavily against the metal roof, casting shifting shadows through the windshield. @Kael taps his comms unit firmly and delivers updated timing coordinates to keep @Nyx hidden from patrols.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (focused, urgent): "Nyx, I'm patching into the internal closed-circuit feed. Patrol unit just cleared the secondary stairwell."
+• Nyx (composed, low whisper): "Copy that. What's my window before the next rotation hits the corridor?"
+• Kael (steady, calculating): "You've got roughly forty seconds. Move now before they loop back through the service sector."

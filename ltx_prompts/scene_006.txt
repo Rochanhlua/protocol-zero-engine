@@ -1,0 +1,24 @@
+=== SCENE 006: Kael's Basement Rig ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Tight macro shot on the central monitor as terminal windows tile rapidly under keyboard shortcuts. @Kael feeds the stripped shared library 'libaegis_net.so' into a static disassembler, decompiling raw ELF sections into structured assembly mnemonics.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot gliding across the dark workstation, capturing Kael's silhouette against amber phosphor and cyan hex dumps. @Kael rapidly scrolls through function call graphs, filtering for cryptographic validation blocks where the timing disparity originated.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder close-up focusing on a specific assembly subroutine marked with an obfuscated offset. A debugger breakpoint hits right after the ephemeral key derivation; an unindexed branch bypasses standard buffer validation to call a sleep loop.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Extreme close-up on the terminal screen highlighting the disassembly syntax and register allocations. The cursor highlights a bitwise AND masking operation that measures CPU cycle counter ticks, modulating clock cycles based on private key fragments.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle medium close-up on Kael, cold monitor reflections flickering across his focused expression. @Kael leans closer, fingers resting stationary above the keys as the deliberate architecture of the covert channel becomes undeniably clear.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Slow pulling wide shot framing Kael isolated amid towering racks of humming diagnostic hardware and tangled cables. He pipes the decompiled control flow graph into a persistent archive, leaning back as the full implication settles in the quiet basement.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (focused and methodical): "Symbols were stripped during compilation, but control flow graph analysis doesn't lie. Look at the prologue after the handshake."
+• Kael (sharp revelation): "There. A masked bitwise comparison branching directly into an undocumented register call right inside the entropy pool."
+• Kael (sober realization): "It's modulating network packet latency to leak private key bits across the wire. This wasn't an optimization bug—it's an intentional architectural backdoor."

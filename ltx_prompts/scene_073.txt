@@ -1,0 +1,25 @@
+=== SCENE 073: Central Core Terminal ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Kael standing firmly over the central terminal glowing with red terminal outputs. @Kael's fingers fly across the mechanical keyboard, executing the final lines of the override sequence.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle medium shot of Director Vance looking down from the catwalk with a patronizing expression. @Vance leans over the metal railing, pressing the comms button on his tactical lapel to broadcast his proposition.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the terminal screen displaying real-time global TLS certificate issuance graphs beginning to flatline. Warning prompts flash rapidly in amber and red code blocks across the monitor display.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Two-shot tracking Kael glancing up toward Vance while keeping one hand locked on the terminal interface. @Kael's expression hardens against the tempting offer, his jaw set in absolute defiance.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the expansive server core vault with towering optical racks and pulsing status lights. Emergency strobe lights pulse continuously, casting erratic shadows across the industrial architecture.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Vance's cold, calculating eyes narrowing as he realizes Kael is ignoring his ultimatum. @Vance drops his hand from his lapel and gives a subtle, sharp downward gesture to his tactical guards.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Director Vance (persuasive, calculating): "Think about what you're destroying, Kael. Abort the exploit right now. I can offer you unchecked oversight and complete administrative control over the new global network."
+• Kael (unyielding, cold): "Control? You call global mass surveillance control. Granting unchecked power to anyone guarantees universal subjugation."
+• Director Vance (frustrated, authoritative): "Order is maintained through absolute visibility. You are throwing away your life for a ghost of a principle!"
+• Kael (resolute, defiant): "It's the only principle that matters. And your network dies with it."

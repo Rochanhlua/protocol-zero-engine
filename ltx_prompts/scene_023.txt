@@ -1,0 +1,24 @@
+=== SCENE 023: Aegis Tower Lobby ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot looking down a cavernous, polished black marble atrium reflecting pulsing white corporate architectural lights, where security turnstiles line the far wall. @Nyx strides through the grand revolving glass doors of Aegis Tower, carrying her maintenance toolbag with an air of practiced corporate authority. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium profile tracking shot following Nyx as she approaches the central bank of high-security optical turnstiles. She keeps her posture rigidly professional, ignoring the armored security guards stationed beside the perimeter barriers. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up insert shot of Nyx's gloved hand pressing her cloned corporate maintenance badge against the optical RFID reader panel. The reader flashes a sharp green LED indicator, and the motorized stainless-steel barrier arms snap open with a mechanical click. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle medium shot of a corporate security supervisor watching Nyx from an elevated observation desk above the lobby. The supervisor glances down at a glowing monitoring tablet, dismissing @Nyx as just another routine off-hours maintenance contractor. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot looking past Nyx as she passes through the open turnstile and heads directly toward the service elevator banks. She steps briskly past a towering digital display loop broadcasting Aegis's global TLS network upgrade campaign, blending seamlessly into the architectural geometry. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Interior tight shot framing Kael's eyes illuminated by the cold amber glow of his ruggedized terminal inside the getaway van parked three blocks away. @Kael taps a rapid command sequence into his laptop, routing proxy packets to confirm @Nyx's active badge handshake across the internal network subnet. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (low, focused, analytical): "RFID handshake cleared primary ingress. Your badge id is echoing cleanly on the lobby subnet."
+• Nyx (whispered, calm, hyper-aware): "Copy that. Passing turnstiles now. Security isn't even looking up from their consoles."
+• Kael (calculating, steady): "Maintain your pace toward the freight elevator bank. Sub-level two biometric checkpoint is fifty meters ahead."

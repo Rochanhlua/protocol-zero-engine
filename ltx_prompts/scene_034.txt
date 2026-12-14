@@ -1,0 +1,24 @@
+=== SCENE 034: Air-Gapped Server Vault ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the cavernous, sub-zero server vault illuminated by stark blue operational LEDs and emergency status strips. The central row of enterprise server racks hums quietly in total isolation from any external network cabling. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of the acoustic-optical transducer beacon securely clamped to the heavy aluminum cooling chassis of the primary server. The micro-actuator inside the transducer begins pulsing rapidly, inducing microscopic fan speed variations. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Macro close-up on the server's primary exhaust fan blades spinning at high RPM under controlled firmware instructions. The pitch of the fan alters minutely in response to the injected control signals, modulating root key data across acoustic frequencies. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot looking down at a local diagnostic display panel built into the server rack edge. Diagnostic logs rapidly scroll system interrupt warnings as the CPU cycles are deliberately spiked to drive the acoustic modulation. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Nyx crouching beside the server rack, keeping a watchful eye on the heavy blast door intercom. She checks her wrist chrono, measuring the exact elapsed time against their pre-calculated extraction window. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot as Nyx maintains her position, bathed in the pulsing glow of the server status indicators. The acoustic transducer clicks rhythmically, invisibly leaking the master signing keys straight through the facility's exhaust system. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (tense, hurried): "Beacon is locked onto the primary cooling array. Acoustic modulation is transmitting across the exhaust frequencies now."
+• Kael (focused, steady): "Confirmed on this end. The fan modulation is clear enough to isolate from the environmental white noise."
+• Nyx (urgent, sharp): "Don't linger, Kael. If their automation daemon picks up the CPU spike, they'll flag the irregularity in seconds."

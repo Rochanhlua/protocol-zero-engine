@@ -1,0 +1,24 @@
+=== SCENE 055: Van Interior ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Kael opening the laptop lid, illuminating his focused face with the green glow of terminal text. @Kael types a rapid query into the console to verify the operational schedule of the coastal facility.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the ruggedized screen displaying automated facility logs and maintenance windows. A highlighted data packet traces the exact physical route from the central server to the coastal landing station.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot looking past Kael toward Nyx as she reviews a map of the coastal sector. @Nyx traces the highway route with her finger, checking weather patterns and expected transit times.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Nyx leaning forward, her voice low and steady as she analyzes the security constraints. She taps the screen near the designated landing station coordinate, highlighting the perimeter defenses.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael nodding in agreement, his expression hardening against the rising stakes. He hits 'Enter' to execute a final diagnostic check before packing the terminal into its reinforced casing.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the van interior as Kael secures the hardware and prepares to take the driver's seat. The engine idles low as they finalize their departure vector toward the coast.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (urgent, analytical): "System logs show the seed is held at the Coastal Submarine Cable Station. It's the global chokepoint for the upcoming rollout."
+• Nyx (sharp, pragmatic): "That's why Vance locked down the facility perimeter. He knows anyone who wants to stop the firmware has to go through those doors."
+• Kael (resolute): "Then we make sure we're waiting for them when they get there."

@@ -1,0 +1,24 @@
+=== SCENE 029: Air-Gapped Server Vault Antechamber ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing shot of the austere, reinforced titanium antechamber door bearing high-security biometric and electronic deadbolt arrays. @Nyx approaches the heavy door silently, pulling a precision electronic lockpick rig and an electromagnetic probe from her tactical vest. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Macro close-up of Nyx's gloved fingers connecting the magnetic probe to the auxiliary diagnostic port of the electronic deadbolt mechanism. She taps a sequence on her wrist-mounted terminal, initializing a brute-force voltage injection script. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot focusing on Nyx's intense expression as the miniature LEDs on the lockpick rig flash amber and green. She listens closely to the internal solenoid clicks, manually adjusting the frequency dial on her probe to match the tumbler resistance. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the digital indicator ring on the heavy deadbolt shifting from solid crimson to a pulsing electric blue. A deep internal mechanical thud echoes through the metal frame as the primary magnetic tumblers release simultaneously. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot as Nyx grips the heavy manual handle and pulls the massive security door outward with a pressurized hiss. The thick vault antechamber door swings smoothly open, revealing the sub-zero containment chamber beyond. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot as Nyx steps across the threshold into the antechamber, securing her lockpick rig and drawing her sidearm. She scans the interior of the sterile chamber before approaching the secondary air-lock mechanism. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (focused, steady): "Antechamber deadbolts are hooked. Injecting custom voltage profiles to bypass the solenoid locks."
+• Kael (low, cautious): "Take your time, Nyx. Guard rotation on sub-level four won't loop back for another three minutes, but stay sharp."
+• Nyx (confident): "Got the click. Electromagnetic tumblers are clear. I'm stepping into the antechamber now."

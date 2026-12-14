@@ -1,0 +1,24 @@
+=== SCENE 015: Safe House Workshop ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder medium shot behind Kael, framing the dual monochrome CRT displays and rapid mechanical keystrokes. @Kael inputs a low-level SPI memory extraction command; the sandbox terminal begins parsing raw flash memory blocks from @Vex's token, streaming raw hexadecimal offsets across the phosphorescent screen.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Macro close-up tracking the green text reflection dancing across Kael's pupils and wireframe glasses. The static disassembler reorganizes the raw memory dump into symbolic instruction blocks, pausing abruptly as an undocumented firmware section labelled '.aegis_sec' halts the automatic symbol resolver.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium profile dolly shot gliding across the workbench past glowing logic analyzer screens and cable spools. @Kael leans forward, thumbing a hardware jog-dial to run an entropy distribution analysis across the unindexed memory partition, revealing a solid, near-maximum density cluster.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Extreme close-up on the CRT monitor as Kael executes an interactive inspection script. The terminal splits to display an isolated cryptographic key header at offset 0x7F00, showing a 4096-bit hardcoded signature block bound to an embedded corporate root authority identifier.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Slow forward push-in centering on Kael's stunned, illuminated face as his hands hover motionless over the keyboard. @Kael freezes as the disassembly cross-references the certificate anchor with public internet standards tables, highlighting an intentional bypass hook in the root validation loop.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide atmospheric master shot from the doorway, capturing Kael solitary beneath the lone pendant work lamp in the shadowed workshop. The terminal flashes a completed status prompt reading 'ROOT SIGNING ANCHOR VERIFIED: AEGIS_GLOBAL_MASTER'; @Kael slowly sinks back into his metal stool, grappling with the magnitude of the discovery.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (analytical, tense murmur): "SPI extraction clean. Partition zero looks like standard firmware, but sector four is hidden behind an undocumented memory boundary."
+• Kael (growing shock, quiet realization): "Entropy spike at offset zero-seven-F-zero. That's not garbage data... it's a hardcoded master cryptographic root anchor."
+• Kael (chilled, solemn conviction): "Vex didn't just take an encryption token. This is the root authority that can sign and compromise every secure connection on Earth."

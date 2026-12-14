@@ -1,0 +1,22 @@
+=== SCENE 045: Underground Parking Garage ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Dynamic low-angle tracking shot moving rapidly across the slick, oil-stained concrete floor of the underground garage. @Nyx drops hard onto the pavement, rolling into a tactical slide behind a thick structural support pillar as concrete chips fly.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of heavily armed Aegis security guards positioned around the surrounding perimeter pillars, muzzle flashes strobing in the gloom. Automatic weapons chatter aggressively, sending a lethal stream of high-velocity rounds tearing through the parking structure.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up macro shot of concrete dust exploding off the edge of Nyx's cover as a barrage of rounds impacts inches from her boots. @Nyx draws a compact non-lethal defense projector from her tactical rig, her eyes scanning the crossfire with razor focus.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot from Nyx's perspective looking out across the open garage lane toward the advancing security detail. She fires a compressed flash-charge directly into the ceiling HVAC conduits, triggering a blinding burst of white-out illumination.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the subterranean parking tier bathed in the intense, disorienting glare of the tactical flash-charge. Security guards stagger backward, temporarily blinded and raising their arms to shield their eyes from the explosive light.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium-wide tracking shot rushing alongside the roaring getaway van as it powers deeper into the garage core. The van drifts violently around a concrete pillar, its heavy tires smoking against the floor as it searches for @Nyx's position.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (sharp, urgent): "Suppressing fire on the east pillar! Kael, I'm exposed, get this van moving!"

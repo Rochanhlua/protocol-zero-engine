@@ -1,0 +1,24 @@
+=== SCENE 062: Station Perimeter Fence ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Nyx kneeling before the high-voltage perimeter fence in the driving rain. She carefully aligns her specialized insulated bypass clamps over the thick steel wire links, checking the digital voltage readout on her handheld multi-meter. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Kael keeping watch over his shoulder, holding a ruggedized frequency scanner. He tracks the localized telemetry beacon frequencies, whispering a brief warning as a distant patrol searchlight sweeps past the outer compound road. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Extreme close-up of the clamp's digital display flashing green as the automated grounding current is safely shunted away. @Nyx squeezes the handles with controlled force, cleanly severing the heavy metal wire without triggering the perimeter alarm grid. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot as Nyx pulls the severed fence section open, creating a narrow gap into the facility grounds. She motions for @Kael to move through first, keeping her eyes fixed on the shadows of the nearest transformer station. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of both operatives slipping through the fence opening into the wet gravel perimeter zone. They quickly drop low behind a concrete utility barrier as a pair of automated security drones hum overhead. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael adjusting his radio headset while tapping a quick command into his forearm terminal. He masks their thermal signatures against the ambient rain before leading the sprint toward the main maintenance structures. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (low, urgent): "Grounding current is live. Watch the phase shift on the bypass clamp or the arc will trip the central node."
+• Nyx (focused, assured): "Already shunted. Grounding grid is isolated. The fence is wide open."
+• Kael (steady, calculating): "Move fast. Drone rotation is looping back. We have twenty seconds before the next sweep."

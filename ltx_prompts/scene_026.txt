@@ -1,0 +1,24 @@
+=== SCENE 026: Aegis Tower Service Elevator ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot looking straight up into the narrow, vertical expanse of the Aegis Tower service elevator shaft, dimly lit by flickering emergency bulbs. @Nyx climbs hand over hand up the vertical ladder affixed to the concrete shaft wall, her movement fluid and silent. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up shot of Nyx's hands wearing reinforced tactical gloves as she pulls open a heavy mechanical access hatch leading into the elevator control housing. She wedges the hatch open with a rubberized shim to prevent it from latching shut behind her. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot framing the complex array of industrial cabling and heavy-duty relay switches inside the manual override controller. @Nyx pulls a compact circuit-board tap from her tactical vest and inserts its header pins directly into the elevator's primary bus controller. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Insert shot of a small diagnostic LED on the hardware tap flashing from amber to a steady, encrypted green. Lines of real-world hex values and bus communication handshakes scroll across her wrist-mounted tactical display. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium-close shot focusing on Nyx's face, illuminated by the cold blue light of her wrist display as she taps her comms unit. She glances down toward the shaft below to ensure no counter-intrusion elevators are descending toward her position. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot from inside the dark service shaft as Nyx secures the bus interceptor and begins her descent toward Sub-Level 4. She drops smoothly onto the top of the stationary elevator car, crouching low to maintain cover. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (focused, deliberate): "Kael, I'm at the service elevator housing. Hooking the bus interceptor into the manual override now."
+• Kael (analytical, tense): "I see the telemetry handshake. Bus traffic is routing through our proxy cleanly. You've successfully locked out remote car control."
+• Nyx (confident, low): "Good. Dropping down to Sub-Level 4 access corridor. Keep those security sensors spoofed on your end."

@@ -1,0 +1,23 @@
+=== SCENE 049: City Streets ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide-angle tracking shot of the van tearing through a slick downtown intersection, water splashing high off the tires. The van drifts slightly around a corner, narrowly avoiding a stalled delivery truck before straightening out. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium interior shot focusing on Nyx as she tears open a sterile packaging pouch of surgical wrap with her teeth. She presses a gauze pad directly against her bleeding shoulder, wincing sharply under the harsh dashboard light. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up shot of Kael's hands gripping the steering wheel tightly, knuckles white as he maneuvers through heavy traffic. His eyes dart between the side mirrors and the wet road ahead, dodging stray obstacles. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder medium shot inside the cabin showing Nyx wrapping the elastic bandage firmly around her torso. She secures the medical tape with a sharp tug, biting back a groan of pain. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle exterior shot of the van surging past towering skyscrapers under a relentless downpour. Headlights reflect brilliantly off the metallic body panels as the vehicle races toward the industrial outskirts. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Interior close-up of Nyx exhaling slowly, leaning back against the passenger headrest as she catches her breath. She drops the empty medical wrappers into the floor well and inspects the rearview mirror for pursuit. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (gritting teeth through pain): "Hold still... just need to tie off this pressure wrap before we hit the highway."
+• Kael (urgent, watchful): "Hang in there, Nyx. Traffic is thinning out. We'll be off the main grid in two minutes."

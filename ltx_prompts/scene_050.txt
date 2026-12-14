@@ -1,0 +1,23 @@
+=== SCENE 050: Overpass Highway ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot of the van climbing the sweeping concrete incline of the overpass, cutting through sheets of heavy rain. The van accelerates up the ramp, its tail lights cutting glowing red streaks through the dark, stormy night.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle exterior shot looking up from the road as sleek, autonomous Aegis pursuit drones clear the edge of the bridge deck. Three black, quad-rotor drones descend from the overcast sky, their turbine blades screaming above the wind.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of a drone's optical gimbal shifting downward, projecting bright red laser target indicators onto the roof of the van. The crimson targeting reticles lock tightly onto the center of the vehicle's metal roof panel.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Interior medium shot of Kael glancing up at the rearview mirror, his face illuminated by the blinking alarm lights on the dashboard. He grips the steering wheel tighter as the high-pitched warning tones of the van's proximity sensors begin to chime rapidly.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot looking through the front windshield at the highway ahead as red target beams dance across the hood. The van cuts across multiple lanes of empty highway, weaving aggressively to shake the tracking locks.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Nyx gripping the passenger door handle as the vehicle sways violently under the drone-enforced trajectory. She looks up through the side window, watching the hostile machines hover menacingly just feet above the speeding roof.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (tense, warning): "Airborne telemetry locked on. They've got us painted with thermal targeting."
+• Nyx (sharp, resolute): "They're trying to walk missiles onto our position. Hit the service tunnel ahead or we're scrap."

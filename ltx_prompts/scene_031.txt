@@ -1,0 +1,24 @@
+=== SCENE 031: Air-Gapped Server Vault ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing shot of the vast, subterranean server vault filled with towering, frosted server racks glowing with cold blue LEDs. @Nyx steps out of the air-lock, her boots crunching lightly on frost-covered grating as she scans the cavernous, isolated facility. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot moving alongside Nyx as she navigates between rows of heavy, monolithic hardware mainframes. She verifies the complete absence of active network cables, confirming the absolute physical air-gap of the entire server cluster. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on a heavy braided steel fiber line terminated with thick, military-grade dummy plugs and zero active transceivers. @Nyx runs a gloved hand along the isolated conduit, noting the absolute lack of external data leakage paths. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot looking toward the central master server rack, marked with heavy Aegis corporate plating and tamper-evident seals. @Nyx approaches the primary rack housing the root signing keys, pulling a diagnostic tool from her tactical vest. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Macro close-up of an analog status indicator needle pinned firmly against the zero-traffic baseline on the main power console. The needle vibrates slightly under the constant hum of heavy internal cooling fans running on local closed-loop power. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Nyx tapping her encrypted radio comms unit while staring up at the towering expanse of server architecture. She confirms her position to @Kael, readying the acoustic-optical transducer beacon for deployment. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (analytical, confident): "I'm inside the primary server core. Confirming absolute physical air-gap. Zero network transceivers active."
+• Kael (focused, warning): "Good. That means no remote telemetry, but it also means our extraction window relies entirely on local side-channels."
+• Nyx (determined, quiet): "Understood. Locating the central signing rack now. Setting up the transducer."

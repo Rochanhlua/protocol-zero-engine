@@ -1,0 +1,24 @@
+=== SCENE 056: Aegis Command Center ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the cavernous Aegis Command Center, dominated by giant curved holographic displays showing global network telemetry. technicians rush between workstations under stark white emergency lighting, their faces tense and flushed. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Director Vance standing before the central display, his expression cold and unyielding. @Vance folds his arms behind his back, staring intently at a countdown clock ticking down rapidly. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the main command console showing the global firmware deployment schedule highlighted in flashing crimson. A system administrator clicks a confirmation prompt to bypass routine safety verification checks. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot from behind Vance, looking toward the sprawling network status map of the globe. Node lights turn green across multiple continents as the deployment window forcibly advances. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Vance turning slightly toward a senior tactical officer standing beside him. @Vance issues a curt, definitive hand gesture, signaling zero tolerance for further delays or failures. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Vance's cold, calculated eyes reflecting the harsh blue light of the accelerated deployment timer. He delivers his final order with absolute authority, sealing the fate of the network. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Director Vance (cold, authoritarian): "Advance the global firmware rollout by twelve hours. I want every terminal, every router, and every node updated before they can mount another interference attempt."
+• Tactical Officer (nervous, compliant): "Sir, bypassing the secondary validation phase risks system instability across regional hubs."
+• Director Vance (cold, ruthless): "Instability is preferable to exposure. Execute the sequence now."

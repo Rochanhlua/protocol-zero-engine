@@ -1,0 +1,25 @@
+=== SCENE 054: Van Interior ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up on Kael's face, illuminated by the flashing red and blue terminal lights inside the dark van. @Kael tracks a string of hex addresses scrolling down the screen, his expression tightening as he uncovers the missing link.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the ruggedized laptop screen displaying a schematic of the Coastal Submarine Cable Station network topology. A blinking cursor highlights a high-security hardware security module node nestled deep within the facility's sub-basement core.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Two-shot focusing on Nyx as she leans in closer to inspect the monitor, her brow furrowing in concentration. She rests her uninjured hand on the edge of the console, analyzing the architectural vulnerability points displayed on screen.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Kael pressing a series of keys to execute a deep trace route on the target node. Terminal windows cascade rapidly down the display, confirming that the seed update daemon is hardcoded to the coastal facility.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Nyx's resolute face as she processes the tactical reality of their next move. She shifts her weight, her eyes narrowing as she realizes there is no alternative path around the physical choke point.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the van's interior, showing the condensation on the windows reflecting the distant neon lights of the highway outside. @Kael closes the terminal lid halfway, plunging the cabin into semi-darkness as they prepare to move.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (grim, resolute): "The seed isn't stored in any database. It's bound directly to the hardware signing modules at the Coastal Submarine Cable Station."
+• Nyx (sharp, pragmatic): "The physical choke point for all transoceanic fiber. Vance is routing the global rollout straight through there."
+• Kael (analytical, serious): "Which means if we don't intercept the update at the landing station, the backdoored firmware goes live globally in less than twelve hours."
+• Nyx (confident, tactical): "Then we pack our gear and hit the coast. Let's go shut them down."

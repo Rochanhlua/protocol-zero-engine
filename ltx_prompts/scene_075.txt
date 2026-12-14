@@ -1,0 +1,24 @@
+=== SCENE 075: Central Core Terminal ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the central terminal screen pulsing with crimson error text and self-destruct logs. A cryptographic zero-out sequence overwrites all remaining flash memory sectors with randomized garbage bytes.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot through the dense white smoke on the catwalk as Vance fires warning shots. @Vance blindly discharges his sidearm into the haze, muzzle flashes illuminating his frustrated expression.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle tracking shot of Kael scrambling across the metal grating toward the emergency maintenance ladder. @Kael pulls himself over the safety railing, keeping low to avoid incoming rounds.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Nyx on the upper gantry firing a compact grappling hook down toward the lower dock. The magnetic anchor clamps onto the steel framework below, spooling out high-tensile line.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the subterranean server room as total power failure plunges the facility into darkness. Backup emergency lighting flickers weakly, casting long erratic shadows across the ruined consoles.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Kael and Nyx sliding down the descent line together into the smoke below. They drop rapidly toward the dark exit tunnel, disappearing beneath the billowing cover of the smoke screen.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Director Vance (furious, commanding): "Flush them out! Do not let them reach the water!"
+• Kael (relieved, breathless): "The key is gone. The root authority is completely incinerated."
+• Nyx (urgent, resolute): "Job's done. Now we run. Grab the line!"

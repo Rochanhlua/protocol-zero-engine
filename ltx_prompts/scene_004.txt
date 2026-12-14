@@ -1,0 +1,24 @@
+=== SCENE 004: Kael's Basement Rig ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Slow forward dolly shot through an industrial basement cluttered with racked bare-metal chassis, dangling CAT6 cables, and ambient cooling fans humming under damp concrete. A cold cyan glow emanates from a workstation where @Kael sits motionless in a worn task chair, framed against six high-density displays flickering with terminal windows.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium profile tracking shot slowly orbiting Kael as his hands move across a split ergonomic mechanical keyboard with quiet, rhythmic cadence. @Kael pulls the newly published open-source repository for Aegis Corporation's flagship cryptographic transport library, initiating a clean sandboxed workspace.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder close-up focusing on the central vertical display showing terminal output and directory trees. Lines of source code populate rapidly as @Kael executes automated static analysis scripts, inspecting the memory allocator configurations and custom transport abstraction layers.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Tight macro shot on Kael's face, his eyes reflecting the rapid scroll of syntax-highlighted Rust source code across dark terminal windows. He reaches for a chipped ceramic mug without breaking gaze from the display, pausing as an atypical memory-mapped hardware interface declaration passes by.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Screen-direct medium close-up shot framed through the glass of the main monitor as illuminated green diagnostic graphs trace system call latency. @Kael isolates a low-level packet scheduling module, opening the assembly dissassembly pane to examine the underlying raw instruction pipeline.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle reverse shot from behind the server rack, framing Kael beneath industrial exposed conduit as rain taps rhythmically against the street-level grate above. @Kael leans forward, fingers pausing briefly before keying in an expanded profiling daemon to log synthetic network handshakes against dummy endpoint 198.51.100.24.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (calm and analytical): "Aegis pushed libaegis-tls to the public registry three hours early. Bug bounty officially opens at midnight."
+• Kael (measured curiosity): "Clean cargo audit. Zero foreign crates, standard memory layouts. Exactly what you'd expect from a multi-billion dollar enterprise rollout."
+• Kael (quietly skeptical): "Now let's strip the compiler optimizations and see how the packet scheduler actually handles ring-buffer allocations under stress."

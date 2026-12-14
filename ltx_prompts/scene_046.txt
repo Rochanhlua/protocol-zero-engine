@@ -1,0 +1,22 @@
+=== SCENE 046: Underground Parking Garage ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot alongside the speeding getaway van as it surges across the slick concrete floor. The van slams through the entry arm barrier with a loud shatter of plastic, tires screaming against the floor.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle dynamic shot looking up at the front bumper of the van as it fishtails sharply across the lane. The vehicle drifts in a wide arc, positioning its heavy armored body directly between the recovering security guards and @Nyx.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up inside the van cab, focusing on Kael gripping the steering wheel with intense concentration. @Kael slams his foot onto the brake and stomps the sliding door release button, opening an escape route for @Nyx.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the garage floor showing the van forming a tactical steel wall against the perimeter pillars. Security guards begin to recover their vision, shouting commands and raising their rifles back toward the vehicle.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium-wide action shot from behind Nyx's covered position as she breaks cover toward the open van door. @Nyx sprints across the remaining open pavement, her boots splashing through puddles as return fire pings off the van's side panels.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up shot of the sliding van door as Nyx dives headfirst into the cargo bay. A stray round clips the outer frame of the door as @Kael immediately slams the vehicle into reverse and floors the accelerator.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (intense, urgent): "Door's open! Get in, Nyx, hold on!"

@@ -1,0 +1,25 @@
+=== SCENE 072: Server Core Catwalk ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle tracking shot looking up toward the upper control suite catwalk. Heavy armored security boots stride onto the metal grating, casting long shadows across the server racks below. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Director Vance emerging from the shadows onto the upper catwalk. @Vance steps forward with chilling composure, flanked by four elite tactical operatives raising assault rifles. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot capturing Nyx positioned on the lower section of the metal catwalk. @Nyx flattens herself against the railing, drawing her suppressed sidearm while calculating her escape angles. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Vance's cold, calculated face as he looks down into the server core well. He adjusts his cuffs with absolute authority, showing zero panic despite the facility-wide system failure. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot from Vance's perspective looking down at Kael at the central terminal. @Vance raises a hand to halt his guards, staring directly down at @Kael with an icy glare. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot framing Nyx trapped between the security team and the sheer drop of the catwalk. Red emergency strobe lights wash over the metal walkways, highlighting the severity of their cornered position. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (tense, whispered): "Vance. He brought a full cleanup crew. We're boxed in on the catwalk."
+• Director Vance (calm, arrogant): "Impressive engineering, Mr. Kael. Truly. But you've brought a very expensive house of cards down around your ears."
+• Kael (defiant, resolute): "The house was built on a lie, Vance. The whole world is about to see the blueprints."
+• Director Vance (cold, threatening): "They won't see anything at all. Lower your weapons, step away from the console, and this ends quietly."

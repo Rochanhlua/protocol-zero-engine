@@ -1,0 +1,24 @@
+=== SCENE 061: Coastal Bluff Overlook ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing shot of a rocky coastal promontory overlooking a massive, high-tech submarine cable landing facility nestled against the crashing waves. Heavy rain drives down across the concrete compound, illuminating searchlights sweeping across razor-wire fences.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot of Kael and Nyx stepping cautiously out from behind a jagged rock outcropping. They crouch low against the wind, pulling their dark waterproof hoods tight over their heads to block the downpour.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael raising a military-grade monocular to his eye, peering down toward the heavily guarded compound below. He tracks the rotational pattern of automated security turrets positioned along the perimeter wall.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. POV shot through the monocular lens showing thermal signatures of armed guards patrolling near the main loading bay. The digital interface overlay highlights active motion sensors and encrypted communication relays.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium over-the-shoulder shot of Nyx unzipping a tactical pouch and pulling out an insulated wire cutter. She checks the charge on her handheld frequency jammer, glancing back at @Kael with a sharp nod.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide cinematic shot looking down from the bluff as the van sits idling in the shadows behind them. Lightning flashes across the dark ocean horizon, casting a stark, fleeting silhouette over the entire facility.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (analytical, quiet): "Patrol intervals are down to four minutes. They've tightened security since the tower breach."
+• Kael (calculating, steady): "They know we're hunting the seed. Once we cross that fence, we're entirely on our own clock."
+• Nyx (confident, focused): "Then let's disable their local relays and drop into the conduit before they even know we're inside."

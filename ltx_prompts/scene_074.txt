@@ -1,0 +1,24 @@
+=== SCENE 074: Central Core Terminal ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael's fingers rapidly executing the final command on the terminal keyboard. @Kael hits the Enter key, triggering the irreversible cryptographic revocation payload across the local subnet.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Director Vance drawing a sidearm from his tactical holster on the catwalk. @Vance levels his weapon at the terminal below, his face twisted in cold fury.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the server core vault as emergency klaxons pulse a blinding red strobe. Tactical guards raise their rifles on @Vance's silent command, preparing to open fire.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Nyx on the upper gantry drawing a heavy smoke canister from her tactical belt. @Nyx pulls the safety pin with her teeth and hurls the canister directly into the center of the guard formation.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Kael watching the terminal screen as the progress bar hits 100%. A final success prompt flashes green before the entire system locks down permanently.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot as thick white smoke erupts across the lower level, obscuring the guards. @Kael drops low behind the reinforced server rack, diving out of the line of fire.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Director Vance (cold, lethal): "You've just signed your own death warrant. Terminate them."
+• Kael (urgent, tense): "Nyx, now! Pull the pin!"
+• Nyx (sharp, adrenaline-fueled): "Smoke deployed! Move, Kael, move!"

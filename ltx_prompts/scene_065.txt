@@ -1,0 +1,24 @@
+=== SCENE 065: Station Lower Gallery ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the cavernous subterranean lower gallery, illuminated by intermittent industrial blue warning lights and reflecting off dark, churning seawater. @Kael and @Nyx emerge from the access hatch onto a damp concrete walkway flanked by towering bundles of transoceanic fiber-optic cables. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot as the operatives move briskly down the narrow service corridor, their boots splashing through shallow puddles. Massive armored cables pulse faintly with rhythmic optical data transmissions, filling the damp air with a low, electromagnetic hum. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Nyx scanning the overhead security cameras with her tactical visor, tracking their infrared sweep patterns. She raises a compact signal jammer, pointing it at a dome camera that stutters and freezes on a looped frame. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Kael checking his ruggedized handheld terminal, monitoring the facility's internal power routing metrics. He gestures toward a heavy steel fire door at the end of the gallery marked with restricted access warnings. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael's fingers rapidly connecting an interface harness to an auxiliary maintenance port beside the sealed doorway. He bypasses the electronic deadbolt, overriding the local locking mechanism with a swift sequence of command inputs. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the heavy steel door sliding open with a pneumatic hiss, revealing the brightly lit ascent staircase leading directly to the cable landing vault. @Kael and @Nyx slip quickly through the threshold into the inner facility, vanishing up the stairwell as heavy alarms begin to echo in the distance. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (calm, focused): "We're in the lower distribution gallery. Those conduits overhead carry eighty percent of the continent's transoceanic traffic."
+• Nyx (sharp, urgent): "Keep moving. Security just routed auxiliary power to this sector; our blind spots won't hold much longer."
+• Kael (analytical, resolute): "Just another forty meters to the central core lift. That's where we tap the root router."

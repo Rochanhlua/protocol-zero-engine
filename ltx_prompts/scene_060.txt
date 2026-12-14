@@ -1,0 +1,24 @@
+=== SCENE 060: Coastal Highway ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide cinematic exterior shot of the rugged coastal highway under heavy, storm-laden grey skies. @Kael's getaway van speeds along the winding asphalt road, water splashing up in wide arcs against the concrete barriers.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Interior dashboard shot looking out the windshield as sheets of rain lash furiously against the glass. The windshield wipers sweep at maximum speed, barely keeping pace with the blinding downpour.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium profile shot inside the cab, lit by the pale blue glow of the dashboard instrument panel. @Kael grips the steering wheel tightly with both hands, his eyes locked forward on the dark road ahead.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Nyx sitting in the passenger seat, her bandaged shoulder resting gingerly against the door frame. She glances out the side window at the churning, grey ocean crashing against the rocky cliffs far below.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle tracking shot moving alongside the van as it rounds a sharp coastal curve, tires hissing on the wet pavement. The vehicle accelerates past a weathered road sign pointing toward the subterranean submarine cable station.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Tight close-up of Kael's face as he checks the rear-view mirror, his expression intensely focused and resolute. He downshifts smoothly, preparing the van for the final approach toward the heavily fortified coastal facility.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (tense, alert): "The substation is just past the next ridge. Coastal security will be tied into Aegis's primary network."
+• Kael (determined, focused): "Good. That means when we hit their routing tables, the feedback loop will propagate straight to Vance's core."
+• Nyx (serious, steady): "Let's finish this before their perimeter patrols realize we're on their doorstep."

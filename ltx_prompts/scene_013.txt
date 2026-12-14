@@ -1,0 +1,24 @@
+=== SCENE 013: Metro Train Interior ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Kinetic interior dolly tracking shot rushing behind Kael as the train chassis bucks violently on the points switch. @Kael scrambles up from the ribbed rubber flooring, slamming his palms hard against the rear door's reinforced rectangular viewport as traction motors roar to life beneath. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder medium shot through the scratched polycarbonate door glass looking back at the receding station platform. The illuminated platform rapidly shrinks into perspective; through the glass, @Vex stands exposed beneath fluorescent floodlights, firing his sidearm until the slide locks dry. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Tight telephoto exterior shot looking through the train door frame toward the center of the platform. Synchronized suppressed muzzle flashes erupt from the Aegis operatives' weapons; @Vex's body recoils under multiple torso impacts before collapsing against the blood-spattered tiled pillar. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Extreme close-up on Kael's face pressed against the cold glass vibrating with high-speed rail harmonics. @Kael's knuckles turn white against the door handle; amber warning signals and tunnel cabling strobe across his wide, grief-stricken eyes as the platform disappears into total darkness. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide high-angle interior shot down the length of the deserted, sterile passenger car. Overhead emergency fluorescent tubes flicker erratically between sickly white and deep cyan as the automated train accelerates to maximum speed into the subterranean bedrock tunnel. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle medium close-up tracking Kael as he slumps down the stainless steel wall to the floor. @Kael slides down to a seated crouch against the vibrating bulkhead, chest heaving with rapid breaths as he opens his trembling hand to reveal @Vex's encrypted hardware token resting in his palm. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (choked with despair and adrenaline): "Vex! Get up... damn it, get up!"
+• Kael (hollow whisper fading into breathless shock): "No... no, no, no..."
+• Kael (low, resolute fury through clenched teeth): "Burn the root. I heard you, Vex. I'm going to tear Vance's empire apart."

@@ -1,0 +1,23 @@
+=== SCENE 052: Abandoned Industrial Siding ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing shot of an abandoned industrial rail yard under a heavy, rust-stained steel overhang. The van drifts smoothly into the shadows, its tires crunching over loose gravel before coming to a complete stop beneath the corrugated metal roof.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael's hand reaching up to the overhead console and flipping the master power switch down. The dashboard lights fade, plunging the van's interior into a dim, quiet twilight illuminated only by the faint glow of the terminal screens.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium exterior shot looking past the rusted skeleton of an old boxcar toward the van parked deep in the shadows. Above the railway siding, two Aegis pursuit drones sweep past the overhang, their searchlights cutting erratic arcs through the driving rain.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up interior shot of Nyx's face, illuminated by the cold blue light of a diagnostic handheld device. She watches the drone searchlights sweep overhead, her expression tight and calculating as she listens to the rotors fade into the distance.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium interior shot of Kael leaning back against the driver's seat, letting out a long, measured breath. He powers down the primary transmission deck and detaches the ruggedized cable from the diagnostic interface.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the van parked motionless beneath the decaying rail siding as the heavy rain drums rhythmically against the roof. The red tail lights blink off, leaving the vehicle entirely blended into the dark, industrial decay of the yard.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (guarded, low): "They've lost our trail in the old rail district. Cut the remaining transponders."
+• Kael (exhausted, analytical): "Radio silence confirmed. Let's see what we pulled from the acoustic dump before Vance moves his timeline up."

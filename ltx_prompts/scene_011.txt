@@ -1,0 +1,24 @@
+=== SCENE 011: Night Metro Station ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle upward dolly shot tracking the steep metal escalator descending from the upper concourse. Four tactical operatives in dark, unmarked ballistic trench coats step onto the moving treads in synchronized formation, their faces obscured by matte-black balaclavas and tactical optics. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium two-shot capturing Kael and Vex snapping their heads toward the mechanical grinding of the stairs. @Vex's jaw drops in horror as his breath catches; @Kael instantly slides the heavy cryptographic token into his inner ballistic-lined jacket pocket and reaches beneath his coat. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close tracking insert along the descending operatives' gloved hands and weapon rigs. The lead operatives draw suppressed submachine guns from beneath their outerwear, thumbing safeties off as crimson infrared targeting beams spear through the platform haze. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder perspective behind the lead operative looking down the tiled subterranean corridor. The lead operative gives a terse, two-finger tactical dispersion signal; the unit fans out across the platform columns, clearing angles with lethal economy. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up focusing on Vex grabbing Kael by the collar, panic hardening into stark sacrifice. @Vex shoves @Kael back toward the platform edge as the deep sub-bass vibration of an approaching inbound metro train rattles the tunnel walls. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide dynamic tracking shot down the platform centerline as the first suppressed rounds impact. A suppressed burst kicks ceramic shrapnel and white pulverized dust from the tiled pillar beside @Kael's ear as the two men dive for immediate cover behind an iron support beam. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Vex (choked panic and dread): "Aegis wet-work sweepers. They didn't tap the comms... they tagged my transit card."
+• Kael (low, urgent, and focused): "Maintenance tunnel behind the utility cage. Move now, Vex!"
+• Vex (fierce and resolute): "No exits! Hear that rail hum? The midnight freight line is pulling in. You get on that train, Kael—no matter what happens!"

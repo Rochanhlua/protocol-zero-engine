@@ -1,0 +1,22 @@
+=== SCENE 044: Getaway Van ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot inside the claustrophobic cabin of the getaway van, illuminated by the harsh glow of dashboard displays. @Kael slams his hands onto the custom console, typing a rapid sequence of commands into his ruggedized terminal.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up macro shot of a physical toggle switch being brutally flipped upward, triggering a flashing amber override light. A digital countdown flashes on the screen as the override protocol initiates against the garage firewall.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide exterior shot of the heavily reinforced garage entrance gate, glowing under red security strobes. A warning siren shrieks as the automated terminal interface flashes a simulated hazardous chemical spill warning across the facility grid.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle tracking shot focusing on the heavy steel entry barrier arm as it automatically retracts and locks open. Red safety lights blink furiously, signaling a high-priority environmental containment override across the garage sector.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium-close shot of Kael gripping the steering wheel with intense focus, his knuckles white. He stomps the accelerator down to the floorboards, revving the engine into a deafening roar.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Dynamic front-facing shot of the van's heavy front bumper lunging forward out of the shadows. The vehicle leaps across the concrete expanse, tires screeching as it charges directly toward the open security gate.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (intense, calculating): "Injecting the hazardous spill override into the local access controller. Gate's coming up now—hold on!"

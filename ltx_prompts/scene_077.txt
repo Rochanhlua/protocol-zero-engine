@@ -1,0 +1,23 @@
+=== SCENE 077: Central Core Terminal ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Kael standing over the main distribution terminal, bathed in the soft glow of the monitor. @Kael's fingers fly across the mechanical keyboard, entering the final broadcast sequence to push the evidence.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the screen displaying a terminal interface with real-world Rust networking logic and RFC 5737 dummy IPs. Text reads: `cargo run --release --bin publish_backdoor_proof --target 192.0.2.145:443` as data packets stream outwards.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the server core room as massive display arrays along the upper walls instantly update. Thousands of public mirror nodes and regulatory watchdog feeds flash green, accepting the cryptographic payload.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Nyx leaning against a support pillar, keeping watch while holding a encrypted relay transmitter. @Nyx watches the data upload complete on a handheld screen, offering a brief, relieved nod to @Kael.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael's face, reflected in the blinding white text of the successful global broadcast log. He takes a slow, steady breath as the weight of the moment finally settles over him.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot pulling back from the terminal as emergency red lights give way to steady white work lights. The broadcast signal locks in across the global internet grid, sealing Aegis's fate permanently.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (determined, resolute): "The backdoor proof is live. Every mirror node, every regulatory board, every developer on the planet just received the raw telemetry."
+• Nyx (relieved, sharp): "There's no burying this in red tape anymore, Kael. It's out in the open for good."

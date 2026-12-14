@@ -1,0 +1,24 @@
+=== SCENE 066: Cable Landing Vault ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the expansive cable landing vault, featuring thick, armor-plated optical lines feeding into massive distribution frames humming with high-frequency resonance. @Kael and @Nyx step out of the stairwell, moving quickly across the industrial grating floor past towering rows of server racks. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot focusing on the heavy armored optical conduits lining the reinforced concrete walls. Bright fiber-optic indicators pulse rhythmically through translucent sheathing, illuminating the high-ceilinged chamber in flashes of blue and amber. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael inspecting a primary distribution terminal, his eyes scanning real-time throughput metrics scrolling across the display. He traces his fingers along a heavy industrial junction box, verifying the physical integrity of the main trunk line. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Nyx keeping watch near the vault entrance, sweeping her tactical rifle and monitoring perimeter motion sensors on her wrist-mounted display. She taps her comms link, keeping a watchful eye on the reinforced access doors as warning lights strobe overhead. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael opening a tamper-proof service hatch on the main fiber router, revealing dense arrays of fiber patch cables and high-speed switching interfaces. He pulls a specialized fiber-tap harness from his tactical vest, preparing to bridge the air-gapped network segment. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the vault interior as Kael links his terminal directly into the core router while Nyx maintains defensive positioning. A terminal screen floods with green data streams, indicating successful physical connection to the global backbone. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (focused, tense): "This is it. The main distribution trunk. Every packet entering or leaving the continent passes right through these lines."
+• Nyx (urgent, sharp): "Make it fast, Kael. Internal sensors just flagged our entry into the vault. We've got minutes before Vance's security detail locks down this entire wing."
+• Kael (analytical, steady): "Interface connected. Bypassing root authentication now. Let's see how fast their global rollout daemon really is."

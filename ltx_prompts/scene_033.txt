@@ -1,0 +1,24 @@
+=== SCENE 033: Getaway Van ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot inside the cramped interior of the parked getaway van, illuminated by the cold blue glow of multiple modified monitors. @Kael hunches over his ruggedized laptop array, surrounded by tangled cables and high-gain receiver gear.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Kael's face, illuminated by the rapid flickering light of a high-gain audio spectrum analyzer. He adjusts a physical tuning dial on an external software-defined radio receiver connected to an acoustic directional array.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot looking directly at the laptop screen displaying a real-time waveform of incoming acoustic noise. The noisy audio wave spikes and shifts as the directional microphone locks onto the modulated frequency pattern echoing from the building's exhaust.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Macro close-up of a terminal window running a Rust script that filters environmental harmonics and decodes raw byte streams. Lines of hexadecimal data cascade down the screen at high speed as error-correction routines clean up the signal.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Kael gripping his headset mic tightly while tapping furiously on his mechanical keyboard. He checks the data integrity hash to ensure no packets are being corrupted by local acoustic interference from the street.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Kael's steady eyes reflecting the scrolling green code of the successful data reconstruction sequence. He exhales slowly, his expression tightening into a look of absolute concentration as the decryption buffer fills.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (intense, focused): "Got the carrier wave locked. Signal-to-noise ratio is razor thin, but the directional array is pulling it clean."
+• Nyx (cautious, urgent): "Watch the buffer, Kael. The acoustic path through the ventilation exhaust is bouncing off the sub-level concrete."
+• Kael (confident, low): "Filtering out the reverberation now. Master key chunks are assembling. Keep holding your position."

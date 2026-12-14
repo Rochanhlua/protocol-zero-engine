@@ -1,0 +1,23 @@
+=== SCENE 041: Getaway Van ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Kael hunched over his ruggedized laptop inside the dimly lit van, illuminated by flickering green terminal text. His fingers fly across the mechanical keyboard while his eyes dart across scrolling telemetry data feeds.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the laptop screen displaying a tactical floor-plan map with red indicator blips converging on Sub-Level 4. Multiple armed operative icons rapidly close the distance toward @Nyx's blinking position.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium-close shot of Kael snatching up his encrypted handheld radio, thumbing the transmit button. He leans in close to the mic, his face carved with intense focus and immediate urgency.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the van interior, showing monitors flashing warning lights as heavy rain drums relentlessly against the roof. @Kael shifts the van into gear, revving the engine as he tracks the external security feeds.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Kael's eyes reflecting the frantic red status lights of the vehicle's diagnostic dash. He grips the steering wheel tightly, jaw clenched as he awaits @Nyx's radio response.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot pushing in on Kael as he slams his foot onto the accelerator pedal, preparing to breach the garage gate. He locks his gaze on the subterranean parking camera feed, ready to move.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (urgent, warning): "Nyx, abort your current route. Tactical teams are moving down the main stairwell and blocking the west corridor."
+• Kael (determined, steady): "You've got three squads converging on your position. Drop down to the sub-basement access ladder immediately—I'm bringing the van to the lower exit."

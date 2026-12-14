@@ -1,0 +1,23 @@
+=== SCENE 076: Server Core ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the main subterranean server core hall bathed in flashing red emergency beacons. Massive cooling towers spin down to a halt, venting pressurized steam that billows across the metal floor. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of a primary distribution rack displaying cascading system-level failure alerts on glowing LED panels. Error codes scroll rapidly before cutting to dead black as the master firmware push aborts globally. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot of Director Vance marching furiously down the catwalk toward the silent terminal. @Vance holsters his sidearm, his face illuminated only by the dying crimson warning lights of the console. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Vance's hands gripping the cold steel railing as he glares down at the empty terminal. He punches the railing in frustration, watching the last remnants of the update daemon crash. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide panoramic shot of the server room echoing with the hum of dying auxiliary generators. Security guards mill about in confusion, unable to track the escapees through the lingering smoke. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of a broken terminal interface displaying a permanent 'REVOKED' status stamp in bold white text. The screen flickers once and goes dark, symbolizing the total collapse of Aegis's global network control. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Director Vance (furious, disbelieving): "Status report! Bring the deployment servers back online immediately!"
+• Security Guard (tense, hesitant): "Sir, we've lost root access across all nodes. The global firmware push has completely aborted."

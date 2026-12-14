@@ -1,0 +1,24 @@
+=== SCENE 063: Station Transformer Yard ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the cavernous station transformer yard filled with towering metal cooling fins and humming high-voltage substations under the heavy storm. @Nyx and @Kael dash low between massive concrete transformer blocks, avoiding the sweeping beams of automated security floodlights. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Nyx kneeling in front of the primary auxiliary power distribution panel with a weather-sealed toolkit. She pops open the heavy steel access hatch, revealing a dense tangle of industrial busbars and circuit breakers. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael scanning the facility schematics on his ruggedized terminal while keeping watch. He highlights the emergency cut-off sequence, pointing out the specific master breaker terminal to @Nyx. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Extreme close-up of Nyx's gloved hands inserting a specialized heavy-duty bypass probe into the auxiliary grid controller. She overrides the primary safety interlocks, triggering a manual isolation sequence that cuts power to the exterior cameras. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of the overhead security cameras abruptly spinning down and going completely dark across the yard. The humming sound of the high-voltage transformers drops to a deep, muffled thrum as backup generator circuits kick in. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot as Kael and Nyx pivot away from the transformer bank and sprint toward the maintenance conduit entrance. They disappear into the shadowed shadows of the service annex as the facility perimeter plunges into blind darkness. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (low, urgent): "Auxiliary grid is dead ahead. Cut the main feed before the internal watchdog flags the power drop."
+• Nyx (focused, sharp): "Bypassing the safety interlocks now. Feeding a looping telemetry signal back to the control room."
+• Kael (relieved, steady): "Cameras are offline. We are off the grid. Let's move to the intake conduit before they dispatch a manual inspection."

@@ -1,0 +1,23 @@
+=== SCENE 078: Station Floor ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium wide shot of Director Vance standing on the upper control platform, staring in disbelief at his personal tablet. @Vance's face turns pale as emergency news alerts flood his screen, announcing the total collapse of Aegis stock and regulatory shutdowns. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Vance's hands tightly gripping the edges of the metal control console until his knuckles turn white. He tries to tap a recovery command, but the terminal flashes a stark, permanent revocation error. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot of Nyx standing near the lower catwalk access, pulling the safety pin on a heavy tactical smoke canister. She drops the canister onto the concrete floor, instantly filling the lower hall with a thick, opaque white fog. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the server floor as billowing smoke rolls across the room, obscuring the advancing security guards. Elite guards stumble and cough in the dense haze, losing sight of @Kael and @Nyx completely. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael grabbing his ruggedized terminal and pulling back the heavy sliding door leading to the exterior exit stairs. He casts one final glance back at the smoke-choked facility before slipping out into the open air. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot from high above the station floor looking down through the haze as red emergency klaxons finally fall silent. @Vance stands entirely alone in the dimming light, utterly defeated as his empire dissolves around him. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Director Vance (furious, in disbelief): "No... No, that's impossible. They've revoked the entire master authority! Lock down the gateways!"
+• Nyx (confident, urgent): "Time to go, Kael. The smoke's holding, but we need to move before they clear the fog."

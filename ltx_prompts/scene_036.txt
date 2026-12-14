@@ -1,0 +1,23 @@
+=== SCENE 036: Aegis Operations Center ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing shot of the vast, high-ceilinged Aegis Operations Center filled with rows of glowing holographic displays and frantic analysts. Engineers pivot in their ergonomic chairs as automated warning sirens begin to strobe an amber alert across the floor. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on a senior security engineer's primary monitoring station displaying a 3D structural wireframe of Server Vault Sub-Level 4. A series of anomalous harmonic resonance curves pulsate in red along the server cooling chassis telemetry lines. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot following a lead technician rushing across the glossy floor toward a raised central command dais. The technician holds a ruggedized data tablet flashing with high-priority intrusion warnings and acoustic anomaly flags. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on the senior technician's hand tapping the main console to escalate the alert to upper-level management. A secure communication link opens to the director's private terminal, transmitting the real-time sensor diagnostic breakdown. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot looking at a massive wall-mounted tactical display showing structural sensor feeds from the vault. The system highlights the precise cabinet housing the acoustic transducer beacon with a flashing containment warning. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of the operations lead standing before the primary console, speaking urgently into a built-in station microphone. He initiates a facility-wide diagnostics trace to isolate the source of the unauthorized mechanical resonance. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Security Lead (urgent, alarmed): "Sir, we're tracking persistent harmonic resonance irregularities originating directly from Server Vault Sub-Level 4."
+• Security Lead (tense, warning): "The cooling assembly fan modulation doesn't match standard operational parameters. Someone is pulling data via acoustic side-channel extraction."

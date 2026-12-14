@@ -1,0 +1,25 @@
+=== SCENE 019: Nyx's Hardware Lab ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up on Nyx swinging a secondary terminal monitor around on an articulated hydraulic arm, highlighting a hierarchical PKI block diagram. @Nyx brings up a fragmented cryptographic certificate tree, highlighting a red missing parent node labeled Root Authority CA-0.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder insert showing the dual-screen terminal dumping broken RSA-4096 / Ed448 authority metadata, flagging missing root signature proofs. @Kael leans over the console, scrubbing through the extracted firmware headers as automated verification scripts continuously fail on a missing offline master hash.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium two-shot tracking Kael as he rubs his temple, bathed in the amber glow of the diagnostic suite while Nyx disconnects the hardware probe harness. @Nyx drops the micro-probe onto a magnetized tray, turning her chair toward @Kael with a severe, cold realization.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Kael's eyes reflecting lines of static disassembly code halting at an unresolved hardware security module signature constraint. @Kael taps the keyboard, tracing the revocation payload requirements to an isolated hardware HSM with no external routable interface.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle dolly shot as Nyx strides over to a rusted filing cabinet and pulls down a glowing transparent architectural projection of Aegis Tower. @Nyx illuminates Sub-Level 4 on the architectural blueprint, revealing a concrete-encased cold room completely decoupled from building telecom trunks.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Tight profile shot on Nyx looking back toward Kael, neon ambient spill highlighting the sharp contours of her face. @Nyx taps two fingers against the vault schematic, locking eyes with @Kael as the gravity of an unavoidable physical breach settles over them.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (sharp, analytical, frustrated): "The token only carries the half-key receiver stub. We can witness their backdoor in transit, but we can't mathematically prove Vance orchestrated it without the root signing key."
+• Kael (analytical, tense): "Then we pull the root signature off their distribution mirrors or query the certificate transparency logs."
+• Nyx (blunt, grim, decisive): "There are no mirrors, Kael. Vance isn't stupid. The master signing HSM is completely air-gapped inside the core vault at Sub-Level Four of Aegis Tower. No uplink, no copper, no fiber."
+• Kael (resolute, quiet realization): "Which means no remote kernel exploit can touch it. If we want the root key to burn this network, we have to go inside and bridge the air-gap ourselves."

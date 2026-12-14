@@ -1,0 +1,25 @@
+=== SCENE 021: Nyx's Hardware Lab ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot across Nyx's cluttered subterranean workshop, past workbenches littered with oscilloscopes, dismembered badge readers, and soldering stations, toward a glowing 3D wireframe schematic of Aegis Tower projected between Kael and Nyx. @Nyx spins the 3D architectural model with a stylus, slicing through upper glass executive tiers down into the reinforced subterranean foundations of Sub-Level 4.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot framing Nyx across the illuminated CAD model, her face etched with sharp focus as she points the stylus at a subterranean chamber highlighted in pulsing red. @Nyx marks the multi-stage security choke points on the schematic, including biometrics, armed checkpoints, and electromagnetic shielding around the central vault.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Kael holding a palm-sized custom hardware rig consisting of a piezoelectric transducer, magnetic mounting pads, and a custom microcontroller board. @Kael turns the device over in his calloused fingers, demonstrating how its contact pins interface directly onto the exterior metal housing of an industrial server chassis.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder insert looking at Kael's ruggedized terminal displaying an acoustic side-channel simulation with Fourier transform frequency waterfalls and binary demodulation pipelines. The display demonstrates simulated pulse-width modulation of cooling fan RPMs, transforming mechanical motor hums into decodable 128-bit key segments.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium two-shot of Nyx and Kael standing on opposite sides of the illuminated workbench, their expressions tight with mutual understanding of the operational risks. @Nyx checks a cloned Aegis corporate maintenance RFID badge against a portable badge cloner while @Kael tests the radio sync link on a tactical parabolic audio receiver.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle dolly shot pulling back as Nyx zips closed a heavy tool bag containing physical bypass equipment and Kael snaps shut his encrypted terminal lid. The pair grab their field kits in synchronized motion, cutting the holographic display lights and plunging the lab into deep amber standby shadows.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (analytical, pragmatic, focused): "Sub-Level Four is an engineered dead zone. Monolithic concrete, independent isolated power, zero external fiber feeds, and RF shielding thick enough to choke radar. Vance made certain standard remote injections can't touch it."
+• Kael (intense, confident, quiet): "We don't need a network cable if we hijack physical side-channels. Once you magnetically seat this transducer onto the signing rack chassis, it overrides the pulse-width modulation on the server cooling fans, encoding the private key into acoustic resonance."
+• Nyx (impressed, sharp, resolute): "The cooling fans become the transmitter. I slip inside disguised as routine mechanical maintenance, plant the transducer directly onto the rack, and get clear before harmonic telemetry flags their NOC."
+• Kael (determined, urgent, steady): "I'll park the van under the ventilation exhaust flue with a high-gain parabolic receiver. We capture the acoustic harmonic leak, reconstruct the root signing key in real-time, and pull Vance's global surveillance network down from the outside."

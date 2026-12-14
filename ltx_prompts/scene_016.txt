@@ -1,0 +1,25 @@
+=== SCENE 016: Safe House Workshop ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up framing Kael's profile against the ambient phosphor glow of the dual CRT monitor bank. @Kael runs a sandboxed test daemon, pairing the extracted Aegis firmware root with a simulated live TLS 1.3 handshake to trace key generation behaviour.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. High-angle screen insert over Kael's shoulder focusing on the sandboxed network analyzer and terminal trace logs. The terminal steps through the cryptographic exchange, revealing an intentional entropy bias that forces the session key to mirror a hardcoded Aegis derivation seed.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Extreme close-up of Kael's eyes reflecting scrolling disassembly code, his expression darkening with grim realization. @Kael pauses on a routine labelled 'sys_escrow_forward', watching the mock cipher suite quietly duplicate the private master secret into a covert packet header.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle tracking shot gliding past diagnostic hardware modules, breadboards, and blinking packet analyzer LEDs on the workbench. The sandboxed test stream completes instantly; the monitor spits out the mock encrypted packet alongside an unencrypted plaintext replica with zero latency penalty.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Tight macro focus on the terminal output as a summary banner populates across the green-tinted CRT glass. The screen flashes 'GLOBAL INSPECTION HOOK VERIFIED: PASSIVE DECRYPTION ENABLED', confirming universal interception capability across any network adopting the standard.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Pull-back medium shot showing Kael stepping back from the glow, reaching for a secondary ruggedized comms slate on the metal table. @Kael opens an encrypted terminal prompt, entering a localized mesh alias for @Nyx as he grabs his jacket and prepares to move.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (analytical, tense murmur): "Simulating the TLS handshake against the extracted root certificate. Let's see how the key exchange negotiates."
+• Kael (chilled, horrified realization): "The pseudorandom generator isn't random. It's mathematically biased to mirror an Aegis master seed... completely undetectable to the user."
+• Kael (grave, quiet fury): "Every HTTPS tunnel, banking portal, private message... unsealed in real time without raising a single flag."
+• Kael (urgent, resolute): "They murdered Vex to protect this rollout. I can't dismantle an air-gapped system alone... I need Nyx."

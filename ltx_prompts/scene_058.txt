@@ -1,0 +1,24 @@
+=== SCENE 058: Safehouse Warehouse ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Kael hunched over his workbench, illuminated by the harsh blue light of dual monitors. He rapidly inputs Rust system commands into a terminal, compiling a custom binary exploit targeting network daemon vulnerabilities.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Nyx at an adjacent workbench, her hands steady despite her injury as she solders micro-pins onto a circuit board. She carefully aligns a physical tap rig, attaching gold-plated connector probes designed for fiber-optic line interference.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder view of Kael's monitor showing real-time buffer overflow simulations against a mock Aegis router. Lines of low-level memory allocation code scroll past rapidly as the compiler outputs a successful test build.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Nyx lifting her finished hardware tap, inspecting the solder joints through a magnifying lens. She places the completed device into a padded Pelican case alongside several other custom intrusion tools.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael pressing 'Enter' to execute the final compilation script, watching the build logs verify successfully. He unplugs a hardware flashing module and slides the encrypted payload drive into his pocket.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the warehouse interior as both operatives pack their gear and prepare to move toward the exit. They gather their equipment in silence, the ambient sound of rain echoing through the vast, empty industrial space.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (focused, sharp): "Physical tap rigs are fully fabricated. Direct hardware injection is our only guaranteed bypass against their interior firewalls."
+• Kael (analytical, resolute): "I've compiled the kernel exploit to target their update daemon directly. Once we hook into the router, it'll inject a permanent revocation routine."
+• Nyx (confident, tactical): "Good. Let's pack up. We have to hit the coastal station before Vance locks down the regional feeds."

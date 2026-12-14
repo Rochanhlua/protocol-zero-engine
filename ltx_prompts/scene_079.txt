@@ -1,0 +1,23 @@
+=== SCENE 079: Rocky Coastline Pier ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the churning dark ocean crashing against the jagged concrete pillars of the coastal landing pier under a heavy rain. Wind whips across the water as foam sprays violently over the slick metal decking.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot of Kael and Nyx rushing down an exterior maintenance ladder attached to the side of the towering concrete pier. @Nyx favors her wounded shoulder slightly as she descends rapidly, while @Kael follows close behind with their rugged gear packs.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of a small, sleek black sea skiff bobbing aggressively on the heavy swells, secured to a rubber mooring bumper. The engine idles with a low, muffled hum as salt spray coats its carbon-fiber hull.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Kael jumping down into the rocking hull of the skiff, instantly grabbing the steering console to stabilize the craft. He reaches up a steady hand to help guide @Nyx down safely into the bouncing vessel.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Nyx pulling the manual mooring release cord, snapping the heavy nylon tether free from the pier cleat. The skiff surges forward instantly as @Kael throttles up the electric-hybrid outboard motor.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot from behind the skiff as it cuts a sharp wake through the dark coastal waters, rocketing away from the looming station toward the open sea. The red and white emergency lights of the facility rapidly shrink into the distance against the stormy horizon.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (relieved, breathless): "Coast is clear behind us. Cast off before the harbor patrol realizes we took their only escape route."
+• Kael (determined, calm): "Hold on tight. We're heading straight into the shipping lanes—radar won't pick us up in the swell."

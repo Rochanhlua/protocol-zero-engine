@@ -1,0 +1,24 @@
+=== SCENE 010: Night Metro Station ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Tightly framed medium close-up tracking Vex's trembling face under harsh amber flickering lights. @Vex leans in closer to @Kael, his eyes darting frantically toward the empty platform tunnels while spittle forms at the corners of his mouth. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder perspective framing Kael's stern, focused countenance against the tiled pillars. @Kael listens with rigid intensity, his jaw tightening as the full systemic scale of the breach registers on his face. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Extreme close-up macro insert focusing on Vex's weathered hands slipping inside his wool coat lining. @Vex unclasps a lanyard and extracts a matte black, milled-aluminum hardware security token etched with faint Aegis prototype markings and tamper-evident copper tape. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle medium two-shot capturing the physical handoff under the humming sodium tube lighting. @Vex urgently forces the heavy metal token into @Kael's gloved palm, gripping @Kael's wrist with desperate, white-knuckled pressure. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Macro detail shot looking down at Kael's fingers closing over the cold cryptographic token. @Kael turns the device over, noting an embedded micro-die interconnect and a blinking single-state amber indicator diode. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide tracking shot pulling back across the desolate platform as an ominous distant clatter echoes down the escalator shafts. @Vex pulls his coat collar tight against the freezing draft, glancing nervously over his shoulder toward the concourse stairs. Crowded urban background with blurred commuters and pedestrians walking past, shallow depth of field.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Vex (feverish and trembling): "They're pushing the protocol standard worldwide under the guise of an emergency quantum-readiness mandate. Once deployed, Aegis holds the signing authority for all global transport encryption."
+• Kael (grim realization): "A systemic master key disguised as an infrastructure upgrade. Every encrypted packet on Earth, exposed in real time."
+• Vex (desperate and pleading): "This prototype key holds the raw firmware image and the mathematical derivation curve Vance used to build the backdoor. Extract the microcode, Kael. Prove what they've done before they turn the key."

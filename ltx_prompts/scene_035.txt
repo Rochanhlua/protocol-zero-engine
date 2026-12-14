@@ -1,0 +1,23 @@
+=== SCENE 035: Getaway Van ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide interior shot of the darkened getaway van, illuminated only by the harsh blue glow of Kael's high-contrast terminal screens. @Kael furiously taps keyboard shortcuts, executing custom DSP filter scripts to process the raw audio feed coming from the acoustic receiver.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on the primary monitor displaying a real-time Fast Fourier Transform (FFT) spectrogram scrolling across the dark interface. Faint harmonic spikes in the audio spectrum resolve into distinct binary byte streams as the filtering algorithms strip away background white noise.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Macro shot of Kael's hands moving rapidly across the mechanical keyboard, executing a Rust-based decryption utility. Terminal lines scroll past at high speed, displaying checksum verifications and raw cryptographic memory dumps filling up the terminal window.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder medium shot looking at the terminal screen as a progress bar hits 100% completion. The interface flashes green, prompting a successful reconstruction notification for the master signing key file.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Kael's face, illuminated by the flashing terminal output as he leans in closer to inspect the cryptographic hash. He lets out a slow, controlled breath, verifying that the checksum matches the expected Aegis root authority signature.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the van interior as Kael hits his headset comms button to establish a secure link back to Nyx. He glances at the van's external security monitor, noting the shifting patrol routes reflected on the outer perimeter cameras.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (relieved, focused): "DSP filtering is cleaning up the acoustic bleed. I've got the raw byte stream mapped."
+• Kael (intense, triumphant): "Reconstruction complete. I'm looking at the verified master signing key right now. We got it, Nyx."

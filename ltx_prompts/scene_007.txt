@@ -1,0 +1,25 @@
+=== SCENE 007: Kael's Basement Rig ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot panning across Kael's dual CRT displays as an emergency interrupt halts the background kernel build. A low-frequency alert tone pulses through the studio monitors as an unrouted UDP socket listener pops a high-priority terminal prompt.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Macro close-up on the active terminal window showing raw incoming ASCII armored ciphertext. The terminal auto-executes an ephemeral PGP decryption routine against a zero-trust one-time pad bound to interface address 198.51.100.89.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot tracking Kael leaning forward over his mechanical keyboard. Plaintext renders across the screen line by line, marked with the cryptographic signature of 'VEX'—a former Aegis senior architect.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Tight focus on the terminal screen as the decrypted message displays precise rendezvous instructions. The message reads: 'They know someone pulled the timing diff. Night Metro platform 3, lower tier. 15 minutes or it's buried forever.'
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up on Kael's face, his eyes reflecting the rapid wipe sequence of the self-destructing text buffer. @Kael taps three rapid keystrokes to commit his disassembly notes to an encrypted NVMe drive on a lanyard around his neck.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide low-angle shot as Kael pushes away from the desk and grabs a weatherproof coat from a rack. He severs the external fiber transceiver, drops the workstation into an automated scrub loop, and heads toward the exit stairs.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Vex (urgent and raspy via synthesized text terminal): "Kael. If you found the 42-millisecond delta, Aegis telemetry already flagged your scraping thread at the distribution mirror."
+• Kael (stunned and tense): "Vex... The lead cryptographer who vanished off Aegis's internal directory last winter. He's still alive."
+• Vex (dire and commanding): "Night Metro, platform three. Under the central tiles. Don't carry any powered radio transceivers. Come alone."
+• Kael (resolved and guarded): "He burned a direct one-time pad to reach me. If he's risking line-of-sight contact, the backdoor goes all the way to the top."

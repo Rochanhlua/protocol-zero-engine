@@ -1,0 +1,20 @@
+=== SCENE 080: Open Sea ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide drone shot of the grey, swelling open ocean as the first pale rays of dawn pierce through heavy storm clouds on the horizon. A solitary sea skiff cuts a faint white line across the vast, rolling expanse of water, heading toward international shipping lanes.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot inside the bouncing skiff, showing Kael at the helm with salt-crusted hair, and Nyx seated opposite him. The digital marine radio on the console flickers to life, broadcasting emergency news bulletins about the sudden collapse of Aegis Corp.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Nyx's hands holding their final encrypted hardware drives, her expression grim yet resolute. She pops open the waterproof housing of the cryptographic drive and drops the microchips directly into the churning wake of the boat.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Kael looking out over the endless horizon, letting out a long, quiet breath as he powers down the remaining comms. He shuts off the engine's navigation transponder, letting the skiff drift silently on the momentum of the morning tide.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide cinematic shot of the tiny sea skiff disappearing into the vast morning mist as the sun fully clears the ocean edge. The screen fades slowly to black as the distant sound of ocean waves drowns out all remaining electronic noise.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (quiet, reflective): "It's done. Every mirror network is pulling their updates now. Aegis is entirely blind."
+• Kael (relieved, calm): "Good. Let's drop the comms and go completely off-grid. We're finally free."

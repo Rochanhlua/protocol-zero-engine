@@ -1,0 +1,24 @@
+=== SCENE 069: Central Core Terminal ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of the central terminal screen displaying active command-line output with live packet routing data. @Kael's fingers fly across the mechanical keyboard, executing a series of low-level privilege escalation scripts.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Kael focused intensely on the multi-monitor display array, sweat beading on his forehead. Lines of Rust code compile in real-time, flashing green across the screen as the interface establishes root access.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot looking down at the hardware interface plugged directly into the station's fiber-optic router. Status indicator lights pulse rapidly, confirming data is flowing through the custom tap into the core network.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the server core, emphasizing the scale of the facility as warning klaxons begin to spin slowly. The ambient blue lighting of the server racks shifts to an amber alert state, indicating unauthorized core tampering.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up of Kael hitting the enter key with deliberate finality. A primary handshake verification prompt flashes on screen, turning from amber to solid operational green.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Dynamic push-in on Kael's face as he monitors the status output scrolling past on the main console. He takes a slow, steadying breath, confirming that the hardware interface has successfully hooked into the core routing daemon.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (intense, focused): "Interface locked into the root optical router. Injecting the kernel bypass payload now."
+• Nyx (tense, warning): "Hurry, Kael. The security alarms are tripping across the entire sector!"
+• Kael (relieved, resolute): "Got it. We have administrative control. Setting up the revocation sequence."

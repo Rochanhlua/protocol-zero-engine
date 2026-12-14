@@ -1,0 +1,25 @@
+=== SCENE 017: Industrial District Scrap Yard ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing tracking shot gliding across towering stacks of rusted shipping containers under torrential rain and flickering sodium vapor lamps. @Kael navigates through the industrial maze, pulling his damp collar high as steam vents hiss along puddles reflecting amber security lights.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle tracking shot following Kael's boots navigating greasy ballast stone and discarded crane chassis. @Kael pulls out a handheld software-defined radio scanner, watching real-time spectrum sweeps identify hidden tripwires and perimeter sensors.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Tight over-the-shoulder insert on the scanner display showing anomalous 433 MHz RF pulses embedded in nearby industrial scrap piles. The digital interface highlights an active microwave perimeter beam crossing between two half-buried steel freight boxes.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Kael pausing before a reinforced corrugated container, his breath misting in the freezing damp air. @Kael sidesteps an active buried pressure sensor and locates a concealed biometric touch plate disguised as a corroded junction box.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Kael's hand keying a rapid tactile pulse sequence into the metal panel, followed by a hidden speaker clicking to life. A tiny pinhole camera hidden inside a bolt head swivels minutely, scanning @Kael's face with an invisible infrared flash.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. High-angle shot looking down as a heavy hydraulic floor plate disguised as rusted iron decking slides back with a dull mechanical groan. A subterranean stairwell bathed in dim cyan workspace lighting reveals itself; @Kael descends into the subterranean bunker as the hatch begins sealing shut.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (cautious, analytical murmur): "Sub-gigahertz pulses every three meters. She's turned the entire perimeter into a passive acoustic radar."
+• Nyx (filtered through hidden comm speaker, sharp and vigilant): "Step thirty centimeters to your left, Kael. Unless you want sixty thousand volts grounding through your boots."
+• Kael (low, tense, grim): "Vex is dead, Nyx. Aegis took him down at the metro. The backdoor in their standard is live, and it's worse than we thought."
+• Nyx (filtered through speaker, urgent and sober): "Hatch is unlocked. Get down here before drone thermals lock onto your silhouette."

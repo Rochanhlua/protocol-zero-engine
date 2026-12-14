@@ -1,0 +1,24 @@
+=== SCENE 020: Aegis Boardroom ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide low-angle tracking shot through the monolithic Aegis executive boardroom, looking past dark obsidian tables toward a sweeping panoramic window overlooking the neon city storm. A colossal curved holographic display wall visualizes global network telemetry, depicting worldwide fiber trunks and cryptographic certificate migration graphs reaching 84 percent completion. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Director Vance standing rigidly with hands clasped behind his tailored coat, his silhouette framed against glowing topological telemetry maps and dummy IP routing blocks. @Vance studies the telemetry streams impassively as automated protocol adoption metrics tick steadily upward across global exchange nodes. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder insert focusing on the primary console display as Vance brings up an incident report detailing the subway platform engagement. The screen flashes biometric post-mortem confirmation for @Vex alongside an alert indicating an unrecovered prototype hardware key and an unidentified fleeing subject. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on Vance's calm, severe face, illuminated by the cold blue and amber reflections of the global rollout countdown ticking down to seventy-two hours. @Vance narrows his eyes slightly, calculating the risk profile of the missing prototype token against the impending deployment window. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium two-shot panning from Vance to his tactical security chief standing at strict parade rest beside the recessed doorway. The security chief provides a brief non-verbal nod of compliance as @Vance turns slowly, radiating quiet, unyielding authority. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle slow push-in on Vance stepping closer to the holographic terminal, casting a dark shadow over the rotating globe. @Vance taps the interface with an authoritative gesture, locking the global deployment schedule into an unalterable forced queue. Corporate employees and armored Aegis security guards patrolling in the out-of-focus background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Director Vance (authoritative, cold, measured): "Eighty-four percent of continental gateway routers have accepted the Aegis TLS standard. In seventy-two hours, the legacy web goes dark, and our architecture becomes the world's singular nervous system."
+• Director Vance (stern, uncompromising, calculating): "Vex was a pathetic sentimentalist, but he did not die alone on that platform. A secondary target escaped with his diagnostic hardware token."
+• Director Vance (chilling, commanding, ruthless): "Correlate every credential Vex touched over the past five years. Track the token's serial, locate whoever is sheltering it, and sanitize them before they reach our perimeter."

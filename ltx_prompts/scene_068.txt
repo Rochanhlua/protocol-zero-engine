@@ -1,0 +1,24 @@
+=== SCENE 068: Server Core Catwalk ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of the expansive server core, featuring towering racks of optical routers bathed in pulsing blue light beneath a cavernous ceiling. @Nyx takes a tactical position on the elevated catwalk, raising her sidearm to provide cover while keeping watch over the approaches. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot focusing on Kael's determined face as he sprints across the open metal-grate walkway. He moves with urgent speed, gripping his hardware interface case tightly in one hand as he makes a beeline for the primary distribution console. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle shot looking up at Kael as he reaches the central control platform at the end of the catwalk. He slams his equipment case onto the steel desk, immediately lifting the lid to reveal custom-wired diagnostic modules. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up of Kael's fingers rapidly connecting specialized interface cables to the mainframe's primary data ports. Status LEDs flicker rapidly from red to steady green as the custom hardware handshake initiates successfully. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot showing Nyx scanning the upper gantry levels through her weapon's holographic sight. She maintains a steady vigil, her eyes darting across shadow-drenched catwalks while speaking into her comms link. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing shot of the server core layout, contrasting Kael working furiously at the terminal against Nyx guarding the perimeter. The immense hum of transoceanic fiber-optic conduits fills the room as they hold their vital positions. Technicians monitoring screens and tactical guards standing watch in the blurred background.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (urgent, focused): "I'm in position on the upper catwalk. You're clear to move, Kael—make it count."
+• Kael (strained, resolute): "Interface is linked to the primary distribution router. I'm bypassing their root validation daemon now."
+• Nyx (sharp, warning): "Keep your eyes on the terminal. I hear movement on the service stairs above us."

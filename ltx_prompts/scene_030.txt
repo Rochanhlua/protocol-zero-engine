@@ -1,0 +1,24 @@
+=== SCENE 030: Vault Air-Lock ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide establishing shot of the heavy, cylindrical air-lock chamber with thick steel bulkheads and frosted containment seals. @Nyx steps through the outer antechamber door and pulls the massive inner hatch closed behind her, securing the manual locking wheel.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on the digital pressure-gauge panel mounted beside the inner vault seal, showing atmospheric stabilization levels. @Nyx punches a manual purge sequence onto the keypad, initiating the sub-zero atmospheric equalization cycle.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of Nyx standing rigidly as heavy overhead vents emit a deafening hiss of pressurized nitrogen gas. Frost rapidly forms along the edges of the steel seals and over the shoulders of her tactical jacket as the ambient temperature plunges.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Macro close-up of the temperature readout dropping rapidly into negative digits, accompanied by blinking blue warning lights. @Nyx checks her wrist terminal to monitor her suit's thermal regulators against the sub-zero drop.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder perspective looking toward the inner vault door as the heavy locking pins retract with a synchronized mechanical clunk. The thick insulation seal releases a final plume of dense white condensation into the cramped air-lock space.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot as the heavy inner vault door swings open, revealing the cavernous, blue-lit server core housing the primary root keys. @Nyx adjusts her grip on her sidearm and steps past the threshold into the freezing core vault.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Nyx (focused, strained): "Initiating air-lock pressurization cycle. Ambient temperature is dropping fast."
+• Kael (concerned, quiet): "Watch your thermal levels, Nyx. Sub-zero containment will drain your suit battery if you linger too long."
+• Nyx (steady, resolute): "Thermal regulators are holding. Inner vault seals are cycling open now."

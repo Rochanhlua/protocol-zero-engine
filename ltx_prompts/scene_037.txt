@@ -1,0 +1,23 @@
+=== SCENE 037: Broker Safehouse ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Wide shot of a cluttered, dimly lit urban safehouse interior filled with multiple glowing monitors and discarded schematic blueprints. A shady broker sits hunched over a sleek terminal, illuminated by the cold blue light of incoming financial data feeds.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on the broker's face, bathed in the glow of a secure corporate communication window. He smirks, confirming the completion of the vault floor plan transaction and the receipt of an incoming asset transfer.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium tracking shot as the broker stands up from his desk and reaches for a secure encrypted satellite phone. He dials a direct priority line straight to Aegis corporate command to cash in the secondary bounty.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Close-up on the encrypted phone screen displaying an outgoing connection status to Director Vance's private office. The call connects instantly as the broker prepares to trade the extraction route details for top dollar.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot looking at the terminal display as the broker uploads Nyx's encrypted traversal maps. Progress bars fill rapidly, officially burning the extraction route and sealing the operatives' fate.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium shot of the broker leaning back with a cold, satisfied grin as the file transfer completes successfully. He disconnects the terminal and watches the digital bounty funds settle into an offshore wallet.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Broker (calculating, greedy): "Director Vance? You're looking for the structural blueprints and extraction vectors for Sub-Level 4. I have everything right here."
+• Broker (cold, transactional): "For the right corporate bounty, their entire escape route is yours. Consider it payment received."

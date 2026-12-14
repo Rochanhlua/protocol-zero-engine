@@ -1,0 +1,25 @@
+=== SCENE 002: Getaway Van ===
+
+[Shot 1 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Interior handheld tracking shot from the rear cargo bay, framing Kael slamming the sliding side door shut against sheeting rain and diving into the driver's bucket seat. @Kael hits the push-to-start ignition switch; the engine roars to life with high-pitch turbo whine as instrument consoles glow electric blue across the dashboard.
+
+[Shot 2 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Low-angle exterior tracking shot beside the rear tires as the van launches forward. Rear wheels spin against slick wet asphalt, kicking up spray before biting traction and rocketing the van out of the alley into torrential downtown traffic.
+
+[Shot 3 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Medium close-up inside the cargo hold on Nyx leaning back against an equipment rack, illuminated by red dome utility lights. @Nyx grits her teeth and rips open a tactical trauma dressing with her teeth, wrapping the pressurized bandage around her blood-soaked shoulder graze.
+
+[Shot 4 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Over-the-shoulder shot past Kael's hands gripping the wheel, looking through the rain-streaked windshield into dense neon traffic. The auxiliary dash tablet flashes amber alerts as an RF sensor detects multiple high-frequency radar sweeps locking onto the vehicle chassis.
+
+[Shot 5 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. High-angle drone-POV shot swooping through misty skyscrapers directly above the speeding van. Two sleek matte-black Aegis pursuit drones bank hard through the downpour, their ventral gimbal cameras projecting infrared targeting lines onto the van's roof.
+
+[Shot 6 | 5s]
+VISUAL PROMPT: Cinematic cyberpunk noir, 35mm film, photorealistic. Interior two-shot looking forward between the front seats, capturing Kael checking the side mirrors and Nyx crawling up toward the console. @Kael aggressively downshifts and weaves between two automated transit haulers while @Nyx snaps an interface cable from the stolen HSM into the ruggedized terminal rack.
+
+--- DIALOGUE (Add in Voice / Lip-Sync Box) ---
+• Kael (urgent and focused): "Keep pressure on that arm! We've got corporate sweepers painting our tail."
+• Nyx (strained and defiant): "Bandage is holding. Two Aegis tactical quad-rotors dropping from the upper transit tier."
+• Kael (calculating): "Thermal locks. They won't risk firing kinetic rounds into public traffic until the bridge."
+• Nyx (grim warning): "Then floor it, Kael. We're thirty seconds from open sky on the overpass."
