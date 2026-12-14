@@ -1,0 +1,50 @@
+{
+  "scene": 38,
+  "location": "Aegis Operations Center",
+  "shots": [
+    {
+      "camera": "Wide establishing shot of the vast, high-ceilinged Aegis Operations Center filled with glowing wall monitors and frantic engineers.",
+      "action": "Red security lights flash overhead, casting a sweeping crimson hue across the sprawling tactical command floor.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot of Director Vance stepping out from his private glass-walled office onto the central balcony.",
+      "action": "Vance strides forward with cold authority, looking down at the rows of frantic system operators below.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on Director Vance's calculating face as he receives the incoming broker transmission on his wrist terminal.",
+      "action": "He reads the decrypted text containing the exact extraction route, a chilling smile touching the corner of his mouth.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of a lead tactical commander at the main console gesturing urgently toward the floor layout maps.",
+      "action": "Operators frantically type commands into their terminals, rerouting tactical units to seal off all subterranean exits.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle dynamic shot looking up at Director Vance as he leans over the balcony railing to issue his commands.",
+      "action": "He speaks into a direct-line broadcast mic, activating the facility-wide lockdown protocols across every zone.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up on heavy-duty motorized blast doors dropping down along the sub-level corridors.",
+      "action": "Thick steel bulkheads slam shut with a thunderous mechanical crash, completely sealing the subterranean vault levels.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Director Vance",
+      "voice_id": "bm_george",
+      "emotion": "cold, authoritarian",
+      "text": "The broker has delivered their exact coordinates. Seal every bulkhead and lock down Sub-Level 4 immediately."
+    },
+    {
+      "speaker": "Director Vance",
+      "voice_id": "bm_george",
+      "emotion": "calculated, ruthless",
+      "text": "Do not let a single intruder leave this facility alive. Eradicate them all."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "scene": 47,
+  "location": "Underground Parking Garage",
+  "shots": [
+    {
+      "camera": "Interior wide shot of the van's cargo bay as Nyx tumbles inside across the metal flooring.",
+      "action": "Nyx hits the deck hard, stifling a sharp gasp of pain as blood begins soaking through the tactical wrap on her shoulder.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up shot of Kael's hands violently shifting the heavy gear lever into drive while checking the rearview mirrors.",
+      "action": "Sparks fly from the rear bumper as enemy rounds rake across the body panels, puncturing the taillight housing.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium-wide exterior shot of the van executing a rapid 180-degree turn under heavy suppressive fire.",
+      "action": "The vehicle tears rubber across the oil-slicked concrete, dodging concrete support pillars as security guards close in.",
+      "duration": 11
+    },
+    {
+      "camera": "Internal medium shot focusing on Nyx pressing her palm hard against her bleeding shoulder wound.",
+      "action": "Nyx grits her teeth against the agony, using her free hand to slam the heavy sliding door shut until the locking mechanism engages.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle tracking shot of the van as it accelerates down the interior lane toward the exit ramp.",
+      "action": "The engine roars to maximum RPM, kicking up a spray of water and exhaust fumes as it charges the final security gate.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up on Kael's face, illuminated by the flashing red security strobes reflecting off the dashboard.",
+      "action": "Kael grips the steering wheel with white knuckles, locking his eyes on the ramp leading up to the street level.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "strained, pained",
+      "text": "Ah\u2014damn it, got me. I'm in, seal the door!"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "urgent, resolute",
+      "text": "Hang on, holding pressure. We're breaking out now!"
+    }
+  ]
+}

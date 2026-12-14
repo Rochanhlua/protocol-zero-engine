@@ -1,0 +1,50 @@
+{
+  "scene": 51,
+  "location": "Highway Underpass",
+  "shots": [
+    {
+      "camera": "Wide tracking shot of the van as it plunges off the open highway into the shadowed concrete maw of a multi-lane highway underpass.",
+      "action": "The vehicle's headlights cut through the gloom, illuminating wet pavement and concrete pillars as it dives underground.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up interior shot of Kael's hands hitting the custom control deck mounted below the van's dashboard.",
+      "action": "He punches a heavy toggle switch labeled 'RF DUMP' and twists a rotary dial to maximum output.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of the van's interior dashboard as an array of LEDs flash violently, indicating active signal saturation.",
+      "action": "The digital spectrum analyzer readout spikes into the red, flooding the cabin with a harsh white electronic hum.",
+      "duration": 11
+    },
+    {
+      "camera": "External high-angle shot looking down at the entrance of the underpass as the three Aegis drones follow closely behind.",
+      "action": "The drones sweep toward the tunnel opening, their rotors tilting forward to maintain pursuit velocity.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of the lead drone's forward optical sensors as the high-intensity omnidirectional RF noise wave hits them.",
+      "action": "The tracking reticles on the drone's lens instantly shatter into static, and its indicator lights blink from red to amber error states.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide interior shot of the van racing deeper into the concrete tunnel while the red laser dots on the roof flicker and vanish.",
+      "action": "The vehicle pulls away into the darkness, leaving the blinded drones hovering disoriented outside the tunnel entrance.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "focused, intense",
+      "text": "Dropping wide-spectrum broadband noise. Flooding their optical arrays now."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "relieved, sharp",
+      "text": "Target locks are breaking. They're flying blind in the static. Keep pushing."
+    }
+  ]
+}

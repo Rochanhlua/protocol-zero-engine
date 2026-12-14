@@ -1,0 +1,50 @@
+{
+  "scene": 35,
+  "location": "Getaway Van",
+  "shots": [
+    {
+      "camera": "Wide interior shot of the darkened getaway van, illuminated only by the harsh blue glow of Kael's high-contrast terminal screens.",
+      "action": "Kael furiously taps keyboard shortcuts, executing custom DSP filter scripts to process the raw audio feed coming from the acoustic receiver.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on the primary monitor displaying a real-time Fast Fourier Transform (FFT) spectrogram scrolling across the dark interface.",
+      "action": "Faint harmonic spikes in the audio spectrum resolve into distinct binary byte streams as the filtering algorithms strip away background white noise.",
+      "duration": 11
+    },
+    {
+      "camera": "Macro shot of Kael's hands moving rapidly across the mechanical keyboard, executing a Rust-based decryption utility.",
+      "action": "Terminal lines scroll past at high speed, displaying checksum verifications and raw cryptographic memory dumps filling up the terminal window.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder medium shot looking at the terminal screen as a progress bar hits 100% completion.",
+      "action": "The interface flashes green, prompting a successful reconstruction notification for the master signing key file.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on Kael's face, illuminated by the flashing terminal output as he leans in closer to inspect the cryptographic hash.",
+      "action": "He lets out a slow, controlled breath, verifying that the checksum matches the expected Aegis root authority signature.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot of the van interior as Kael hits his headset comms button to establish a secure link back to Nyx.",
+      "action": "He glances at the van's external security monitor, noting the shifting patrol routes reflected on the outer perimeter cameras.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "relieved, focused",
+      "text": "DSP filtering is cleaning up the acoustic bleed. I've got the raw byte stream mapped."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "intense, triumphant",
+      "text": "Reconstruction complete. I'm looking at the verified master signing key right now. We got it, Nyx."
+    }
+  ]
+}

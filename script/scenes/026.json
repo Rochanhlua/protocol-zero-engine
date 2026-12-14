@@ -1,0 +1,56 @@
+{
+  "scene": 26,
+  "location": "Aegis Tower Service Elevator",
+  "shots": [
+    {
+      "camera": "Medium shot looking straight up into the narrow, vertical expanse of the Aegis Tower service elevator shaft, dimly lit by flickering emergency bulbs.",
+      "action": "Nyx climbs hand over hand up the vertical ladder affixed to the concrete shaft wall, her movement fluid and silent.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up shot of Nyx's hands wearing reinforced tactical gloves as she pulls open a heavy mechanical access hatch leading into the elevator control housing.",
+      "action": "She wedges the hatch open with a rubberized shim to prevent it from latching shut behind her.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot framing the complex array of industrial cabling and heavy-duty relay switches inside the manual override controller.",
+      "action": "Nyx pulls a compact circuit-board tap from her tactical vest and inserts its header pins directly into the elevator's primary bus controller.",
+      "duration": 12
+    },
+    {
+      "camera": "Insert shot of a small diagnostic LED on the hardware tap flashing from amber to a steady, encrypted green.",
+      "action": "Lines of real-world hex values and bus communication handshakes scroll across her wrist-mounted tactical display.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium-close shot focusing on Nyx's face, illuminated by the cold blue light of her wrist display as she taps her comms unit.",
+      "action": "She glances down toward the shaft below to ensure no counter-intrusion elevators are descending toward her position.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot from inside the dark service shaft as Nyx secures the bus interceptor and begins her descent toward Sub-Level 4.",
+      "action": "She drops smoothly onto the top of the stationary elevator car, crouching low to maintain cover.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "focused, deliberate",
+      "text": "Kael, I'm at the service elevator housing. Hooking the bus interceptor into the manual override now."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "analytical, tense",
+      "text": "I see the telemetry handshake. Bus traffic is routing through our proxy cleanly. You've successfully locked out remote car control."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "confident, low",
+      "text": "Good. Dropping down to Sub-Level 4 access corridor. Keep those security sensors spoofed on your end."
+    }
+  ]
+}

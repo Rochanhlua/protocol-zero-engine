@@ -1,0 +1,56 @@
+{
+  "scene": 6,
+  "location": "Kael's Basement Rig",
+  "shots": [
+    {
+      "camera": "Tight macro shot on the central monitor as terminal windows tile rapidly under keyboard shortcuts.",
+      "action": "Kael feeds the stripped shared library 'libaegis_net.so' into a static disassembler, decompiling raw ELF sections into structured assembly mnemonics.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot gliding across the dark workstation, capturing Kael's silhouette against amber phosphor and cyan hex dumps.",
+      "action": "Kael rapidly scrolls through function call graphs, filtering for cryptographic validation blocks where the timing disparity originated.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder close-up focusing on a specific assembly subroutine marked with an obfuscated offset.",
+      "action": "A debugger breakpoint hits right after the ephemeral key derivation; an unindexed branch bypasses standard buffer validation to call a sleep loop.",
+      "duration": 12
+    },
+    {
+      "camera": "Extreme close-up on the terminal screen highlighting the disassembly syntax and register allocations.",
+      "action": "The cursor highlights a bitwise AND masking operation that measures CPU cycle counter ticks, modulating clock cycles based on private key fragments.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle medium close-up on Kael, cold monitor reflections flickering across his focused expression.",
+      "action": "Kael leans closer, fingers resting stationary above the keys as the deliberate architecture of the covert channel becomes undeniably clear.",
+      "duration": 12
+    },
+    {
+      "camera": "Slow pulling wide shot framing Kael isolated amid towering racks of humming diagnostic hardware and tangled cables.",
+      "action": "He pipes the decompiled control flow graph into a persistent archive, leaning back as the full implication settles in the quiet basement.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "focused and methodical",
+      "text": "Symbols were stripped during compilation, but control flow graph analysis doesn't lie. Look at the prologue after the handshake."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "sharp revelation",
+      "text": "There. A masked bitwise comparison branching directly into an undocumented register call right inside the entropy pool."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "sober realization",
+      "text": "It's modulating network packet latency to leak private key bits across the wire. This wasn't an optimization bug\u2014it's an intentional architectural backdoor."
+    }
+  ]
+}

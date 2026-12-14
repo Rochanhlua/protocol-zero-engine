@@ -1,0 +1,56 @@
+{
+  "scene": 61,
+  "location": "Coastal Bluff Overlook",
+  "shots": [
+    {
+      "camera": "Wide establishing shot of a rocky coastal promontory overlooking a massive, high-tech submarine cable landing facility nestled against the crashing waves.",
+      "action": "Heavy rain drives down across the concrete compound, illuminating searchlights sweeping across razor-wire fences.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot of Kael and Nyx stepping cautiously out from behind a jagged rock outcropping.",
+      "action": "They crouch low against the wind, pulling their dark waterproof hoods tight over their heads to block the downpour.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael raising a military-grade monocular to his eye, peering down toward the heavily guarded compound below.",
+      "action": "He tracks the rotational pattern of automated security turrets positioned along the perimeter wall.",
+      "duration": 11
+    },
+    {
+      "camera": "POV shot through the monocular lens showing thermal signatures of armed guards patrolling near the main loading bay.",
+      "action": "The digital interface overlay highlights active motion sensors and encrypted communication relays.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium over-the-shoulder shot of Nyx unzipping a tactical pouch and pulling out an insulated wire cutter.",
+      "action": "She checks the charge on her handheld frequency jammer, glancing back at Kael with a sharp nod.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide cinematic shot looking down from the bluff as the van sits idling in the shadows behind them.",
+      "action": "Lightning flashes across the dark ocean horizon, casting a stark, fleeting silhouette over the entire facility.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "analytical, quiet",
+      "text": "Patrol intervals are down to four minutes. They've tightened security since the tower breach."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "calculating, steady",
+      "text": "They know we're hunting the seed. Once we cross that fence, we're entirely on our own clock."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "confident, focused",
+      "text": "Then let's disable their local relays and drop into the conduit before they even know we're inside."
+    }
+  ]
+}

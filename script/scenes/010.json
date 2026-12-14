@@ -1,0 +1,56 @@
+{
+  "scene": 10,
+  "location": "Night Metro Station",
+  "shots": [
+    {
+      "camera": "Tightly framed medium close-up tracking Vex's trembling face under harsh amber flickering lights.",
+      "action": "Vex leans in closer to Kael, his eyes darting frantically toward the empty platform tunnels while spittle forms at the corners of his mouth.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder perspective framing Kael's stern, focused countenance against the tiled pillars.",
+      "action": "Kael listens with rigid intensity, his jaw tightening as the full systemic scale of the breach registers on his face.",
+      "duration": 12
+    },
+    {
+      "camera": "Extreme close-up macro insert focusing on Vex's weathered hands slipping inside his wool coat lining.",
+      "action": "Vex unclasps a lanyard and extracts a matte black, milled-aluminum hardware security token etched with faint Aegis prototype markings and tamper-evident copper tape.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle medium two-shot capturing the physical handoff under the humming sodium tube lighting.",
+      "action": "Vex urgently forces the heavy metal token into Kael's gloved palm, gripping Kael's wrist with desperate, white-knuckled pressure.",
+      "duration": 12
+    },
+    {
+      "camera": "Macro detail shot looking down at Kael's fingers closing over the cold cryptographic token.",
+      "action": "Kael turns the device over, noting an embedded micro-die interconnect and a blinking single-state amber indicator diode.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide tracking shot pulling back across the desolate platform as an ominous distant clatter echoes down the escalator shafts.",
+      "action": "Vex pulls his coat collar tight against the freezing draft, glancing nervously over his shoulder toward the concourse stairs.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Vex",
+      "voice_id": "am_michael",
+      "emotion": "feverish and trembling",
+      "text": "They're pushing the protocol standard worldwide under the guise of an emergency quantum-readiness mandate. Once deployed, Aegis holds the signing authority for all global transport encryption."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "grim realization",
+      "text": "A systemic master key disguised as an infrastructure upgrade. Every encrypted packet on Earth, exposed in real time."
+    },
+    {
+      "speaker": "Vex",
+      "voice_id": "am_michael",
+      "emotion": "desperate and pleading",
+      "text": "This prototype key holds the raw firmware image and the mathematical derivation curve Vance used to build the backdoor. Extract the microcode, Kael. Prove what they've done before they turn the key."
+    }
+  ]
+}

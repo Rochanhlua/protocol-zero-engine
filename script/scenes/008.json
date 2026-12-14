@@ -1,0 +1,56 @@
+{
+  "scene": 8,
+  "location": "Neon Alleys",
+  "shots": [
+    {
+      "camera": "Low-angle exterior tracking shot following a heavy rusted metal fire door kicking open into a narrow, rain-drenched alleyway.",
+      "action": "Kael steps into the downpour, flicking up the collar of a high-density weatherproof coat while water cascades down corroded drainage pipes.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide tracking shot through reflections in iridescent oil puddles as neon signs flicker in amber and cyan overhead.",
+      "action": "A motorized Aegis municipal surveillance pod hums thirty feet up a utility pole, sweeping a wide cone of infrared light across the intersection.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up on Kael's collar where an array of high-intensity 940nm infrared LEDs pulses silently to bloom out optical sensor lenses.",
+      "action": "Kael hugs the brick wall along the shadow of an overhead HVAC duct, timing his strides against the mechanical rotation of the camera turret.",
+      "duration": 11
+    },
+    {
+      "camera": "High-angle crane shot looking down into the claustrophobic urban trench between tenement buildings choked with steam vents.",
+      "action": "Kael slips through a broken chain-link fence into a decommissioned maintenance corridor, completely vanishing from street-level sensor coverage.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium profile tracking shot moving with Kael as he jogs through the rain, his breath condensing in the frigid night air.",
+      "action": "He checks an analog mechanical wrist stopwatch, verifying his zero-emission transit window before approaching the transit plaza.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide establishing shot framing the cracked concrete descent to the Night Metro station glowing beneath flickering yellow tube lights.",
+      "action": "Kael rounds the final corner, scans the desolate street behind him for tailing drones or headlights, and descends quickly into the subway entrance.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "focused and whispered",
+      "text": "Aegis municipal sensors sweep the corridor every forty-eight seconds. Blind spot in the utility cut."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "tense and analytical",
+      "text": "Total radio silence. No cellular baseband, no rogue beacons. Just physical footprints."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "ominous and determined",
+      "text": "If Vex is breaking cover on an open platform, he knows the deployment clock has already started."
+    }
+  ]
+}

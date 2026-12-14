@@ -1,0 +1,56 @@
+{
+  "scene": 13,
+  "location": "Metro Train Interior",
+  "shots": [
+    {
+      "camera": "Kinetic interior dolly tracking shot rushing behind Kael as the train chassis bucks violently on the points switch.",
+      "action": "Kael scrambles up from the ribbed rubber flooring, slamming his palms hard against the rear door's reinforced rectangular viewport as traction motors roar to life beneath.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder medium shot through the scratched polycarbonate door glass looking back at the receding station platform.",
+      "action": "The illuminated platform rapidly shrinks into perspective; through the glass, Vex stands exposed beneath fluorescent floodlights, firing his sidearm until the slide locks dry.",
+      "duration": 12
+    },
+    {
+      "camera": "Tight telephoto exterior shot looking through the train door frame toward the center of the platform.",
+      "action": "Synchronized suppressed muzzle flashes erupt from the Aegis operatives' weapons; Vex's body recoils under multiple torso impacts before collapsing against the blood-spattered tiled pillar.",
+      "duration": 12
+    },
+    {
+      "camera": "Extreme close-up on Kael's face pressed against the cold glass vibrating with high-speed rail harmonics.",
+      "action": "Kael's knuckles turn white against the door handle; amber warning signals and tunnel cabling strobe across his wide, grief-stricken eyes as the platform disappears into total darkness.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide high-angle interior shot down the length of the deserted, sterile passenger car.",
+      "action": "Overhead emergency fluorescent tubes flicker erratically between sickly white and deep cyan as the automated train accelerates to maximum speed into the subterranean bedrock tunnel.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle medium close-up tracking Kael as he slumps down the stainless steel wall to the floor.",
+      "action": "Kael slides down to a seated crouch against the vibrating bulkhead, chest heaving with rapid breaths as he opens his trembling hand to reveal Vex's encrypted hardware token resting in his palm.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "choked with despair and adrenaline",
+      "text": "Vex! Get up... damn it, get up!"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "hollow whisper fading into breathless shock",
+      "text": "No... no, no, no..."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "low, resolute fury through clenched teeth",
+      "text": "Burn the root. I heard you, Vex. I'm going to tear Vance's empire apart."
+    }
+  ]
+}

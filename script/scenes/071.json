@@ -1,0 +1,62 @@
+{
+  "scene": 71,
+  "location": "Central Core Terminal",
+  "shots": [
+    {
+      "camera": "Macro shot of Kael's trembling finger hovering over the mechanical execute key.",
+      "action": "He presses down firmly, locking in the final Rust exploit command sequence into the terminal console.",
+      "duration": 11
+    },
+    {
+      "camera": "Terminal screen close-up displaying terminal text executing real-world exploit logic against the root daemon.",
+      "action": "Lines of code rapidly scroll down the screen: `unsafe { std::ptr::write_volatile(0x7fff5fb0ff00 as *mut u64, 0xdeadbeef); }` as memory buffers overflow.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the server core room as massive racks of fiber-optic routers flicker and reset.",
+      "action": "Indicator LEDs flash erratically from green to red, signaling the host operating system kernel panic across the entire array.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot of Kael monitoring the core exploit telemetry on a secondary display.",
+      "action": "A progress bar labeled 'KERNEL_EXPLOIT_PAYLOAD' hits 100%, bypassing root authentication protocols and seizing control of the global rollout daemon.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot focusing on Kael as he wipes sweat from his forehead with a sleeve.",
+      "action": "He exhales a heavy breath of relief, watching the automated distribution queues freeze in their tracks.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up of the global map interface showing active connection nodes instantly turning grey and disconnecting.",
+      "action": "The system prompt changes from a countdown timer to a static status read: 'DAEMON HALTED - ROOT ACCESS SECURED.'",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "intense, triumphant",
+      "text": "The kernel exploit is live. I've hooked the distribution daemon's memory space and injected the payload."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "relieved, breathless",
+      "text": "Did it stop the global push? Tell me we cut off the broadcast."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "steadfast, serious",
+      "text": "Execution successful. Administrative control of the rollout daemon is locked out. They can't push the update anymore."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "urgent, cautious",
+      "text": "Don't celebrate yet. Look up at the catwalk\u2014we've got company."
+    }
+  ]
+}

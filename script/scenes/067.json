@@ -1,0 +1,56 @@
+{
+  "scene": 67,
+  "location": "Station Security Core",
+  "shots": [
+    {
+      "camera": "Wide shot of the cavernous upper hallway in the security core, lined with brushed steel doors and flashing amber warning strobes.",
+      "action": "Nyx sprints up the metal-grate staircase, reaching the upper corridor intersection just as corporate tactical patrols round the far corner.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot focusing on Nyx's hands as she unclips a heavy cylindrical device from her tactical belt.",
+      "action": "She arms the acoustic flash decoy, setting a short three-second countdown fuse.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle shot looking up at the heavily armored security guards advancing down the corridor with raised rifles.",
+      "action": "The lead guard shouts hand signals to halt as a sudden high-intensity sound and blinding flash detonate behind them.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of the security squad leader as his tactical HUD glitches violently from the intense acoustic blast.",
+      "action": "The guards pivot instantly in the opposite direction, firing suppression rounds down an empty side hallway toward the decoy.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Nyx sliding smoothly behind a heavy concrete structural pillar while the guards are distracted.",
+      "action": "She taps her comms link to update Kael on their diverted pursuers, keeping her weapon trained on the corridor.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot of the upper hallway as the smoke clears, showing the tactical unit completely disoriented and moving away from the central core.",
+      "action": "Nyx slips silently out of cover, moving swiftly toward the catwalk leading back to the lower server vault.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "taunting, sharp",
+      "text": "Hey boys, look over here! You're barking up the wrong tunnel."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "tense, focused",
+      "text": "Status, Nyx? Did they take the bait?"
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "confident, urgent",
+      "text": "Hook, line, and sinker. The entire squad is heading down the east wing. Clear your end for another sixty seconds."
+    }
+  ]
+}

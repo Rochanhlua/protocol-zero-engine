@@ -1,0 +1,56 @@
+{
+  "scene": 15,
+  "location": "Safe House Workshop",
+  "shots": [
+    {
+      "camera": "Over-the-shoulder medium shot behind Kael, framing the dual monochrome CRT displays and rapid mechanical keystrokes.",
+      "action": "Kael inputs a low-level SPI memory extraction command; the sandbox terminal begins parsing raw flash memory blocks from Vex's token, streaming raw hexadecimal offsets across the phosphorescent screen.",
+      "duration": 11
+    },
+    {
+      "camera": "Macro close-up tracking the green text reflection dancing across Kael's pupils and wireframe glasses.",
+      "action": "The static disassembler reorganizes the raw memory dump into symbolic instruction blocks, pausing abruptly as an undocumented firmware section labelled '.aegis_sec' halts the automatic symbol resolver.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium profile dolly shot gliding across the workbench past glowing logic analyzer screens and cable spools.",
+      "action": "Kael leans forward, thumbing a hardware jog-dial to run an entropy distribution analysis across the unindexed memory partition, revealing a solid, near-maximum density cluster.",
+      "duration": 11
+    },
+    {
+      "camera": "Extreme close-up on the CRT monitor as Kael executes an interactive inspection script.",
+      "action": "The terminal splits to display an isolated cryptographic key header at offset 0x7F00, showing a 4096-bit hardcoded signature block bound to an embedded corporate root authority identifier.",
+      "duration": 12
+    },
+    {
+      "camera": "Slow forward push-in centering on Kael's stunned, illuminated face as his hands hover motionless over the keyboard.",
+      "action": "Kael freezes as the disassembly cross-references the certificate anchor with public internet standards tables, highlighting an intentional bypass hook in the root validation loop.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide atmospheric master shot from the doorway, capturing Kael solitary beneath the lone pendant work lamp in the shadowed workshop.",
+      "action": "The terminal flashes a completed status prompt reading 'ROOT SIGNING ANCHOR VERIFIED: AEGIS_GLOBAL_MASTER'; Kael slowly sinks back into his metal stool, grappling with the magnitude of the discovery.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "analytical, tense murmur",
+      "text": "SPI extraction clean. Partition zero looks like standard firmware, but sector four is hidden behind an undocumented memory boundary."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "growing shock, quiet realization",
+      "text": "Entropy spike at offset zero-seven-F-zero. That's not garbage data... it's a hardcoded master cryptographic root anchor."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "chilled, solemn conviction",
+      "text": "Vex didn't just take an encryption token. This is the root authority that can sign and compromise every secure connection on Earth."
+    }
+  ]
+}

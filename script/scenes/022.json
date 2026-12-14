@@ -1,0 +1,62 @@
+{
+  "scene": 22,
+  "location": "Staging Van Outside Aegis Tower",
+  "shots": [
+    {
+      "camera": "Exterior low-angle tracking shot through rain-slicked side streets toward the rear of a nondescript utility van parked in an alley shadow, with the monolithic, neon-crested facade of Aegis Tower looming ominously in the background.",
+      "action": "Rain sluices down the matte black corrugated side panels as muffled interior amber light flickers through the reinforced rear windows.",
+      "duration": 11
+    },
+    {
+      "camera": "Interior medium shot framing Nyx as she steps into the van's cramped staging bay, adjusting the heavy blue collar of a cloned Aegis corporate maintenance jumpsuit.",
+      "action": "Nyx pulls the front zipper closed, checks the embroidered corporate logistics patch on her breast pocket, and pins the cloned optical-RFID badge to her lapel.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking past Kael at a wall-mounted bank of ruggedized dual-screen terminals displaying live software-defined radio spectrum analyzers and exhaust shaft blueprints.",
+      "action": "Kael adjusts calibration dials on an SDR transceiver rack, locking center frequencies to monitor the building's acoustic resonance bands.",
+      "duration": 12
+    },
+    {
+      "camera": "Extreme close-up macro insert of Nyx's hands packing specialized physical bypass gear into a standard industrial multimeter casing.",
+      "action": "She conceals a silicone biometric overlay, magnetic electromagnetic probes, and the custom acoustic transducer inside the hollowed compartment before clipping it to her tool belt.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium two-shot of Kael handing Nyx an ultra-compact bone-conduction earpiece, their eyes meeting under the amber glow of the terminal displays.",
+      "action": "Nyx slots the earpiece into her left ear canal, while Kael taps his keyboard to verify an encrypted peer-to-peer radio link confirmed by a rising green waveform on the screen.",
+      "duration": 12
+    },
+    {
+      "camera": "Low-angle reverse tracking shot as Nyx grabs her heavy maintenance toolbag and pushes the van's rear doors open into the wet neon mist.",
+      "action": "Nyx pauses at the door threshold, pulling up her waterproof cap as cool rain mist swirls into the warm interior of the van before she steps down into the street.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "composed, professional, razor-sharp",
+      "text": "Cloned badge matches maintenance tier three. Turnstiles will accept the RFID payload, but the secondary checkpoint on sub-level two runs real-time biometric hashing."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "focused, tense, calculating",
+      "text": "I'm tethered to the exhaust plenum's acoustic signature on 433 megahertz. The moment you place the transducer on that signing chassis, my SDR waterfall will demodulate the key data packet by packet."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "confident, lethal, steady",
+      "text": "Once I clear the perimeter airlock, you'll have exactly ninety seconds before their environmental sensors notice the fan RPM fluctuations. Keep the engine idling."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "resolute, protective, quiet",
+      "text": "Comms are hard-locked on low-probability-of-intercept burst channels. Move clean, Nyx. I'll be watching every sector."
+    }
+  ]
+}

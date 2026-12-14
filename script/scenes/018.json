@@ -1,0 +1,62 @@
+{
+  "scene": 18,
+  "location": "Nyx's Hardware Lab",
+  "shots": [
+    {
+      "camera": "Wide establishing pan across a subterranean bunker packed with oscilloscopes, hot-air rework stations, and suspended copper mesh Faraday shielding.",
+      "action": "Kael steps off the metal rung ladder as Nyx pushes away from an ESD workbench, setting down a precision soldering iron with an inquisitive, sharp glare.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot tracking Kael as he reaches the central anti-static workbench and unrolls a velvet wrap to reveal Vex's prototype hardware token.",
+      "action": "Kael places the machined titanium module onto an ESD grounding mat; Nyx immediately circles the table, picking up an illuminated magnifying loupe to inspect the micro-milled chassis.",
+      "duration": 11
+    },
+    {
+      "camera": "Tight close-up on Nyx's nimble fingers attaching ultra-fine spring-loaded micro-probes to exposed gold test points on the perimeter of the token.",
+      "action": "Nyx connects the probe array to an FPGA logic analyzer while typing rapid initialization commands into a battered mechanical keyboard.",
+      "duration": 12
+    },
+    {
+      "camera": "Over-the-shoulder insert showing dual high-refresh monitors displaying a custom test harness generating TLS 1.3 handshakes against dummy endpoint 198.51.100.24.",
+      "action": "Terminal windows stream simulated multi-gigabit traffic via RFC 5737 subnets as side-channel power traces stabilize into a synchronized wave pattern on the adjacent digital phosphor oscilloscope.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium two-shot of Kael and Nyx bathed in cool monitor glow as an unexpected telemetry pulse flashes across the screen.",
+      "action": "The logic analyzer traces zero-delay key agreement signatures, bypassing ephemeral Diffie-Hellman parameters completely without throwing a single integrity error.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on Nyx's focused expression shifting from skeptical intensity to stunned realization, reflected in the amber status indicators.",
+      "action": "Nyx pulls off her anti-static wrist strap, leaning both palms against the bench as the terminal confirms passive, silent payload exfiltration across all test channels.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "steady, urgent, controlled",
+      "text": "Vex didn't just find a vulnerability, Nyx. Aegis hardcoded a master curve offset into the silicon. Look at the entropy pool."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "skeptical, focused, sharp",
+      "text": "Everyone claims they found a zero-day in standard curves until it turns out to be bad microcode. Let me drive the clock line."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "quietly resolute",
+      "text": "Run a simulated handshake against 198.51.100.24 with full cipher suite negotiation. Watch what happens on cycle four."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "shocked, breathless, grim",
+      "text": "Zero ephemeral entropy... the private session key just derived itself in deterministic plaintext. God. It's real. They can decrypt everything on Earth without leaving a trace."
+    }
+  ]
+}

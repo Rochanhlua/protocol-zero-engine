@@ -1,0 +1,56 @@
+{
+  "scene": 5,
+  "location": "Kael's Basement Rig",
+  "shots": [
+    {
+      "camera": "Over-the-shoulder tight macro on the primary vertical display displaying real-time packet stream output.",
+      "action": "A terminal window scrolls with rapid synthetic TLS handshake traces directed at dummy test harness 198.51.100.42, timestamps incrementing with microsecond precision.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot gliding along the clutter of the workstation desk, framing Kael in cold monitor-glow profile.",
+      "action": "Kael leans back slightly, eyes scanning the streaming telemetry before leaning forward to execute an automated statistical latency parser.",
+      "duration": 11
+    },
+    {
+      "camera": "Extreme close-up on the latency histogram window as dynamic bar graphs generate across the dark screen.",
+      "action": "The graph shows a clean cluster around 2.4 milliseconds, interrupted periodically by an unnatural, razor-thin spike pegged exactly at 44.4 milliseconds.",
+      "duration": 12
+    },
+    {
+      "camera": "Side-angle close-up framing Kael's hands over the mechanical keyboard and the adjacent monitor.",
+      "action": "Kael applies custom packet filtering parameters to isolate the TCP handshake extensions, stripping down payload segments to reveal deliberate wait states.",
+      "duration": 12
+    },
+    {
+      "camera": "Tight focus on Kael's analytical expression, eyes illuminated by green and amber diagnostic curves.",
+      "action": "He pauses typing, tilting his head slightly as the exact 42-millisecond differential repeats consistently across independent sandbox runs.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide reverse dolly shot pulling back between the humming server racks into the shadows of the basement.",
+      "action": "Kael sits solitary in his chair surrounded by the sprawling rig, while terminal panes automatically log the recurring timing anomaly into persistent storage.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "calm and analytical",
+      "text": "Local test harness baseline is steady at 2.4 milliseconds. But the moment the custom cryptographic extension initiates, the pipeline stalls."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "intrigued",
+      "text": "Exactly forty-two milliseconds of added delay. Not packet jitter, not memory contention. It hits predictably on every seventh handshake iteration."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "quiet realization",
+      "text": "An artificial sleep loop inside production-grade crypto. Someone engineered a covert timing channel directly into the transport standard."
+    }
+  ]
+}

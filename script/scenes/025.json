@@ -1,0 +1,56 @@
+{
+  "scene": 25,
+  "location": "Getaway Van",
+  "shots": [
+    {
+      "camera": "Medium shot inside the dark, cramped cargo area of the getaway van, illuminated only by the cold blue glow of multiple ruggedized monitors.",
+      "action": "Kael hunches over his workstation, rapidly typing commands into an open terminal while keeping a watchful eye on building schematics.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up insert shot of a multi-pane software interface displaying live security camera feeds and floor telemetry from Aegis Tower.",
+      "action": "A tracking cursor highlights Nyx's real-time position moving through the sub-level corridors.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot framing Kael's hands as he executes a script to inject a temporary timing delay into local security cameras.",
+      "action": "Lines of real-world packet routing code scroll across the screen alongside RFC 5737 dummy IP configurations.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium-close shot focusing on Kael's face as he leans closer to his headset mic, his expression tight with concentration.",
+      "action": "He tracks the building's guard patrol rotations, cross-referencing their movements with Nyx's current trajectory.",
+      "duration": 11
+    },
+    {
+      "camera": "Insert shot of a command-line interface running a custom Rust network utility displaying active socket connections.",
+      "action": "Data packets stream steadily, confirming the telemetry bridge to Nyx's field hardware remains stable.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot of the van interior as rain drums heavily against the metal roof, casting shifting shadows through the windshield.",
+      "action": "Kael taps his comms unit firmly and delivers updated timing coordinates to keep Nyx hidden from patrols.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "focused, urgent",
+      "text": "Nyx, I'm patching into the internal closed-circuit feed. Patrol unit just cleared the secondary stairwell."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "composed, low whisper",
+      "text": "Copy that. What's my window before the next rotation hits the corridor?"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "steady, calculating",
+      "text": "You've got roughly forty seconds. Move now before they loop back through the service sector."
+    }
+  ]
+}

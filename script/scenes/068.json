@@ -1,0 +1,56 @@
+{
+  "scene": 68,
+  "location": "Server Core Catwalk",
+  "shots": [
+    {
+      "camera": "Wide shot of the expansive server core, featuring towering racks of optical routers bathed in pulsing blue light beneath a cavernous ceiling.",
+      "action": "Nyx takes a tactical position on the elevated catwalk, raising her sidearm to provide cover while keeping watch over the approaches.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot focusing on Kael's determined face as he sprints across the open metal-grate walkway.",
+      "action": "He moves with urgent speed, gripping his hardware interface case tightly in one hand as he makes a beeline for the primary distribution console.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle shot looking up at Kael as he reaches the central control platform at the end of the catwalk.",
+      "action": "He slams his equipment case onto the steel desk, immediately lifting the lid to reveal custom-wired diagnostic modules.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael's fingers rapidly connecting specialized interface cables to the mainframe's primary data ports.",
+      "action": "Status LEDs flicker rapidly from red to steady green as the custom hardware handshake initiates successfully.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot showing Nyx scanning the upper gantry levels through her weapon's holographic sight.",
+      "action": "She maintains a steady vigil, her eyes darting across shadow-drenched catwalks while speaking into her comms link.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide establishing shot of the server core layout, contrasting Kael working furiously at the terminal against Nyx guarding the perimeter.",
+      "action": "The immense hum of transoceanic fiber-optic conduits fills the room as they hold their vital positions.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "urgent, focused",
+      "text": "I'm in position on the upper catwalk. You're clear to move, Kael\u2014make it count."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "strained, resolute",
+      "text": "Interface is linked to the primary distribution router. I'm bypassing their root validation daemon now."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, warning",
+      "text": "Keep your eyes on the terminal. I hear movement on the service stairs above us."
+    }
+  ]
+}

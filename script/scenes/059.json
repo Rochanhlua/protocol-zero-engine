@@ -1,0 +1,56 @@
+{
+  "scene": 59,
+  "location": "Safehouse Warehouse",
+  "shots": [
+    {
+      "camera": "Wide shot of the dimly lit warehouse interior, shadows stretching across concrete floors as rain patters on the corrugated roof.",
+      "action": "Kael stands by the central workbench, staring down at the glowing terminal screen reflecting off his glasses.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael's face, jaw set in deep contemplation as he reviews the final parameters of the exploit script.",
+      "action": "He hesitates for a fraction of a second, his finger hovering over the mouse before clicking to open a secondary terminal window.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium two-shot of Kael and Nyx standing together by the workbench, lit by the amber glow of a single desk lamp.",
+      "action": "Nyx rests her good hand against the edge of the table, turning her head to study Kael's serious expression.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder view of the monitor displaying a command-line interface with the root authority access toggles.",
+      "action": "A cursor blinks next to a prompt asking whether to seize or destroy the global encryption master keys.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Nyx as she looks intently at the screen, her tone unyielding and entirely practical.",
+      "action": "She nods slowly in agreement, emphasizing the gravity of their irreversible choice.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium shot of Kael pressing a final key sequence to lock in the destructive payload, sealing their course of action.",
+      "action": "He pulls the USB drive containing the exploit from the terminal and slips it securely into his jacket pocket.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "inquisitive, serious",
+      "text": "Have you decided what we do once we have root access? We could reroute the master keys. Control the entire infrastructure ourselves."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "resolute, firm",
+      "text": "No. If we seize the root authority, we just become Vance. Power like that corrupts absolute. We don't steal the keys... we burn them."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "approving, strong",
+      "text": "Permanent revocation. Total system wipe. I like it. Let's make sure Aegis never breathes again."
+    }
+  ]
+}

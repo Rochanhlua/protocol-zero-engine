@@ -1,0 +1,62 @@
+{
+  "scene": 12,
+  "location": "Night Metro Platform",
+  "shots": [
+    {
+      "camera": "Dynamic dolly tracking shot hugging the edge of the structural iron beam under heavy automatic fire.",
+      "action": "Suppressed submachine gun rounds shred the tiled pillar and advertising panels, showering Kael and Vex in fractured ceramic fragments, glowing spark ricochets, and torn transit posters.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle medium two-shot tracking Kael and Vex stumbling along the platform yellow safety strip.",
+      "action": "Kael draws a compact sidearm to lay down suppressive return fire while grabbing Vex's collar, desperately attempting to drag the older cryptographer toward the platform edge.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide frontal tracking shot moving forward with the four Aegis tactical operatives.",
+      "action": "The operatives advance in a disciplined arrowhead formation, weapons raised to cheek weld, suppressed muzzle thumps echoing with rhythmic, lethal cadence through the station chamber.",
+      "duration": 11
+    },
+    {
+      "camera": "High-speed panning shot following the incoming midnight train as it roars along the rails.",
+      "action": "Steel wheels scream against curved rails as the automated train slows to a staggered rolling stop, its pneumatic passenger doors hissing open with a sharp burst of pressurized air.",
+      "duration": 11
+    },
+    {
+      "camera": "Tight kinetic medium shot framed on the subway threshold.",
+      "action": "Instead of stepping inside, Vex pivots with desperate force, grabbing Kael with both hands and bodily launching him backward into the train interior just as the departure tone sounds.",
+      "duration": 12
+    },
+    {
+      "camera": "Extreme close-up from inside the car looking through the reinforced door glass as heavy rubber seals slam shut.",
+      "action": "Kael slams hard against the interior floor, scrambling to the glass window with wide eyes as Vex turns back toward the platform, weapon drawn, drawing the full crossfire away from the train.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "frantic and adrenaline-fueled",
+      "text": "The doors are opening! Move, Vex, grab my arm!"
+    },
+    {
+      "speaker": "Vex",
+      "voice_id": "am_michael",
+      "emotion": "desperate, terminal resolve",
+      "text": "They only need one of us silenced, Kael! Guard that token with your life!"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "shocked, shouting in protest",
+      "text": "Vex, no! Don't do this!"
+    },
+    {
+      "speaker": "Vex",
+      "voice_id": "am_michael",
+      "emotion": "gasping, definitive shout",
+      "text": "Burn the root! Expose Vance!"
+    }
+  ]
+}

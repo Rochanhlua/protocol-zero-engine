@@ -1,0 +1,56 @@
+{
+  "scene": 11,
+  "location": "Night Metro Station",
+  "shots": [
+    {
+      "camera": "Low-angle upward dolly shot tracking the steep metal escalator descending from the upper concourse.",
+      "action": "Four tactical operatives in dark, unmarked ballistic trench coats step onto the moving treads in synchronized formation, their faces obscured by matte-black balaclavas and tactical optics.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium two-shot capturing Kael and Vex snapping their heads toward the mechanical grinding of the stairs.",
+      "action": "Vex's jaw drops in horror as his breath catches; Kael instantly slides the heavy cryptographic token into his inner ballistic-lined jacket pocket and reaches beneath his coat.",
+      "duration": 12
+    },
+    {
+      "camera": "Close tracking insert along the descending operatives' gloved hands and weapon rigs.",
+      "action": "The lead operatives draw suppressed submachine guns from beneath their outerwear, thumbing safeties off as crimson infrared targeting beams spear through the platform haze.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder perspective behind the lead operative looking down the tiled subterranean corridor.",
+      "action": "The lead operative gives a terse, two-finger tactical dispersion signal; the unit fans out across the platform columns, clearing angles with lethal economy.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium close-up focusing on Vex grabbing Kael by the collar, panic hardening into stark sacrifice.",
+      "action": "Vex shoves Kael back toward the platform edge as the deep sub-bass vibration of an approaching inbound metro train rattles the tunnel walls.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide dynamic tracking shot down the platform centerline as the first suppressed rounds impact.",
+      "action": "A suppressed burst kicks ceramic shrapnel and white pulverized dust from the tiled pillar beside Kael's ear as the two men dive for immediate cover behind an iron support beam.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Vex",
+      "voice_id": "am_michael",
+      "emotion": "choked panic and dread",
+      "text": "Aegis wet-work sweepers. They didn't tap the comms... they tagged my transit card."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "low, urgent, and focused",
+      "text": "Maintenance tunnel behind the utility cage. Move now, Vex!"
+    },
+    {
+      "speaker": "Vex",
+      "voice_id": "am_michael",
+      "emotion": "fierce and resolute",
+      "text": "No exits! Hear that rail hum? The midnight freight line is pulling in. You get on that train, Kael\u2014no matter what happens!"
+    }
+  ]
+}

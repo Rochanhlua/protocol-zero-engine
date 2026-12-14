@@ -1,0 +1,62 @@
+{
+  "scene": 19,
+  "location": "Nyx's Hardware Lab",
+  "shots": [
+    {
+      "camera": "Medium close-up on Nyx swinging a secondary terminal monitor around on an articulated hydraulic arm, highlighting a hierarchical PKI block diagram.",
+      "action": "Nyx brings up a fragmented cryptographic certificate tree, highlighting a red missing parent node labeled Root Authority CA-0.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder insert showing the dual-screen terminal dumping broken RSA-4096 / Ed448 authority metadata, flagging missing root signature proofs.",
+      "action": "Kael leans over the console, scrubbing through the extracted firmware headers as automated verification scripts continuously fail on a missing offline master hash.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium two-shot tracking Kael as he rubs his temple, bathed in the amber glow of the diagnostic suite while Nyx disconnects the hardware probe harness.",
+      "action": "Nyx drops the micro-probe onto a magnetized tray, turning her chair toward Kael with a severe, cold realization.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on Kael's eyes reflecting lines of static disassembly code halting at an unresolved hardware security module signature constraint.",
+      "action": "Kael taps the keyboard, tracing the revocation payload requirements to an isolated hardware HSM with no external routable interface.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle dolly shot as Nyx strides over to a rusted filing cabinet and pulls down a glowing transparent architectural projection of Aegis Tower.",
+      "action": "Nyx illuminates Sub-Level 4 on the architectural blueprint, revealing a concrete-encased cold room completely decoupled from building telecom trunks.",
+      "duration": 12
+    },
+    {
+      "camera": "Tight profile shot on Nyx looking back toward Kael, neon ambient spill highlighting the sharp contours of her face.",
+      "action": "Nyx taps two fingers against the vault schematic, locking eyes with Kael as the gravity of an unavoidable physical breach settles over them.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, analytical, frustrated",
+      "text": "The token only carries the half-key receiver stub. We can witness their backdoor in transit, but we can't mathematically prove Vance orchestrated it without the root signing key."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "analytical, tense",
+      "text": "Then we pull the root signature off their distribution mirrors or query the certificate transparency logs."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "blunt, grim, decisive",
+      "text": "There are no mirrors, Kael. Vance isn't stupid. The master signing HSM is completely air-gapped inside the core vault at Sub-Level Four of Aegis Tower. No uplink, no copper, no fiber."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "resolute, quiet realization",
+      "text": "Which means no remote kernel exploit can touch it. If we want the root key to burn this network, we have to go inside and bridge the air-gap ourselves."
+    }
+  ]
+}

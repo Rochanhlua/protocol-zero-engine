@@ -1,0 +1,56 @@
+{
+  "scene": 65,
+  "location": "Station Lower Gallery",
+  "shots": [
+    {
+      "camera": "Wide shot of the cavernous subterranean lower gallery, illuminated by intermittent industrial blue warning lights and reflecting off dark, churning seawater.",
+      "action": "Kael and Nyx emerge from the access hatch onto a damp concrete walkway flanked by towering bundles of transoceanic fiber-optic cables.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot as the operatives move briskly down the narrow service corridor, their boots splashing through shallow puddles.",
+      "action": "Massive armored cables pulse faintly with rhythmic optical data transmissions, filling the damp air with a low, electromagnetic hum.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Nyx scanning the overhead security cameras with her tactical visor, tracking their infrared sweep patterns.",
+      "action": "She raises a compact signal jammer, pointing it at a dome camera that stutters and freezes on a looped frame.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Kael checking his ruggedized handheld terminal, monitoring the facility's internal power routing metrics.",
+      "action": "He gestures toward a heavy steel fire door at the end of the gallery marked with restricted access warnings.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael's fingers rapidly connecting an interface harness to an auxiliary maintenance port beside the sealed doorway.",
+      "action": "He bypasses the electronic deadbolt, overriding the local locking mechanism with a swift sequence of command inputs.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot of the heavy steel door sliding open with a pneumatic hiss, revealing the brightly lit ascent staircase leading directly to the cable landing vault.",
+      "action": "Kael and Nyx slip quickly through the threshold into the inner facility, vanishing up the stairwell as heavy alarms begin to echo in the distance.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "calm, focused",
+      "text": "We're in the lower distribution gallery. Those conduits overhead carry eighty percent of the continent's transoceanic traffic."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, urgent",
+      "text": "Keep moving. Security just routed auxiliary power to this sector; our blind spots won't hold much longer."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "analytical, resolute",
+      "text": "Just another forty meters to the central core lift. That's where we tap the root router."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "scene": 63,
+  "location": "Station Transformer Yard",
+  "shots": [
+    {
+      "camera": "Wide shot of the cavernous station transformer yard filled with towering metal cooling fins and humming high-voltage substations under the heavy storm.",
+      "action": "Nyx and Kael dash low between massive concrete transformer blocks, avoiding the sweeping beams of automated security floodlights.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Nyx kneeling in front of the primary auxiliary power distribution panel with a weather-sealed toolkit.",
+      "action": "She pops open the heavy steel access hatch, revealing a dense tangle of industrial busbars and circuit breakers.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael scanning the facility schematics on his ruggedized terminal while keeping watch.",
+      "action": "He highlights the emergency cut-off sequence, pointing out the specific master breaker terminal to Nyx.",
+      "duration": 11
+    },
+    {
+      "camera": "Extreme close-up of Nyx's gloved hands inserting a specialized heavy-duty bypass probe into the auxiliary grid controller.",
+      "action": "She overrides the primary safety interlocks, triggering a manual isolation sequence that cuts power to the exterior cameras.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of the overhead security cameras abruptly spinning down and going completely dark across the yard.",
+      "action": "The humming sound of the high-voltage transformers drops to a deep, muffled thrum as backup generator circuits kick in.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide tracking shot as Kael and Nyx pivot away from the transformer bank and sprint toward the maintenance conduit entrance.",
+      "action": "They disappear into the shadowed shadows of the service annex as the facility perimeter plunges into blind darkness.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "low, urgent",
+      "text": "Auxiliary grid is dead ahead. Cut the main feed before the internal watchdog flags the power drop."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "focused, sharp",
+      "text": "Bypassing the safety interlocks now. Feeding a looping telemetry signal back to the control room."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "relieved, steady",
+      "text": "Cameras are offline. We are off the grid. Let's move to the intake conduit before they dispatch a manual inspection."
+    }
+  ]
+}

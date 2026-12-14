@@ -1,0 +1,62 @@
+{
+  "scene": 7,
+  "location": "Kael's Basement Rig",
+  "shots": [
+    {
+      "camera": "Medium shot panning across Kael's dual CRT displays as an emergency interrupt halts the background kernel build.",
+      "action": "A low-frequency alert tone pulses through the studio monitors as an unrouted UDP socket listener pops a high-priority terminal prompt.",
+      "duration": 11
+    },
+    {
+      "camera": "Macro close-up on the active terminal window showing raw incoming ASCII armored ciphertext.",
+      "action": "The terminal auto-executes an ephemeral PGP decryption routine against a zero-trust one-time pad bound to interface address 198.51.100.89.",
+      "duration": 12
+    },
+    {
+      "camera": "Over-the-shoulder shot tracking Kael leaning forward over his mechanical keyboard.",
+      "action": "Plaintext renders across the screen line by line, marked with the cryptographic signature of 'VEX'\u2014a former Aegis senior architect.",
+      "duration": 11
+    },
+    {
+      "camera": "Tight focus on the terminal screen as the decrypted message displays precise rendezvous instructions.",
+      "action": "The message reads: 'They know someone pulled the timing diff. Night Metro platform 3, lower tier. 15 minutes or it's buried forever.'",
+      "duration": 12
+    },
+    {
+      "camera": "Medium close-up on Kael's face, his eyes reflecting the rapid wipe sequence of the self-destructing text buffer.",
+      "action": "Kael taps three rapid keystrokes to commit his disassembly notes to an encrypted NVMe drive on a lanyard around his neck.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide low-angle shot as Kael pushes away from the desk and grabs a weatherproof coat from a rack.",
+      "action": "He severs the external fiber transceiver, drops the workstation into an automated scrub loop, and heads toward the exit stairs.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Vex",
+      "voice_id": "am_michael",
+      "emotion": "urgent and raspy via synthesized text terminal",
+      "text": "Kael. If you found the 42-millisecond delta, Aegis telemetry already flagged your scraping thread at the distribution mirror."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "stunned and tense",
+      "text": "Vex... The lead cryptographer who vanished off Aegis's internal directory last winter. He's still alive."
+    },
+    {
+      "speaker": "Vex",
+      "voice_id": "am_michael",
+      "emotion": "dire and commanding",
+      "text": "Night Metro, platform three. Under the central tiles. Don't carry any powered radio transceivers. Come alone."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "resolved and guarded",
+      "text": "He burned a direct one-time pad to reach me. If he's risking line-of-sight contact, the backdoor goes all the way to the top."
+    }
+  ]
+}

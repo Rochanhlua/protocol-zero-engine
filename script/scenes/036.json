@@ -1,0 +1,50 @@
+{
+  "scene": 36,
+  "location": "Aegis Operations Center",
+  "shots": [
+    {
+      "camera": "Wide establishing shot of the vast, high-ceilinged Aegis Operations Center filled with rows of glowing holographic displays and frantic analysts.",
+      "action": "Engineers pivot in their ergonomic chairs as automated warning sirens begin to strobe an amber alert across the floor.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on a senior security engineer's primary monitoring station displaying a 3D structural wireframe of Server Vault Sub-Level 4.",
+      "action": "A series of anomalous harmonic resonance curves pulsate in red along the server cooling chassis telemetry lines.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot following a lead technician rushing across the glossy floor toward a raised central command dais.",
+      "action": "The technician holds a ruggedized data tablet flashing with high-priority intrusion warnings and acoustic anomaly flags.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on the senior technician's hand tapping the main console to escalate the alert to upper-level management.",
+      "action": "A secure communication link opens to the director's private terminal, transmitting the real-time sensor diagnostic breakdown.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking at a massive wall-mounted tactical display showing structural sensor feeds from the vault.",
+      "action": "The system highlights the precise cabinet housing the acoustic transducer beacon with a flashing containment warning.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium shot of the operations lead standing before the primary console, speaking urgently into a built-in station microphone.",
+      "action": "He initiates a facility-wide diagnostics trace to isolate the source of the unauthorized mechanical resonance.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Security Lead",
+      "voice_id": "am_onyx",
+      "emotion": "urgent, alarmed",
+      "text": "Sir, we're tracking persistent harmonic resonance irregularities originating directly from Server Vault Sub-Level 4."
+    },
+    {
+      "speaker": "Security Lead",
+      "voice_id": "am_onyx",
+      "emotion": "tense, warning",
+      "text": "The cooling assembly fan modulation doesn't match standard operational parameters. Someone is pulling data via acoustic side-channel extraction."
+    }
+  ]
+}

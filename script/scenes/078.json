@@ -1,0 +1,50 @@
+{
+  "scene": 78,
+  "location": "Station Floor",
+  "shots": [
+    {
+      "camera": "Medium wide shot of Director Vance standing on the upper control platform, staring in disbelief at his personal tablet.",
+      "action": "Vance's face turns pale as emergency news alerts flood his screen, announcing the total collapse of Aegis stock and regulatory shutdowns.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Vance's hands tightly gripping the edges of the metal control console until his knuckles turn white.",
+      "action": "He tries to tap a recovery command, but the terminal flashes a stark, permanent revocation error.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot of Nyx standing near the lower catwalk access, pulling the safety pin on a heavy tactical smoke canister.",
+      "action": "She drops the canister onto the concrete floor, instantly filling the lower hall with a thick, opaque white fog.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the server floor as billowing smoke rolls across the room, obscuring the advancing security guards.",
+      "action": "Elite guards stumble and cough in the dense haze, losing sight of Kael and Nyx completely.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael grabbing his ruggedized terminal and pulling back the heavy sliding door leading to the exterior exit stairs.",
+      "action": "He casts one final glance back at the smoke-choked facility before slipping out into the open air.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot from high above the station floor looking down through the haze as red emergency klaxons finally fall silent.",
+      "action": "Vance stands entirely alone in the dimming light, utterly defeated as his empire dissolves around him.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Director Vance",
+      "voice_id": "bm_george",
+      "emotion": "furious, in disbelief",
+      "text": "No... No, that's impossible. They've revoked the entire master authority! Lock down the gateways!"
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "confident, urgent",
+      "text": "Time to go, Kael. The smoke's holding, but we need to move before they clear the fog."
+    }
+  ]
+}

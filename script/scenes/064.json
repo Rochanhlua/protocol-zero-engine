@@ -1,0 +1,56 @@
+{
+  "scene": 64,
+  "location": "Station Maintenance Conduit",
+  "shots": [
+    {
+      "camera": "Wide angle shot inside a cramped, circular concrete maintenance conduit dripping with sea spray and lit only by the faint glow of emergency backup strips.",
+      "action": "Kael and Nyx scramble on hands and knees through the low-ceilinged tunnel, navigating slick corrosion deposits and exposed cabling.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium close-up of Nyx pulling herself forward, water splashing around her tactical boots as they near the ocean intake grate.",
+      "action": "She checks her wrist display, confirming their proximity to the central facility foundation directly beneath the undersea cables.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael inspecting a heavy mechanical access hatch set into the concrete wall of the conduit.",
+      "action": "He uses a compact pneumatic wedge to pop the manual locking latch, breaking the hermetic sea-seal with a loud hiss.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot as the heavy steel hatch swings inward, revealing the vast, subterranean gallery echoing with the deep resonance of ocean waves.",
+      "action": "Kael slides through the opening first, turning to offer a steadying hand to Nyx as she hauls herself up.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the subterranean transition junction where seawater laps against concrete pylons beneath massive overhead cable channels.",
+      "action": "Both operatives crouch low behind a concrete structural support, wiping moisture from their faces and assessing their gear.",
+      "duration": 12
+    },
+    {
+      "camera": "Extreme close-up of Kael's terminal as he decrypts the internal facility map to locate the central server room access.",
+      "action": "He highlights a secure maintenance elevator shaft just fifty meters down the lower gallery corridor.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "strained, focused",
+      "text": "Saltwater intake is clear, but the humidity is going to wreak havoc on the extraction interface if we don't case it."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "calm, analytical",
+      "text": "We're past the perimeter barrier. The main server vault is directly above us through this service access hatch."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, resolute",
+      "text": "Then let's climb. Vance's automated rollout sequence is ticking down by the minute."
+    }
+  ]
+}

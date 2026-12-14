@@ -1,0 +1,45 @@
+{
+  "scene": 80,
+  "location": "Open Sea",
+  "shots": [
+    {
+      "camera": "Wide drone shot of the grey, swelling open ocean as the first pale rays of dawn pierce through heavy storm clouds on the horizon.",
+      "action": "A solitary sea skiff cuts a faint white line across the vast, rolling expanse of water, heading toward international shipping lanes.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot inside the bouncing skiff, showing Kael at the helm with salt-crusted hair, and Nyx seated opposite him.",
+      "action": "The digital marine radio on the console flickers to life, broadcasting emergency news bulletins about the sudden collapse of Aegis Corp.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Nyx's hands holding their final encrypted hardware drives, her expression grim yet resolute.",
+      "action": "She pops open the waterproof housing of the cryptographic drive and drops the microchips directly into the churning wake of the boat.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium close-up of Kael looking out over the endless horizon, letting out a long, quiet breath as he powers down the remaining comms.",
+      "action": "He shuts off the engine's navigation transponder, letting the skiff drift silently on the momentum of the morning tide.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide cinematic shot of the tiny sea skiff disappearing into the vast morning mist as the sun fully clears the ocean edge.",
+      "action": "The screen fades slowly to black as the distant sound of ocean waves drowns out all remaining electronic noise.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "quiet, reflective",
+      "text": "It's done. Every mirror network is pulling their updates now. Aegis is entirely blind."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "relieved, calm",
+      "text": "Good. Let's drop the comms and go completely off-grid. We're finally free."
+    }
+  ]
+}

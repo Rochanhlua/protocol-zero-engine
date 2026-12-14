@@ -1,0 +1,50 @@
+{
+  "scene": 42,
+  "location": "Aegis Sub-Level 4 Corridor",
+  "shots": [
+    {
+      "camera": "Wide tracking shot down a sterile, white-tiled subterranean corridor lined with emergency lights.",
+      "action": "Nyx sprints out from a side doorway, her boots slamming against the floor as she draws a non-lethal flash charge from her tactical vest.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium-close tracking shot facing Nyx as she runs backward, firing her weapon down the hall.",
+      "action": "A squad of heavy Aegis tactical operatives rounds the far corner in full body armor, raising assault rifles.",
+      "duration": 11
+    },
+    {
+      "camera": "Dynamic low-angle shot of the flash charge tumbling across the pristine white floor tiles.",
+      "action": "The device detonates with a blinding white flash and a concussive shockwave that shatters nearby glass light fixtures.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of the tactical operatives blinded by the blast, stumbling and shouting over tactical comms.",
+      "action": "They fire wild suppressive bursts down the corridor, sending sparks flying off the reinforced steel walls.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Nyx's face grimacing against the deafening noise, shielding her eyes with one arm.",
+      "action": "She pivots sharply around the corner, diving headfirst toward the open hatch of the sub-basement industrial shaft.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot of the end of the corridor as Nyx drops out of sight into the utility shaft just as enemy fire riddles the doorway.",
+      "action": "Smoke billows from the flash charge, completely obscuring the pursuing guards in a thick grey haze.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "tense, breathless",
+      "text": " I see them! They're cutting off the elevator lobby!"
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, defiant",
+      "text": "Catch! Let's see how you handle three hundred lumens of pure white phosphorus!"
+    }
+  ]
+}

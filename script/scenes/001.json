@@ -1,0 +1,62 @@
+{
+  "scene": 1,
+  "location": "Aegis Tower Exterior",
+  "shots": [
+    {
+      "camera": "High-angle extreme wide shot tilting down through torrential rain against the monolithic black glass fa\u00e7ade of Aegis Tower, emergency strobe lights bathing wet alleys in pulsing crimson hues.",
+      "action": "Klaxons reverberate through the concrete corridor below as rain whips violently across puddles reflecting warning beacons.",
+      "duration": 8
+    },
+    {
+      "camera": "Low-angle dynamic tracking shot framing a reinforced industrial emergency exit door.",
+      "action": "The heavy pressure-lock door bursts open with a metallic crash; Kael emerges supporting an injured, limping Nyx, clutching a ruggedized hardware security module tucked against his chest harness.",
+      "duration": 10
+    },
+    {
+      "camera": "Medium two-shot tracking backward with Kael and Nyx as they stumble through sheets of rain.",
+      "action": "Nyx clutches a bleeding graze on her shoulder, grimacing against the cold water, while Kael sweeps his gaze across the alley toward an idling black transport van.",
+      "duration": 12
+    },
+    {
+      "camera": "Tight macro close-up on the stolen hardware security module secured to Kael's utility rig.",
+      "action": "Water cascades over the sealed translucent casing, where miniature status LEDs flicker amber and cyan beneath cryptographic hash indicators.",
+      "duration": 11
+    },
+    {
+      "camera": "Low tracking shot following splashing tactical boots as corporate spotlight beams sweep across the asphalt.",
+      "action": "High-intensity automated security spotlights sweep the alley walls from above, barely missing the pair as distant automated gunfire rattles inside the stairwell.",
+      "duration": 13
+    },
+    {
+      "camera": "Wide over-the-shoulder shot rushing toward the matte-black getaway van parked beneath a rusted fire escape.",
+      "action": "Kael hauls Nyx toward the van's rear double doors, slamming his fist onto the manual release catch as exhaust steam billows into the downpour.",
+      "duration": 14
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "pained and urgent",
+      "text": "Don't stop... Aegis tactical is already flooding the lower perimeter."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "steady and focused",
+      "text": "Van's thirty meters out. Stay on your feet, Nyx."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "strained and breathless",
+      "text": "The payload... did the root key extraction hold?"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "determined",
+      "text": "Key's intact. Move!"
+    }
+  ]
+}

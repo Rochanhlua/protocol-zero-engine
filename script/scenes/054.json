@@ -1,0 +1,62 @@
+{
+  "scene": 54,
+  "location": "Van Interior",
+  "shots": [
+    {
+      "camera": "Medium close-up on Kael's face, illuminated by the flashing red and blue terminal lights inside the dark van.",
+      "action": "Kael tracks a string of hex addresses scrolling down the screen, his expression tightening as he uncovers the missing link.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of the ruggedized laptop screen displaying a schematic of the Coastal Submarine Cable Station network topology.",
+      "action": "A blinking cursor highlights a high-security hardware security module node nestled deep within the facility's sub-basement core.",
+      "duration": 11
+    },
+    {
+      "camera": "Two-shot focusing on Nyx as she leans in closer to inspect the monitor, her brow furrowing in concentration.",
+      "action": "She rests her uninjured hand on the edge of the console, analyzing the architectural vulnerability points displayed on screen.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Kael pressing a series of keys to execute a deep trace route on the target node.",
+      "action": "Terminal windows cascade rapidly down the display, confirming that the seed update daemon is hardcoded to the coastal facility.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Nyx's resolute face as she processes the tactical reality of their next move.",
+      "action": "She shifts her weight, her eyes narrowing as she realizes there is no alternative path around the physical choke point.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot of the van's interior, showing the condensation on the windows reflecting the distant neon lights of the highway outside.",
+      "action": "Kael closes the terminal lid halfway, plunging the cabin into semi-darkness as they prepare to move.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "grim, resolute",
+      "text": "The seed isn't stored in any database. It's bound directly to the hardware signing modules at the Coastal Submarine Cable Station."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, pragmatic",
+      "text": "The physical choke point for all transoceanic fiber. Vance is routing the global rollout straight through there."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "analytical, serious",
+      "text": "Which means if we don't intercept the update at the landing station, the backdoored firmware goes live globally in less than twelve hours."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "confident, tactical",
+      "text": "Then we pack our gear and hit the coast. Let's go shut them down."
+    }
+  ]
+}

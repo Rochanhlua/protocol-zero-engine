@@ -1,0 +1,62 @@
+{
+  "scene": 73,
+  "location": "Central Core Terminal",
+  "shots": [
+    {
+      "camera": "Medium close-up of Kael standing firmly over the central terminal glowing with red terminal outputs.",
+      "action": "Kael's fingers fly across the mechanical keyboard, executing the final lines of the override sequence.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle medium shot of Director Vance looking down from the catwalk with a patronizing expression.",
+      "action": "Vance leans over the metal railing, pressing the comms button on his tactical lapel to broadcast his proposition.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of the terminal screen displaying real-time global TLS certificate issuance graphs beginning to flatline.",
+      "action": "Warning prompts flash rapidly in amber and red code blocks across the monitor display.",
+      "duration": 11
+    },
+    {
+      "camera": "Two-shot tracking Kael glancing up toward Vance while keeping one hand locked on the terminal interface.",
+      "action": "Kael's expression hardens against the tempting offer, his jaw set in absolute defiance.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the expansive server core vault with towering optical racks and pulsing status lights.",
+      "action": "Emergency strobe lights pulse continuously, casting erratic shadows across the industrial architecture.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up of Vance's cold, calculating eyes narrowing as he realizes Kael is ignoring his ultimatum.",
+      "action": "Vance drops his hand from his lapel and gives a subtle, sharp downward gesture to his tactical guards.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Director Vance",
+      "voice_id": "bm_george",
+      "emotion": "persuasive, calculating",
+      "text": "Think about what you're destroying, Kael. Abort the exploit right now. I can offer you unchecked oversight and complete administrative control over the new global network."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "unyielding, cold",
+      "text": "Control? You call global mass surveillance control. Granting unchecked power to anyone guarantees universal subjugation."
+    },
+    {
+      "speaker": "Director Vance",
+      "voice_id": "bm_george",
+      "emotion": "frustrated, authoritative",
+      "text": "Order is maintained through absolute visibility. You are throwing away your life for a ghost of a principle!"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "resolute, defiant",
+      "text": "It's the only principle that matters. And your network dies with it."
+    }
+  ]
+}

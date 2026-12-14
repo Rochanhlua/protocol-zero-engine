@@ -1,0 +1,50 @@
+{
+  "scene": 39,
+  "location": "Air-Gapped Server Vault",
+  "shots": [
+    {
+      "camera": "Wide establishing shot of the sub-zero air-gapped server vault as flashing red emergency klaxons wash over the frosted server racks.",
+      "action": "Thick frost coats the floor while warning lights pulse frantically, reflecting off the polished chrome casings.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot of Nyx reacting to the sudden piercing sound of sirens echoing through the vault antechamber.",
+      "action": "Nyx drops her acoustic-optical transducer gear, eyes darting toward the heavy entrance doors as warning klaxons blare.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on the massive reinforced perimeter blast doors grinding downward on hydraulic tracks.",
+      "action": "Steel locking pins slam into place with deafening mechanical thuds, sealing the exits completely.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium-close shot of Nyx rushing toward the primary vault door and slamming her hand against the electronic keypad.",
+      "action": "The screen flashes bright red with an 'ACCESS DENIED: LOCKDOWN ACTIVE' prompt in raw terminal text.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle shot looking up at Nyx as she pulls her ruggedized multi-tool from her tactical utility belt.",
+      "action": "She rips off the maintenance access panel beneath the keypad, exposing the tangled pneumatic and electrical control wires.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up on Nyx's focused eyes and steady hands as she connects a manual bypass jumper into the relay board.",
+      "action": "Sparks fly from the exposed circuitry as the system attempts to reject her override command, filling the air with ozone.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "urgent, tense",
+      "text": "Kael, they've slammed the primary bulkheads. The vault is locked down tight."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "determined, sharp",
+      "text": "I'm routing around the mag-lock controller now. Give me a clean diagnostic feed from your end."
+    }
+  ]
+}

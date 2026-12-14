@@ -1,0 +1,56 @@
+{
+  "scene": 57,
+  "location": "Safehouse Warehouse",
+  "shots": [
+    {
+      "camera": "Wide shot of a cavernous, dimly lit abandoned warehouse interior, rain lashing against broken high windows.",
+      "action": "An older utility van sits parked under a rusted steel beam, its headlights casting long shadows across concrete floors.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium shot inside the rear compartment of the van, illuminated by the warm amber glow of a ruggedized laptop screen.",
+      "action": "Kael meticulously organizes battery packs and tactical gear while Nyx rests against a stack of crates.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Nyx inspecting her field-wrapped shoulder, her expression stoic despite the evident pain.",
+      "action": "She carefully checks her multi-tool and sets aside a damaged circuit board from the infiltration run.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking at Kael's terminal screen, displaying scrolling diagnostic logs and decrypted acoustic byte streams.",
+      "action": "Kael runs a final verification script, his fingers moving methodically across the mechanical keyboard.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium close-up of Kael turning his head to look over at Nyx across the cluttered workspace.",
+      "action": "He pauses his typing, offering a steady, reassuring look to gauge her physical condition.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Nyx meeting Kael's gaze, a determined nod breaking through her fatigue as she grips a spare encryption drive.",
+      "action": "She shifts her weight forward, signaling that she is ready for whatever comes next.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "calm, analytical",
+      "text": "How's the shoulder holding up? We can't afford any hesitation on this next push."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "confident, resolute",
+      "text": "It's just a graze. Adrenaline is doing its job. What's our current status on the core seeds?"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "steady, focused",
+      "text": "The acoustic data gave us the partial map. But to break their root signing server permanently, we need to hit the physical chokepoint before Vance's countdown hits zero."
+    }
+  ]
+}

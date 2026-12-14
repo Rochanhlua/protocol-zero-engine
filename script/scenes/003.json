@@ -1,0 +1,62 @@
+{
+  "scene": 3,
+  "location": "City Overpass",
+  "shots": [
+    {
+      "camera": "Wide dynamic exterior tracking shot moving parallel to the elevated concrete overpass through driving rain and flashing streetlamps.",
+      "action": "The getaway van screams across the rain-drenched overpass at triple-digit speeds as two Aegis quad-rotor drones drop into flanking attack vectors directly behind it.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up profile of the lead drone's chin-mounted twin-barrel kinetic pod rotating and arming with a cold mechanical whir.",
+      "action": "The pod unleashes high-velocity kinetic rounds that tear into the asphalt and puncture the van's reinforced rear bumper in rapid sequential detonations.",
+      "duration": 11
+    },
+    {
+      "camera": "Interior handheld shot over Kael's shoulder toward the cracked rear cargo door as projectile impacts punch daylight through the sheet metal.",
+      "action": "Sparks and fiberglass debris spray through the cabin; Nyx drops low to shield the stolen hardware security module with her body while gripping the crash rail.",
+      "duration": 12
+    },
+    {
+      "camera": "Tight interior close-up on Kael's eyes reflected in the rearview mirror, framed by flashing red proximity alerts on the dash.",
+      "action": "Kael spots a storm-drainage diversion bypass plunging into a subterranean service tunnel ahead and wrenches the steering wheel hard to the left.",
+      "duration": 11
+    },
+    {
+      "camera": "Low exterior ground-level shot facing the massive reinforced concrete intake of the subterranean bypass tunnel.",
+      "action": "The van executes a violent high-speed powerslide across standing water, clearing the concrete barrier by inches as drone rounds shred the masonry arch above, plunging deep into the subterranean darkness.",
+      "duration": 12
+    },
+    {
+      "camera": "Locked interior shot facing out the back window into the retreating tunnel mouth as daylight disappears entirely.",
+      "action": "The roar of pursuit drones and storm winds abruptly muffles into hollow subterranean engine reverberation before the frame snaps to solid black with minimalist white text rendering: '48 HOURS EARLIER'.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp and alarmed",
+      "text": "Overpass is clear of traffic\u2014they're weapons free! Rounds incoming!"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "intense and strained",
+      "text": "Brace! Tunnel intake, three hundred meters!"
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "defiant through pain",
+      "text": "Rear quarter is shredded, but the HSM is intact! Punch it!"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "grim determination",
+      "text": "Cutting running lights. Taking us underground now!"
+    }
+  ]
+}

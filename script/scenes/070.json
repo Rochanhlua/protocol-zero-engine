@@ -1,0 +1,62 @@
+{
+  "scene": 70,
+  "location": "Central Core Terminal",
+  "shots": [
+    {
+      "camera": "Close-up of the central terminal monitor showing a stark graphical countdown clock flashing in bold red digits.",
+      "action": "The timer numbers tick downward rapidly from '00:04:00', indicating the imminent universal distribution of Vance's backdoored firmware.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Kael leaning over the console, eyes locked on the countdown timer with growing urgency.",
+      "action": "He quickly inputs a sequence of override commands, his fingers blurring across the mechanical keys.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder angle facing the main screen displaying diagnostic logs of the global rollout daemon.",
+      "action": "A status bar labeled 'AEGIS_GLOBAL_PUSH_DAEMON' fills up, showing distribution nodes activating across multiple continents simultaneously.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the server core room as massive overhead status lights shift from amber to a blinding, high-alert crimson.",
+      "action": "Automated warning sirens begin to emit a low, rhythmic pulse that echoes through the cavernous subterranean facility.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael's face illuminated by the harsh red glow of the terminal screen, jaw set in determination.",
+      "action": "He hits a macro key sequence to queue the final cryptographic revocation routine, sweat dripping down his temple.",
+      "duration": 12
+    },
+    {
+      "camera": "Dynamic tracking shot pulling back from the terminal interface as global node connection links flash red on the world map display.",
+      "action": "The system issues a terminal warning prompt demanding physical confirmation for master key destruction.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "urgent, panicked",
+      "text": "Kael, look at the global telemetry! The rollout countdown just dropped to four minutes!"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "focused, strained",
+      "text": "I see it. The distribution daemon is attempting to force-push the master signing update worldwide."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "tense, demanding",
+      "text": "Can we intercept the push before it hits the primary satellite relays?"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "determined, resolute",
+      "text": "Not unless we pull the trigger on the kernel exploit right now. Hang on, I'm bypassing their fail-safes."
+    }
+  ]
+}

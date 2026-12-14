@@ -1,0 +1,56 @@
+{
+  "scene": 75,
+  "location": "Central Core Terminal",
+  "shots": [
+    {
+      "camera": "Close-up of the central terminal screen pulsing with crimson error text and self-destruct logs.",
+      "action": "A cryptographic zero-out sequence overwrites all remaining flash memory sectors with randomized garbage bytes.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot through the dense white smoke on the catwalk as Vance fires warning shots.",
+      "action": "Vance blindly discharges his sidearm into the haze, muzzle flashes illuminating his frustrated expression.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle tracking shot of Kael scrambling across the metal grating toward the emergency maintenance ladder.",
+      "action": "Kael pulls himself over the safety railing, keeping low to avoid incoming rounds.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Nyx on the upper gantry firing a compact grappling hook down toward the lower dock.",
+      "action": "The magnetic anchor clamps onto the steel framework below, spooling out high-tensile line.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the subterranean server room as total power failure plunges the facility into darkness.",
+      "action": "Backup emergency lighting flickers weakly, casting long erratic shadows across the ruined consoles.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium close-up of Kael and Nyx sliding down the descent line together into the smoke below.",
+      "action": "They drop rapidly toward the dark exit tunnel, disappearing beneath the billowing cover of the smoke screen.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Director Vance",
+      "voice_id": "bm_george",
+      "emotion": "furious, commanding",
+      "text": "Flush them out! Do not let them reach the water!"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "relieved, breathless",
+      "text": "The key is gone. The root authority is completely incinerated."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "urgent, resolute",
+      "text": "Job's done. Now we run. Grab the line!"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "scene": 48,
+  "location": "Aegis Tower Exit Ramp",
+  "shots": [
+    {
+      "camera": "Low-angle exterior tracking shot of the van's front bumper smashing through the reinforced security arm barrier.",
+      "action": "The metal arm shatters into a dozen pieces as the van launches upward off the concrete ramp into the open air.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium interior shot of Kael and Nyx inside the cab as the vehicle transitions from subterranean gloom to torrential rain.",
+      "action": "Overhead streetlights streak across the windshield in long red and white arcs as the van slams back down onto the street.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide cinematic shot from behind the speeding van as it merges dangerously into fast-moving downtown traffic.",
+      "action": "The van weaves sharply between commuter cars, its tires hydroplaning across the rain-slicked asphalt under a canopy of neon.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up tracking shot of the driver's side mirror showing the Aegis security checkpoint shrinking into the distance.",
+      "action": "Flashing red strobe lights fade behind a wall of grey rain and heavy urban traffic spray.",
+      "duration": 11
+    },
+    {
+      "camera": "Interior close-up of Kael's profile, illuminated by the dashboard instruments and passing street lamps.",
+      "action": "Kael takes a deep, steadying breath, scanning the navigation display for their next waypoint.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide angle shot of the van disappearing into a sweeping elevated highway curve under the stormy night sky.",
+      "action": "The vehicle's taillights blur into streaks of red as it accelerates away from the corporate district.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "focused, breathless",
+      "text": "We're clear of the perimeter. How's the shoulder, Nyx?"
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "grittily determined, pained",
+      "text": "Feels like a hot poker, but I'm functional. Just keep us moving."
+    }
+  ]
+}

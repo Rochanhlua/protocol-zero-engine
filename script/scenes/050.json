@@ -1,0 +1,50 @@
+{
+  "scene": 50,
+  "location": "Overpass Highway",
+  "shots": [
+    {
+      "camera": "Wide tracking shot of the van climbing the sweeping concrete incline of the overpass, cutting through sheets of heavy rain.",
+      "action": "The van accelerates up the ramp, its tail lights cutting glowing red streaks through the dark, stormy night.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle exterior shot looking up from the road as sleek, autonomous Aegis pursuit drones clear the edge of the bridge deck.",
+      "action": "Three black, quad-rotor drones descend from the overcast sky, their turbine blades screaming above the wind.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of a drone's optical gimbal shifting downward, projecting bright red laser target indicators onto the roof of the van.",
+      "action": "The crimson targeting reticles lock tightly onto the center of the vehicle's metal roof panel.",
+      "duration": 11
+    },
+    {
+      "camera": "Interior medium shot of Kael glancing up at the rearview mirror, his face illuminated by the blinking alarm lights on the dashboard.",
+      "action": "He grips the steering wheel tighter as the high-pitched warning tones of the van's proximity sensors begin to chime rapidly.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking through the front windshield at the highway ahead as red target beams dance across the hood.",
+      "action": "The van cuts across multiple lanes of empty highway, weaving aggressively to shake the tracking locks.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up on Nyx gripping the passenger door handle as the vehicle sways violently under the drone-enforced trajectory.",
+      "action": "She looks up through the side window, watching the hostile machines hover menacingly just feet above the speeding roof.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "tense, warning",
+      "text": "Airborne telemetry locked on. They've got us painted with thermal targeting."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, resolute",
+      "text": "They're trying to walk missiles onto our position. Hit the service tunnel ahead or we're scrap."
+    }
+  ]
+}

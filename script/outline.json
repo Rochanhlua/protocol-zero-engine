@@ -1,0 +1,402 @@
+[
+  {
+    "scene": 1,
+    "location": "Aegis Tower Exterior",
+    "summary": "Under torrential rain and glaring sirens, Kael drags an injured Nyx out of an emergency exit while clutching a stolen hardware security module."
+  },
+  {
+    "scene": 2,
+    "location": "Getaway Van",
+    "summary": "Kael accelerates into city traffic as Nyx stanches a bleed, while corporate assault drones lock onto their vehicle's heat signature."
+  },
+  {
+    "scene": 3,
+    "location": "City Overpass",
+    "summary": "Drones pepper the van with suppressive fire before it veers into a subterranean bypass tunnel; the screen cuts to black with '48 HOURS EARLIER'."
+  },
+  {
+    "scene": 4,
+    "location": "Kael's Basement Rig",
+    "summary": "Kael audits the newly released open-source Aegis networking library across an array of high-resolution monitors."
+  },
+  {
+    "scene": 5,
+    "location": "Kael's Basement Rig",
+    "summary": "Running custom packet inspection routines, Kael identifies an unexplained 42-millisecond latency anomaly hidden in cryptographic handshakes."
+  },
+  {
+    "scene": 6,
+    "location": "Kael's Basement Rig",
+    "summary": "Disassembly of the network stack reveals an undocumented routine pointing to a covert timing channel."
+  },
+  {
+    "scene": 7,
+    "location": "Kael's Basement Rig",
+    "summary": "An encrypted notification appears from a burner identity named Vex, demanding an immediate physical rendezvous."
+  },
+  {
+    "scene": 8,
+    "location": "Neon Alleys",
+    "summary": "Kael leaves his apartment on foot, ducking past street-level surveillance cameras through rainy neon back-alleys."
+  },
+  {
+    "scene": 9,
+    "location": "Night Metro Station",
+    "summary": "Kael arrives at a desolate subway platform where an anxious, disheveled Vex steps out from behind a tiled pillar."
+  },
+  {
+    "scene": 10,
+    "location": "Night Metro Station",
+    "summary": "Vex warns Kael that Aegis plans to enforce a compromised global TLS standard and passes him an encrypted prototype security token."
+  },
+  {
+    "scene": 11,
+    "location": "Night Metro Station",
+    "summary": "Tactical corporate operatives in unmarked trench coats descend the escalators, drawing suppressed weapons."
+  },
+  {
+    "scene": 12,
+    "location": "Night Metro Platform",
+    "summary": "Gunfire erupts across the platform; Vex shoves Kael into the closing doors of a departing subway car."
+  },
+  {
+    "scene": 13,
+    "location": "Metro Train Interior",
+    "summary": "Through the rear window of the accelerating train, Kael watches Vex fall under operative fire before vanishing into the dark tunnel."
+  },
+  {
+    "scene": 14,
+    "location": "Safe House Workshop",
+    "summary": "Kael retreats to an isolated safe house workshop, breathing heavily as he connects Vex's token to a sandboxed diagnostic board."
+  },
+  {
+    "scene": 15,
+    "location": "Safe House Workshop",
+    "summary": "Kael uses static disassembly tools to inspect the memory layout of the token, identifying an embedded cryptographic root."
+  },
+  {
+    "scene": 16,
+    "location": "Safe House Workshop",
+    "summary": "The extracted firmware verifies a universal backdoor allowing Aegis silent decryption of all certified internet traffic."
+  },
+  {
+    "scene": 17,
+    "location": "Industrial District Scrap Yard",
+    "summary": "Kael navigates through heavy industrial shipping yards to locate Nyx's subterranean hardware hacking lab."
+  },
+  {
+    "scene": 18,
+    "location": "Nyx's Hardware Lab",
+    "summary": "Kael explains the backdoor to Nyx, who tests the hardware token against simulated network loads and confirms its authenticity."
+  },
+  {
+    "scene": 19,
+    "location": "Nyx's Hardware Lab",
+    "summary": "Nyx reveals that decrypting the payload requires an air-gapped master signing key stored exclusively inside the core vault of Aegis Tower."
+  },
+  {
+    "scene": 20,
+    "location": "Aegis Boardroom",
+    "summary": "Director Vance reviews deployment telemetry for the global TLS replacement, ordering the immediate elimination of all associates of Vex."
+  },
+  {
+    "scene": 21,
+    "location": "Nyx's Hardware Lab",
+    "summary": "Nyx and Kael formulate an infiltration plan to breach Aegis Tower and bridge the air-gapped vault via side-channel exfiltration."
+  },
+  {
+    "scene": 22,
+    "location": "Staging Van Outside Aegis Tower",
+    "summary": "Nyx suits up in a cloned corporate maintenance jumpsuit while Kael tunes software-defined radio transceivers in the van."
+  },
+  {
+    "scene": 23,
+    "location": "Aegis Tower Lobby",
+    "summary": "Nyx walks through the high-security lobby of Aegis Tower, using a cloned RFID badge to clear the initial turnstiles."
+  },
+  {
+    "scene": 24,
+    "location": "Aegis Tower Security Checkpoint",
+    "summary": "At a secondary biometric checkpoint, Nyx uses a custom silicone overlay to bypass an optical fingerprint scanner."
+  },
+  {
+    "scene": 25,
+    "location": "Getaway Van",
+    "summary": "Kael monitors internal building telemetry and patches into the security video feed to give Nyx timing coordinates."
+  },
+  {
+    "scene": 26,
+    "location": "Aegis Tower Service Elevator",
+    "summary": "Nyx climbs into the elevator shaft service hatch to attach a bus interceptor device to the manual override controller."
+  },
+  {
+    "scene": 27,
+    "location": "Aegis Sub-Level 4 Corridor",
+    "summary": "Nyx enters the subterranean floor containing the air-gapped vault, stepping silently between patrolling guard rotations."
+  },
+  {
+    "scene": 28,
+    "location": "Security Sub-Station",
+    "summary": "Nyx deploys a micro-EMP disruptor into a localized circuit panel, freezing motion detection sensors in the outer corridor."
+  },
+  {
+    "scene": 29,
+    "location": "Air-Gapped Server Vault Antechamber",
+    "summary": "Nyx picks the electronic deadbolts of the outer vault chamber using a precision lockpick rig and an electromagnetic probe."
+  },
+  {
+    "scene": 30,
+    "location": "Vault Air-Lock",
+    "summary": "Pressurizing systems hiss as Nyx slips into the isolated, sub-zero vault housing the primary root signing servers."
+  },
+  {
+    "scene": 31,
+    "location": "Air-Gapped Server Vault",
+    "summary": "Nyx locates the central signing rack, confirming complete physical isolation from external networks."
+  },
+  {
+    "scene": 32,
+    "location": "Air-Gapped Server Vault",
+    "summary": "Nyx attaches an acoustic-optical transducer beacon onto the cooling chassis of the primary server."
+  },
+  {
+    "scene": 33,
+    "location": "Getaway Van",
+    "summary": "Kael aligns a high-gain acoustic sensor toward the building's ventilation exhaust to intercept modulated acoustic vibrations."
+  },
+  {
+    "scene": 34,
+    "location": "Air-Gapped Server Vault",
+    "summary": "The transducer induces microscopic fan speed variations on the server, modulating root key data across acoustic frequencies."
+  },
+  {
+    "scene": 35,
+    "location": "Getaway Van",
+    "summary": "Kael's receiver decodes the raw acoustic noise into cryptographic byte streams, reconstructing the master key."
+  },
+  {
+    "scene": 36,
+    "location": "Aegis Operations Center",
+    "summary": "Security engineers detect harmonic resonance irregularities within Server Vault Sub-Level 4."
+  },
+  {
+    "scene": 37,
+    "location": "Broker Safehouse",
+    "summary": "The third-party broker who provided the floor plans accepts a corporate bounty from Vance, burning Nyx's extraction route."
+  },
+  {
+    "scene": 38,
+    "location": "Aegis Operations Center",
+    "summary": "Director Vance orders an immediate armed facility lockdown and seals all subterranean bulkheads."
+  },
+  {
+    "scene": 39,
+    "location": "Air-Gapped Server Vault",
+    "summary": "Klaxons blare red across the vault as magnetic blast doors slam shut, trapping Nyx inside."
+  },
+  {
+    "scene": 40,
+    "location": "Air-Gapped Server Vault",
+    "summary": "Nyx deploys a miniature thermite torch against the emergency pressure release valve to force the lock open."
+  },
+  {
+    "scene": 41,
+    "location": "Getaway Van",
+    "summary": "Kael detects corporate tactical teams converging on Sub-Level 4 and warns Nyx over their encrypted radio link."
+  },
+  {
+    "scene": 42,
+    "location": "Aegis Sub-Level 4 Corridor",
+    "summary": "Nyx bursts into the corridor under heavy crossfire from approaching Aegis tactical units, using non-lethal flash charges."
+  },
+  {
+    "scene": 43,
+    "location": "Aegis Sub-Level Maintenance Shaft",
+    "summary": "Nyx scrambles into a narrow industrial utility shaft, dropping down toward the sub-basement parking tier."
+  },
+  {
+    "scene": 44,
+    "location": "Getaway Van",
+    "summary": "Kael triggers an emergency override of the garage entrance gate by broadcasting a simulated hazardous spill signal."
+  },
+  {
+    "scene": 45,
+    "location": "Underground Parking Garage",
+    "summary": "Nyx hits the garage pavement as security guards open fire from the surrounding perimeter pillars."
+  },
+  {
+    "scene": 46,
+    "location": "Underground Parking Garage",
+    "summary": "Kael crashes the van through the entry arm barrier, fishtailing between the guards and Nyx to provide hard cover."
+  },
+  {
+    "scene": 47,
+    "location": "Underground Parking Garage",
+    "summary": "A bullet grazes Nyx's shoulder as she lunges into the sliding door of the van, which Kael slams shut."
+  },
+  {
+    "scene": 48,
+    "location": "Aegis Tower Exit Ramp",
+    "summary": "The van screeches up the concrete exit ramp into the pouring rain, reconnecting with the opening chase sequence."
+  },
+  {
+    "scene": 49,
+    "location": "City Streets",
+    "summary": "Kael weaves through downtown traffic at high speeds while Nyx binds her wounded arm with surgical wrap."
+  },
+  {
+    "scene": 50,
+    "location": "Overpass Highway",
+    "summary": "Autonomous Aegis pursuit drones buzz overhead, locking laser target indicators onto the roof of the van."
+  },
+  {
+    "scene": 51,
+    "location": "Highway Underpass",
+    "summary": "Kael triggers an omnidirectional RF noise generator inside the tunnel, blinding the drone guidance arrays."
+  },
+  {
+    "scene": 52,
+    "location": "Abandoned Industrial Siding",
+    "summary": "The van cuts its running lights beneath a decaying rail yard overhang as drone spotlights sweep uselessly nearby."
+  },
+  {
+    "scene": 53,
+    "location": "Van Interior",
+    "summary": "Nyx cleans her wound while Kael reviews the extracted acoustic data on his ruggedized terminal."
+  },
+  {
+    "scene": 54,
+    "location": "Van Interior",
+    "summary": "Kael discovers the master signing key is incomplete; it requires a real-time cryptographic seed to execute updates."
+  },
+  {
+    "scene": 55,
+    "location": "Van Interior",
+    "summary": "System logs show the seed is held at the Coastal Submarine Cable Station, the global chokepoint for the upcoming rollout."
+  },
+  {
+    "scene": 56,
+    "location": "Aegis Command Center",
+    "summary": "Director Vance orders the firmware rollout accelerated by twelve hours to preempt any further interference."
+  },
+  {
+    "scene": 57,
+    "location": "Safehouse Warehouse",
+    "summary": "Kael and Nyx take refuge in an abandoned warehouse, assessing their remaining gear and dwindling options."
+  },
+  {
+    "scene": 58,
+    "location": "Safehouse Warehouse",
+    "summary": "Nyx fabricates specialized physical tap rigs while Kael writes an automated kernel exploit targeting the update daemon."
+  },
+  {
+    "scene": 59,
+    "location": "Safehouse Warehouse",
+    "summary": "Kael resolves that rather than stealing the root authority, they must permanently revoke and publish the backdoor."
+  },
+  {
+    "scene": 60,
+    "location": "Coastal Highway",
+    "summary": "Kael and Nyx speed along the coastal highway toward the submarine station as a storm rolls off the ocean."
+  },
+  {
+    "scene": 61,
+    "location": "Coastal Bluff Overlook",
+    "summary": "From a rocky promontory, Kael and Nyx survey the fortified submarine cable landing facility below."
+  },
+  {
+    "scene": 62,
+    "location": "Station Perimeter Fence",
+    "summary": "Nyx uses insulated bypass clamps to bridge the high-voltage perimeter fence, cutting a clean opening."
+  },
+  {
+    "scene": 63,
+    "location": "Station Transformer Yard",
+    "summary": "Nyx cuts the main power feed to force the station onto backup generator circuits, disabling external cameras."
+  },
+  {
+    "scene": 64,
+    "location": "Station Maintenance Conduit",
+    "summary": "Kael and Nyx crawl through a subterranean seawater intake conduit beneath the primary facility foundations."
+  },
+  {
+    "scene": 65,
+    "location": "Station Lower Gallery",
+    "summary": "They emerge into the subterranean gallery where massive transoceanic fiber-optic conduits enter from the sea."
+  },
+  {
+    "scene": 66,
+    "location": "Cable Landing Vault",
+    "summary": "Kael inspects the thick armored optical lines humming with the bulk of the continent's data traffic."
+  },
+  {
+    "scene": 67,
+    "location": "Station Security Core",
+    "summary": "Nyx detonates an acoustic flash decoy in an upper hallway, drawing corporate patrols away from the central core."
+  },
+  {
+    "scene": 68,
+    "location": "Server Core Catwalk",
+    "summary": "Nyx provides elevated covering watch while Kael sprints down the metal catwalk to the primary distribution console."
+  },
+  {
+    "scene": 69,
+    "location": "Central Core Terminal",
+    "summary": "Kael attaches his hardware interface directly into the station's root fiber optical router."
+  },
+  {
+    "scene": 70,
+    "location": "Central Core Terminal",
+    "summary": "The main terminal displays a global countdown: Vance's backdoored firmware is four minutes from universal distribution."
+  },
+  {
+    "scene": 71,
+    "location": "Central Core Terminal",
+    "summary": "Kael executes his kernel exploit, wrestling administrative control from the automated rollout daemon."
+  },
+  {
+    "scene": 72,
+    "location": "Server Core Catwalk",
+    "summary": "Director Vance emerges from the upper control suite flanked by elite security, trapping Nyx on the catwalk."
+  },
+  {
+    "scene": 73,
+    "location": "Central Core Terminal",
+    "summary": "Vance uses the facility intercom to offer Kael unchecked oversight over the new global network if he aborts the exploit."
+  },
+  {
+    "scene": 74,
+    "location": "Central Core Terminal",
+    "summary": "Kael refuses, stating that granting unchecked power guarantees universal subjugation."
+  },
+  {
+    "scene": 75,
+    "location": "Central Core Terminal",
+    "summary": "Kael triggers an irreversible cryptographic revocation payload that incinerates the master signing certificate."
+  },
+  {
+    "scene": 76,
+    "location": "Server Core",
+    "summary": "Terminal racks across the facility trigger red system-level failure alerts as the backdoored firmware push aborts globally."
+  },
+  {
+    "scene": 77,
+    "location": "Central Core Terminal",
+    "summary": "Kael broadcasts unalterable cryptographic evidence of the backdoor across public mirrors and regulatory networks."
+  },
+  {
+    "scene": 78,
+    "location": "Station Floor",
+    "summary": "Vance watches helplessly as news feeds detonate with the leak, while Nyx triggers a heavy smoke canister."
+  },
+  {
+    "scene": 79,
+    "location": "Rocky Coastline Pier",
+    "summary": "Kael and Nyx descend a maintenance ladder to a waiting sea skiff, disappearing into the coastal sea spray."
+  },
+  {
+    "scene": 80,
+    "location": "Open Sea",
+    "summary": "As dawn breaks over the open water, public radios report the collapse of Aegis; Kael and Nyx dump their encrypted drives and vanish off-grid."
+  }
+]

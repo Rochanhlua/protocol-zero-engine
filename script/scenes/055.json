@@ -1,0 +1,56 @@
+{
+  "scene": 55,
+  "location": "Van Interior",
+  "shots": [
+    {
+      "camera": "Medium close-up of Kael opening the laptop lid, illuminating his focused face with the green glow of terminal text.",
+      "action": "Kael types a rapid query into the console to verify the operational schedule of the coastal facility.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of the ruggedized screen displaying automated facility logs and maintenance windows.",
+      "action": "A highlighted data packet traces the exact physical route from the central server to the coastal landing station.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking past Kael toward Nyx as she reviews a map of the coastal sector.",
+      "action": "Nyx traces the highway route with her finger, checking weather patterns and expected transit times.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Nyx leaning forward, her voice low and steady as she analyzes the security constraints.",
+      "action": "She taps the screen near the designated landing station coordinate, highlighting the perimeter defenses.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael nodding in agreement, his expression hardening against the rising stakes.",
+      "action": "He hits 'Enter' to execute a final diagnostic check before packing the terminal into its reinforced casing.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot of the van interior as Kael secures the hardware and prepares to take the driver's seat.",
+      "action": "The engine idles low as they finalize their departure vector toward the coast.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "urgent, analytical",
+      "text": "System logs show the seed is held at the Coastal Submarine Cable Station. It's the global chokepoint for the upcoming rollout."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, pragmatic",
+      "text": "That's why Vance locked down the facility perimeter. He knows anyone who wants to stop the firmware has to go through those doors."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "resolute",
+      "text": "Then we make sure we're waiting for them when they get there."
+    }
+  ]
+}

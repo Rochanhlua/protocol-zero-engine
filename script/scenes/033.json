@@ -1,0 +1,56 @@
+{
+  "scene": 33,
+  "location": "Getaway Van",
+  "shots": [
+    {
+      "camera": "Wide shot inside the cramped interior of the parked getaway van, illuminated by the cold blue glow of multiple modified monitors.",
+      "action": "Kael hunches over his ruggedized laptop array, surrounded by tangled cables and high-gain receiver gear.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on Kael's face, illuminated by the rapid flickering light of a high-gain audio spectrum analyzer.",
+      "action": "He adjusts a physical tuning dial on an external software-defined radio receiver connected to an acoustic directional array.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking directly at the laptop screen displaying a real-time waveform of incoming acoustic noise.",
+      "action": "The noisy audio wave spikes and shifts as the directional microphone locks onto the modulated frequency pattern echoing from the building's exhaust.",
+      "duration": 11
+    },
+    {
+      "camera": "Macro close-up of a terminal window running a Rust script that filters environmental harmonics and decodes raw byte streams.",
+      "action": "Lines of hexadecimal data cascade down the screen at high speed as error-correction routines clean up the signal.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Kael gripping his headset mic tightly while tapping furiously on his mechanical keyboard.",
+      "action": "He checks the data integrity hash to ensure no packets are being corrupted by local acoustic interference from the street.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up on Kael's steady eyes reflecting the scrolling green code of the successful data reconstruction sequence.",
+      "action": "He exhales slowly, his expression tightening into a look of absolute concentration as the decryption buffer fills.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "intense, focused",
+      "text": "Got the carrier wave locked. Signal-to-noise ratio is razor thin, but the directional array is pulling it clean."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "cautious, urgent",
+      "text": "Watch the buffer, Kael. The acoustic path through the ventilation exhaust is bouncing off the sub-level concrete."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "confident, low",
+      "text": "Filtering out the reverberation now. Master key chunks are assembling. Keep holding your position."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "scene": 41,
+  "location": "Getaway Van",
+  "shots": [
+    {
+      "camera": "Medium shot of Kael hunched over his ruggedized laptop inside the dimly lit van, illuminated by flickering green terminal text.",
+      "action": "His fingers fly across the mechanical keyboard while his eyes dart across scrolling telemetry data feeds.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of the laptop screen displaying a tactical floor-plan map with red indicator blips converging on Sub-Level 4.",
+      "action": "Multiple armed operative icons rapidly close the distance toward Nyx's blinking position.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium-close shot of Kael snatching up his encrypted handheld radio, thumbing the transmit button.",
+      "action": "He leans in close to the mic, his face carved with intense focus and immediate urgency.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the van interior, showing monitors flashing warning lights as heavy rain drums relentlessly against the roof.",
+      "action": "Kael shifts the van into gear, revving the engine as he tracks the external security feeds.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on Kael's eyes reflecting the frantic red status lights of the vehicle's diagnostic dash.",
+      "action": "He grips the steering wheel tightly, jaw clenched as he awaits Nyx's radio response.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium tracking shot pushing in on Kael as he slams his foot onto the accelerator pedal, preparing to breach the garage gate.",
+      "action": "He locks his gaze on the subterranean parking camera feed, ready to move.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "urgent, warning",
+      "text": "Nyx, abort your current route. Tactical teams are moving down the main stairwell and blocking the west corridor."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "determined, steady",
+      "text": "You've got three squads converging on your position. Drop down to the sub-basement access ladder immediately\u2014I'm bringing the van to the lower exit."
+    }
+  ]
+}

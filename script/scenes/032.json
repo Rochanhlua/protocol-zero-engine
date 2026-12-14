@@ -1,0 +1,56 @@
+{
+  "scene": 32,
+  "location": "Air-Gapped Server Vault",
+  "shots": [
+    {
+      "camera": "Close-up on Nyx's gloved fingers carefully unspooling a miniature acoustic-optical transducer beacon from her tactical pouch.",
+      "action": "She inspects the magnetic base of the device, ensuring the micro-suction pad is clean and free of dust.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot facing the heavy metal cooling exhaust grille on the side of the primary server rack.",
+      "action": "Nyx presses the transducer firmly against the vibrating steel chassis right beside the high-RPM cooling fans.",
+      "duration": 11
+    },
+    {
+      "camera": "Macro close-up of the tiny status LED on the beacon flashing a steady green as it synchronizes with the fan harmonic frequencies.",
+      "action": "The device locks onto the natural resonance of the server cooling system, converting local data into modulated acoustic waves.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking down at Nyx's wrist-mounted terminal displaying local telemetry and battery status of the beacon.",
+      "action": "She taps a command sequence to initiate the side-channel data modulation protocol.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the vast server vault with the towering racks humming steadily under the cold blue lighting.",
+      "action": "Nyx steps back from the primary rack, keeping her eyes fixed on the security perimeter corridor entrance.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up on Nyx speaking quietly into her encrypted comms link while monitoring the status indicator on her rig.",
+      "action": "She signals Kael that the acoustic data bridge is fully operational and awaiting transmission.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "focused, low",
+      "text": "Transducer attached to the primary cooling exhaust. Resonance locked onto local fan harmonics."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "encouraging, sharp",
+      "text": "Copy that, Nyx. I'm picking up the acoustic carrier wave on my end now. Start the stream."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "calculating, calm",
+      "text": "Streaming root key byte streams now. Keep your audio filters tight, Kael\u2014there's background noise from the local grid."
+    }
+  ]
+}

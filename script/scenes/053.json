@@ -1,0 +1,62 @@
+{
+  "scene": 53,
+  "location": "Van Interior",
+  "shots": [
+    {
+      "camera": "Medium shot inside the dark van interior, lit entirely by the harsh blue luminescence of Kael's terminal.",
+      "action": "Kael leans over the central console, his fingers flying across the mechanical keyboard to parse the raw acoustic data streams.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on Nyx's hands as she carefully unwraps the blood-stained tactical wrap around her shoulder.",
+      "action": "She winces quietly, applying an antiseptic field pack to the graze before securing a fresh layer of medical tape.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking at Kael's ruggedized terminal screen displaying complex audio-frequency spectrum graphs.",
+      "action": "The waveforms oscillate wildly before snapping into a recognizable cryptographic signature block, revealing jagged decrypted hex values.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium close-up of Kael's face, etched with focus and rising concern as he reads the diagnostic readout.",
+      "action": "His eyes track down the terminal scroll lines, his jaw tightening as he uncovers an unexpected structural gap in the data.",
+      "duration": 11
+    },
+    {
+      "camera": "Two-shot of Nyx turning away from her makeshift first-aid kit to look directly at Kael over the console glow.",
+      "action": "She finishes securing her shoulder bandage and leans closer to the terminal, her expression hardening as she reads the bad news.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot of the cramped van interior, capturing the tense, shadowed atmosphere illuminated by the flickering screens.",
+      "action": "Kael hits a final execution command, bringing up a glowing global node map with a blinking red target pin.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "strained, resolute",
+      "text": "How much of the root certificate did we manage to salvage from the server vault?"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "grim, focused",
+      "text": "Eighty percent. But the master signing key is locked behind a real-time cryptographic seed. We don't have the full payload."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, inquisitive",
+      "text": "Where is the seed housed? They wouldn't leave it on the public cloud."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "analytical, urgent",
+      "text": "It's anchored at the Coastal Submarine Cable Station. The physical choke point for the entire global rollout."
+    }
+  ]
+}

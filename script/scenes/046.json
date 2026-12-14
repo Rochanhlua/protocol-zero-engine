@@ -1,0 +1,44 @@
+{
+  "scene": 46,
+  "location": "Underground Parking Garage",
+  "shots": [
+    {
+      "camera": "Medium tracking shot alongside the speeding getaway van as it surges across the slick concrete floor.",
+      "action": "The van slams through the entry arm barrier with a loud shatter of plastic, tires screaming against the floor.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle dynamic shot looking up at the front bumper of the van as it fishtails sharply across the lane.",
+      "action": "The vehicle drifts in a wide arc, positioning its heavy armored body directly between the recovering security guards and Nyx.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium close-up inside the van cab, focusing on Kael gripping the steering wheel with intense concentration.",
+      "action": "Kael slams his foot onto the brake and stomps the sliding door release button, opening an escape route for Nyx.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the garage floor showing the van forming a tactical steel wall against the perimeter pillars.",
+      "action": "Security guards begin to recover their vision, shouting commands and raising their rifles back toward the vehicle.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium-wide action shot from behind Nyx's covered position as she breaks cover toward the open van door.",
+      "action": "Nyx sprints across the remaining open pavement, her boots splashing through puddles as return fire pings off the van's side panels.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up shot of the sliding van door as Nyx dives headfirst into the cargo bay.",
+      "action": "A stray round clips the outer frame of the door as Kael immediately slams the vehicle into reverse and floors the accelerator.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "intense, urgent",
+      "text": "Door's open! Get in, Nyx, hold on!"
+    }
+  ]
+}

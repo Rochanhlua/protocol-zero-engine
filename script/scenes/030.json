@@ -1,0 +1,56 @@
+{
+  "scene": 30,
+  "location": "Vault Air-Lock",
+  "shots": [
+    {
+      "camera": "Wide establishing shot of the heavy, cylindrical air-lock chamber with thick steel bulkheads and frosted containment seals.",
+      "action": "Nyx steps through the outer antechamber door and pulls the massive inner hatch closed behind her, securing the manual locking wheel.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on the digital pressure-gauge panel mounted beside the inner vault seal, showing atmospheric stabilization levels.",
+      "action": "Nyx punches a manual purge sequence onto the keypad, initiating the sub-zero atmospheric equalization cycle.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Nyx standing rigidly as heavy overhead vents emit a deafening hiss of pressurized nitrogen gas.",
+      "action": "Frost rapidly forms along the edges of the steel seals and over the shoulders of her tactical jacket as the ambient temperature plunges.",
+      "duration": 12
+    },
+    {
+      "camera": "Macro close-up of the temperature readout dropping rapidly into negative digits, accompanied by blinking blue warning lights.",
+      "action": "Nyx checks her wrist terminal to monitor her suit's thermal regulators against the sub-zero drop.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder perspective looking toward the inner vault door as the heavy locking pins retract with a synchronized mechanical clunk.",
+      "action": "The thick insulation seal releases a final plume of dense white condensation into the cramped air-lock space.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot as the heavy inner vault door swings open, revealing the cavernous, blue-lit server core housing the primary root keys.",
+      "action": "Nyx adjusts her grip on her sidearm and steps past the threshold into the freezing core vault.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "focused, strained",
+      "text": "Initiating air-lock pressurization cycle. Ambient temperature is dropping fast."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "concerned, quiet",
+      "text": "Watch your thermal levels, Nyx. Sub-zero containment will drain your suit battery if you linger too long."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "steady, resolute",
+      "text": "Thermal regulators are holding. Inner vault seals are cycling open now."
+    }
+  ]
+}

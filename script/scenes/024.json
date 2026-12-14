@@ -1,0 +1,56 @@
+{
+  "scene": 24,
+  "location": "Aegis Tower Security Checkpoint",
+  "shots": [
+    {
+      "camera": "Medium tracking shot looking down a sterile, brightly lit security corridor lined with white composite panels and recessed LED strips.",
+      "action": "Nyx approaches a secondary security checkpoint flanked by floor-to-ceiling glass partitions and an automated optical scanning terminal.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up insert shot of the biometric optical scanner emitting a pulsed blue laser grid across the polished glass scanning plate.",
+      "action": "An automated voice prompt from the terminal requests identity verification, halting Nyx's advance.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder macro shot framing Nyx's hand as she pulls a hyper-realistic silicone fingerprint overlay from her inner pocket.",
+      "action": "She slips the custom prosthetic over her gloved index finger with practiced precision, matching the ridge patterns to the corporate database record.",
+      "duration": 12
+    },
+    {
+      "camera": "Low-angle close-up shot capturing Nyx pressing her index finger firmly onto the glowing blue optical scanner surface.",
+      "action": "The scanner pulses rapidly as internal algorithms cross-reference the synthetic dermal ridges against the master clearance registry.",
+      "duration": 11
+    },
+    {
+      "camera": "Insert shot of the scanner interface displaying a green verification checkmark accompanied by a dual-tone chime.",
+      "action": "The heavy electromagnetic sliding door ahead unlatches, releasing a soft pneumatic hiss as it retracts into the bulkhead.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium profile shot tracking Nyx as she steps briskly through the newly opened portal into the restricted service corridor beyond.",
+      "action": "She exhales slowly, adjusting the strap of her maintenance bag before disappearing around a reinforced concrete corner.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "low, tense, warning",
+      "text": "Biometric checkpoint coming up at five meters. Optical scanner is tied directly to the HR database."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "steady, focused",
+      "text": "Silicone overlay is seated. Handing the sensor my engineered prints now."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "relieved, approving",
+      "text": "Match confirmed by local subnet. Door unlocked. You're clear into the restricted zone."
+    }
+  ]
+}

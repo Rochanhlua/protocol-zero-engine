@@ -1,0 +1,50 @@
+{
+  "scene": 79,
+  "location": "Rocky Coastline Pier",
+  "shots": [
+    {
+      "camera": "Wide shot of the churning dark ocean crashing against the jagged concrete pillars of the coastal landing pier under a heavy rain.",
+      "action": "Wind whips across the water as foam sprays violently over the slick metal decking.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot of Kael and Nyx rushing down an exterior maintenance ladder attached to the side of the towering concrete pier.",
+      "action": "Nyx favors her wounded shoulder slightly as she descends rapidly, while Kael follows close behind with their rugged gear packs.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of a small, sleek black sea skiff bobbing aggressively on the heavy swells, secured to a rubber mooring bumper.",
+      "action": "The engine idles with a low, muffled hum as salt spray coats its carbon-fiber hull.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Kael jumping down into the rocking hull of the skiff, instantly grabbing the steering console to stabilize the craft.",
+      "action": "He reaches up a steady hand to help guide Nyx down safely into the bouncing vessel.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Nyx pulling the manual mooring release cord, snapping the heavy nylon tether free from the pier cleat.",
+      "action": "The skiff surges forward instantly as Kael throttles up the electric-hybrid outboard motor.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide tracking shot from behind the skiff as it cuts a sharp wake through the dark coastal waters, rocketing away from the looming station toward the open sea.",
+      "action": "The red and white emergency lights of the facility rapidly shrink into the distance against the stormy horizon.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "relieved, breathless",
+      "text": "Coast is clear behind us. Cast off before the harbor patrol realizes we took their only escape route."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "determined, calm",
+      "text": "Hold on tight. We're heading straight into the shipping lanes\u2014radar won't pick us up in the swell."
+    }
+  ]
+}

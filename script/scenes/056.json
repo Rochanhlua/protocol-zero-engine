@@ -1,0 +1,56 @@
+{
+  "scene": 56,
+  "location": "Aegis Command Center",
+  "shots": [
+    {
+      "camera": "Wide shot of the cavernous Aegis Command Center, dominated by giant curved holographic displays showing global network telemetry.",
+      "action": " technicians rush between workstations under stark white emergency lighting, their faces tense and flushed.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium close-up of Director Vance standing before the central display, his expression cold and unyielding.",
+      "action": "Vance folds his arms behind his back, staring intently at a countdown clock ticking down rapidly.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of the main command console showing the global firmware deployment schedule highlighted in flashing crimson.",
+      "action": "A system administrator clicks a confirmation prompt to bypass routine safety verification checks.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot from behind Vance, looking toward the sprawling network status map of the globe.",
+      "action": "Node lights turn green across multiple continents as the deployment window forcibly advances.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Vance turning slightly toward a senior tactical officer standing beside him.",
+      "action": "Vance issues a curt, definitive hand gesture, signaling zero tolerance for further delays or failures.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up of Vance's cold, calculated eyes reflecting the harsh blue light of the accelerated deployment timer.",
+      "action": "He delivers his final order with absolute authority, sealing the fate of the network.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Director Vance",
+      "voice_id": "bm_george",
+      "emotion": "cold, authoritarian",
+      "text": "Advance the global firmware rollout by twelve hours. I want every terminal, every router, and every node updated before they can mount another interference attempt."
+    },
+    {
+      "speaker": "Tactical Officer",
+      "voice_id": "am_fenrir",
+      "emotion": "nervous, compliant",
+      "text": "Sir, bypassing the secondary validation phase risks system instability across regional hubs."
+    },
+    {
+      "speaker": "Director Vance",
+      "voice_id": "bm_george",
+      "emotion": "cold, ruthless",
+      "text": "Instability is preferable to exposure. Execute the sequence now."
+    }
+  ]
+}

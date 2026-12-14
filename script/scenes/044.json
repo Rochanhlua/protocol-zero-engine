@@ -1,0 +1,44 @@
+{
+  "scene": 44,
+  "location": "Getaway Van",
+  "shots": [
+    {
+      "camera": "Medium shot inside the claustrophobic cabin of the getaway van, illuminated by the harsh glow of dashboard displays.",
+      "action": "Kael slams his hands onto the custom console, typing a rapid sequence of commands into his ruggedized terminal.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up macro shot of a physical toggle switch being brutally flipped upward, triggering a flashing amber override light.",
+      "action": "A digital countdown flashes on the screen as the override protocol initiates against the garage firewall.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide exterior shot of the heavily reinforced garage entrance gate, glowing under red security strobes.",
+      "action": "A warning siren shrieks as the automated terminal interface flashes a simulated hazardous chemical spill warning across the facility grid.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle tracking shot focusing on the heavy steel entry barrier arm as it automatically retracts and locks open.",
+      "action": "Red safety lights blink furiously, signaling a high-priority environmental containment override across the garage sector.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium-close shot of Kael gripping the steering wheel with intense focus, his knuckles white.",
+      "action": "He stomps the accelerator down to the floorboards, revving the engine into a deafening roar.",
+      "duration": 12
+    },
+    {
+      "camera": "Dynamic front-facing shot of the van's heavy front bumper lunging forward out of the shadows.",
+      "action": "The vehicle leaps across the concrete expanse, tires screeching as it charges directly toward the open security gate.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "intense, calculating",
+      "text": "Injecting the hazardous spill override into the local access controller. Gate's coming up now\u2014hold on!"
+    }
+  ]
+}

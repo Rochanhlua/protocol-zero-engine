@@ -1,0 +1,56 @@
+{
+  "scene": 74,
+  "location": "Central Core Terminal",
+  "shots": [
+    {
+      "camera": "Close-up of Kael's fingers rapidly executing the final command on the terminal keyboard.",
+      "action": "Kael hits the Enter key, triggering the irreversible cryptographic revocation payload across the local subnet.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Director Vance drawing a sidearm from his tactical holster on the catwalk.",
+      "action": "Vance levels his weapon at the terminal below, his face twisted in cold fury.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the server core vault as emergency klaxons pulse a blinding red strobe.",
+      "action": "Tactical guards raise their rifles on Vance's silent command, preparing to open fire.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Nyx on the upper gantry drawing a heavy smoke canister from her tactical belt.",
+      "action": "Nyx pulls the safety pin with her teeth and hurls the canister directly into the center of the guard formation.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium close-up of Kael watching the terminal screen as the progress bar hits 100%.",
+      "action": "A final success prompt flashes green before the entire system locks down permanently.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide tracking shot as thick white smoke erupts across the lower level, obscuring the guards.",
+      "action": "Kael drops low behind the reinforced server rack, diving out of the line of fire.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Director Vance",
+      "voice_id": "bm_george",
+      "emotion": "cold, lethal",
+      "text": "You've just signed your own death warrant. Terminate them."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "urgent, tense",
+      "text": "Nyx, now! Pull the pin!"
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, adrenaline-fueled",
+      "text": "Smoke deployed! Move, Kael, move!"
+    }
+  ]
+}

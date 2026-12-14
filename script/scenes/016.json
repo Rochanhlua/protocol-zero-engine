@@ -1,0 +1,62 @@
+{
+  "scene": 16,
+  "location": "Safe House Workshop",
+  "shots": [
+    {
+      "camera": "Medium close-up framing Kael's profile against the ambient phosphor glow of the dual CRT monitor bank.",
+      "action": "Kael runs a sandboxed test daemon, pairing the extracted Aegis firmware root with a simulated live TLS 1.3 handshake to trace key generation behaviour.",
+      "duration": 11
+    },
+    {
+      "camera": "High-angle screen insert over Kael's shoulder focusing on the sandboxed network analyzer and terminal trace logs.",
+      "action": "The terminal steps through the cryptographic exchange, revealing an intentional entropy bias that forces the session key to mirror a hardcoded Aegis derivation seed.",
+      "duration": 12
+    },
+    {
+      "camera": "Extreme close-up of Kael's eyes reflecting scrolling disassembly code, his expression darkening with grim realization.",
+      "action": "Kael pauses on a routine labelled 'sys_escrow_forward', watching the mock cipher suite quietly duplicate the private master secret into a covert packet header.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle tracking shot gliding past diagnostic hardware modules, breadboards, and blinking packet analyzer LEDs on the workbench.",
+      "action": "The sandboxed test stream completes instantly; the monitor spits out the mock encrypted packet alongside an unencrypted plaintext replica with zero latency penalty.",
+      "duration": 12
+    },
+    {
+      "camera": "Tight macro focus on the terminal output as a summary banner populates across the green-tinted CRT glass.",
+      "action": "The screen flashes 'GLOBAL INSPECTION HOOK VERIFIED: PASSIVE DECRYPTION ENABLED', confirming universal interception capability across any network adopting the standard.",
+      "duration": 11
+    },
+    {
+      "camera": "Pull-back medium shot showing Kael stepping back from the glow, reaching for a secondary ruggedized comms slate on the metal table.",
+      "action": "Kael opens an encrypted terminal prompt, entering a localized mesh alias for Nyx as he grabs his jacket and prepares to move.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "analytical, tense murmur",
+      "text": "Simulating the TLS handshake against the extracted root certificate. Let's see how the key exchange negotiates."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "chilled, horrified realization",
+      "text": "The pseudorandom generator isn't random. It's mathematically biased to mirror an Aegis master seed... completely undetectable to the user."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "grave, quiet fury",
+      "text": "Every HTTPS tunnel, banking portal, private message... unsealed in real time without raising a single flag."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "urgent, resolute",
+      "text": "They murdered Vex to protect this rollout. I can't dismantle an air-gapped system alone... I need Nyx."
+    }
+  ]
+}

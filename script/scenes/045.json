@@ -1,0 +1,44 @@
+{
+  "scene": 45,
+  "location": "Underground Parking Garage",
+  "shots": [
+    {
+      "camera": "Dynamic low-angle tracking shot moving rapidly across the slick, oil-stained concrete floor of the underground garage.",
+      "action": "Nyx drops hard onto the pavement, rolling into a tactical slide behind a thick structural support pillar as concrete chips fly.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of heavily armed Aegis security guards positioned around the surrounding perimeter pillars, muzzle flashes strobing in the gloom.",
+      "action": "Automatic weapons chatter aggressively, sending a lethal stream of high-velocity rounds tearing through the parking structure.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up macro shot of concrete dust exploding off the edge of Nyx's cover as a barrage of rounds impacts inches from her boots.",
+      "action": "Nyx draws a compact non-lethal defense projector from her tactical rig, her eyes scanning the crossfire with razor focus.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot from Nyx's perspective looking out across the open garage lane toward the advancing security detail.",
+      "action": "She fires a compressed flash-charge directly into the ceiling HVAC conduits, triggering a blinding burst of white-out illumination.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the subterranean parking tier bathed in the intense, disorienting glare of the tactical flash-charge.",
+      "action": "Security guards stagger backward, temporarily blinded and raising their arms to shield their eyes from the explosive light.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium-wide tracking shot rushing alongside the roaring getaway van as it powers deeper into the garage core.",
+      "action": "The van drifts violently around a concrete pillar, its heavy tires smoking against the floor as it searches for Nyx's position.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "sharp, urgent",
+      "text": "Suppressing fire on the east pillar! Kael, I'm exposed, get this van moving!"
+    }
+  ]
+}

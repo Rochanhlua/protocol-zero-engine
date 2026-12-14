@@ -1,0 +1,56 @@
+{
+  "scene": 69,
+  "location": "Central Core Terminal",
+  "shots": [
+    {
+      "camera": "Close-up of the central terminal screen displaying active command-line output with live packet routing data.",
+      "action": "Kael's fingers fly across the mechanical keyboard, executing a series of low-level privilege escalation scripts.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Kael focused intensely on the multi-monitor display array, sweat beading on his forehead.",
+      "action": "Lines of Rust code compile in real-time, flashing green across the screen as the interface establishes root access.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking down at the hardware interface plugged directly into the station's fiber-optic router.",
+      "action": "Status indicator lights pulse rapidly, confirming data is flowing through the custom tap into the core network.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the server core, emphasizing the scale of the facility as warning klaxons begin to spin slowly.",
+      "action": "The ambient blue lighting of the server racks shifts to an amber alert state, indicating unauthorized core tampering.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium close-up of Kael hitting the enter key with deliberate finality.",
+      "action": "A primary handshake verification prompt flashes on screen, turning from amber to solid operational green.",
+      "duration": 12
+    },
+    {
+      "camera": "Dynamic push-in on Kael's face as he monitors the status output scrolling past on the main console.",
+      "action": "He takes a slow, steadying breath, confirming that the hardware interface has successfully hooked into the core routing daemon.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "intense, focused",
+      "text": "Interface locked into the root optical router. Injecting the kernel bypass payload now."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "tense, warning",
+      "text": "Hurry, Kael. The security alarms are tripping across the entire sector!"
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "relieved, resolute",
+      "text": "Got it. We have administrative control. Setting up the revocation sequence."
+    }
+  ]
+}

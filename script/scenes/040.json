@@ -1,0 +1,50 @@
+{
+  "scene": 40,
+  "location": "Air-Gapped Server Vault",
+  "shots": [
+    {
+      "camera": "Medium shot of Nyx kneeling in front of the heavy vault access panel with blue warning sparks illuminating her face.",
+      "action": "She pulls a compact thermite torch canister from her side pouch, twisting the ignition valve with a quick snap.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of the torch nozzle igniting into a blinding white-hot flame, casting harsh shadows across the frosty floor.",
+      "action": "Nyx jams the burning tip directly into the center of the reinforced steel pressure release valve.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide tracking shot looking down from the vaulted ceiling as thick white smoke and brilliant sparks erupt from the lock mechanism.",
+      "action": "Molten slag drips onto the floor while the heavy steel housing glows cherry-red under extreme heat.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium-close shot of Nyx bracing her combat boot against the scorched frame, gripping the manual override lever.",
+      "action": "She strains with all her weight, muscles tensing as she forces the melted locking pins out of alignment.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on the massive hydraulic bolts snapping under pressure, releasing a deafening hiss of compressed air.",
+      "action": "Frost and fog burst outward from the seals as the heavy door swings ajar by a few inches.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium action shot of Nyx wrenching the vault door open completely and dashing into the shadowy corridor beyond.",
+      "action": "She shoulders her gear pack, breaking into a rapid tactical sprint as emergency alarms continue to wail overhead.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "strained, intense",
+      "text": "Mag-lock is fused solid. Breaking out the thermal kit to force the manual release."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "relieved, urgent",
+      "text": "Valve is blown. I'm through the seal and heading for the service exit now."
+    }
+  ]
+}

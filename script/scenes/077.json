@@ -1,0 +1,50 @@
+{
+  "scene": 77,
+  "location": "Central Core Terminal",
+  "shots": [
+    {
+      "camera": "Medium close-up of Kael standing over the main distribution terminal, bathed in the soft glow of the monitor.",
+      "action": "Kael's fingers fly across the mechanical keyboard, entering the final broadcast sequence to push the evidence.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of the screen displaying a terminal interface with real-world Rust networking logic and RFC 5737 dummy IPs.",
+      "action": "Text reads: `cargo run --release --bin publish_backdoor_proof --target 192.0.2.145:443` as data packets stream outwards.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide shot of the server core room as massive display arrays along the upper walls instantly update.",
+      "action": "Thousands of public mirror nodes and regulatory watchdog feeds flash green, accepting the cryptographic payload.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Nyx leaning against a support pillar, keeping watch while holding a encrypted relay transmitter.",
+      "action": "Nyx watches the data upload complete on a handheld screen, offering a brief, relieved nod to Kael.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael's face, reflected in the blinding white text of the successful global broadcast log.",
+      "action": "He takes a slow, steady breath as the weight of the moment finally settles over him.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide tracking shot pulling back from the terminal as emergency red lights give way to steady white work lights.",
+      "action": "The broadcast signal locks in across the global internet grid, sealing Aegis's fate permanently.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "determined, resolute",
+      "text": "The backdoor proof is live. Every mirror node, every regulatory board, every developer on the planet just received the raw telemetry."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "relieved, sharp",
+      "text": "There's no burying this in red tape anymore, Kael. It's out in the open for good."
+    }
+  ]
+}

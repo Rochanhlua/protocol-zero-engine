@@ -1,0 +1,56 @@
+{
+  "scene": 9,
+  "location": "Night Metro Station",
+  "shots": [
+    {
+      "camera": "Slow descending low-angle tracking shot beneath cracked industrial tile archways leading onto the deserted underground platform.",
+      "action": "Kael steps down the salt-stained concrete steps, his boots barely making a sound against the damp ground while a single overhead fluorescent fixture buzzes erratically.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide panoramic tracking shot along the curved edge of the empty subway platform, framing steel rails slick with seepage and grease.",
+      "action": "Distant tunnel rumblings echo down the tube; an analog departure board flickers with dead amber pixels while condensation drips steadily into track drainage culverts.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium profile tracking shot following Kael as he maneuvers past a sequence of heavy hexagonal structural pillars clad in discolored white subway tiles.",
+      "action": "Kael keeps one hand inside his coat near a compact spectrum detector, his eyes systematically checking sightlines, blind spots, and ceiling-mounted CCTV dome covers.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot framing a heavy pillar as a disheveled figure steps abruptly out from the shadows into the sickly yellow tube light.",
+      "action": "Vex emerges, shivering inside an oilskin trench coat, gray stubble lining his hollow face, clutching a battered satchel against his ribs with white-knuckled tension.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium two-shot capturing the tense standstill between Kael and Vex amidst the cavernous concrete subway hall.",
+      "action": "Kael freezes, his shoulders dropping slightly in recognition, while Vex dartingly scans the empty escalators and the dark tunnel mouth behind Kael.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up cut between Vex's bloodshot, hyper-vigilant eyes and Kael's stoic, analytical expression beneath the low platform brim.",
+      "action": "Vex steps closer, his breath ragged, pulling his collar tighter as the ambient sound of ventilation fans groans through the subterranean station.",
+      "duration": 11
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Vex",
+      "voice_id": "am_michael",
+      "emotion": "paranoid and breathless",
+      "text": "Tell me you didn't carry a live handset. Tell me you didn't ping off a municipal eNodeB tower coming down."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "calm and reassuring",
+      "text": "RF-shielded pocket, cold boot since eighteen hundred. We're completely off-grid, Vex. What's happening?"
+    },
+    {
+      "speaker": "Vex",
+      "voice_id": "am_michael",
+      "emotion": "urgent and raspy",
+      "text": "The forty-two millisecond anomaly in the Aegis networking stack. You thought it was a timing leak. It isn't a leak, Kael... it's a deliberate synchronization hook."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "scene": 49,
+  "location": "City Streets",
+  "shots": [
+    {
+      "camera": "Wide-angle tracking shot of the van tearing through a slick downtown intersection, water splashing high off the tires.",
+      "action": "The van drifts slightly around a corner, narrowly avoiding a stalled delivery truck before straightening out.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium interior shot focusing on Nyx as she tears open a sterile packaging pouch of surgical wrap with her teeth.",
+      "action": "She presses a gauze pad directly against her bleeding shoulder, wincing sharply under the harsh dashboard light.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up shot of Kael's hands gripping the steering wheel tightly, knuckles white as he maneuvers through heavy traffic.",
+      "action": "His eyes dart between the side mirrors and the wet road ahead, dodging stray obstacles.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder medium shot inside the cabin showing Nyx wrapping the elastic bandage firmly around her torso.",
+      "action": "She secures the medical tape with a sharp tug, biting back a groan of pain.",
+      "duration": 11
+    },
+    {
+      "camera": "Low-angle exterior shot of the van surging past towering skyscrapers under a relentless downpour.",
+      "action": "Headlights reflect brilliantly off the metallic body panels as the vehicle races toward the industrial outskirts.",
+      "duration": 12
+    },
+    {
+      "camera": "Interior close-up of Nyx exhaling slowly, leaning back against the passenger headrest as she catches her breath.",
+      "action": "She drops the empty medical wrappers into the floor well and inspects the rearview mirror for pursuit.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "gritting teeth through pain",
+      "text": "Hold still... just need to tie off this pressure wrap before we hit the highway."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "urgent, watchful",
+      "text": "Hang in there, Nyx. Traffic is thinning out. We'll be off the main grid in two minutes."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "scene": 23,
+  "location": "Aegis Tower Lobby",
+  "shots": [
+    {
+      "camera": "Wide tracking shot looking down a cavernous, polished black marble atrium reflecting pulsing white corporate architectural lights, where security turnstiles line the far wall.",
+      "action": "Nyx strides through the grand revolving glass doors of Aegis Tower, carrying her maintenance toolbag with an air of practiced corporate authority.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium profile tracking shot following Nyx as she approaches the central bank of high-security optical turnstiles.",
+      "action": "She keeps her posture rigidly professional, ignoring the armored security guards stationed beside the perimeter barriers.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up insert shot of Nyx's gloved hand pressing her cloned corporate maintenance badge against the optical RFID reader panel.",
+      "action": "The reader flashes a sharp green LED indicator, and the motorized stainless-steel barrier arms snap open with a mechanical click.",
+      "duration": 12
+    },
+    {
+      "camera": "Low-angle medium shot of a corporate security supervisor watching Nyx from an elevated observation desk above the lobby.",
+      "action": "The supervisor glances down at a glowing monitoring tablet, dismissing Nyx as just another routine off-hours maintenance contractor.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking past Nyx as she passes through the open turnstile and heads directly toward the service elevator banks.",
+      "action": "She steps briskly past a towering digital display loop broadcasting Aegis's global TLS network upgrade campaign, blending seamlessly into the architectural geometry.",
+      "duration": 11
+    },
+    {
+      "camera": "Interior tight shot framing Kael's eyes illuminated by the cold amber glow of his ruggedized terminal inside the getaway van parked three blocks away.",
+      "action": "Kael taps a rapid command sequence into his laptop, routing proxy packets to confirm Nyx's active badge handshake across the internal network subnet.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "low, focused, analytical",
+      "text": "RFID handshake cleared primary ingress. Your badge id is echoing cleanly on the lobby subnet."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "whispered, calm, hyper-aware",
+      "text": "Copy that. Passing turnstiles now. Security isn't even looking up from their consoles."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "calculating, steady",
+      "text": "Maintain your pace toward the freight elevator bank. Sub-level two biometric checkpoint is fifty meters ahead."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "scene": 43,
+  "location": "Aegis Sub-Level Maintenance Shaft",
+  "shots": [
+    {
+      "camera": "High-angle vertical shot looking down into a dark, claustrophobic industrial utility shaft filled with vertical pipes and thick cabling.",
+      "action": "Nyx drops hard through the open access hatch, grabbing onto a vertical ladder rung to break her fall.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium-close shot facing upward from inside the shaft as stray bullets punch through the metal rim above.",
+      "action": "Sparks rain down around Nyx's shoulders as she lets go of the ladder and slides down a grease-slicked conduit.",
+      "duration": 11
+    },
+    {
+      "camera": "Dynamic side tracking shot moving alongside Nyx as she plummets through the vertical maze of infrastructure.",
+      "action": "She slams her booted heels against a junction box to redirect her trajectory, dodging a massive bundle of high-voltage lines.",
+      "duration": 11
+    },
+    {
+      "camera": "Wide low-angle shot at the base of the utility shaft where it opens up into the sub-basement parking tier.",
+      "action": "Nyx bursts out of the lower chute, tucking into a rolling landing on the cold concrete floor.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium shot of Nyx springing back to her feet, checking her tactical gear and gripping her sidearm.",
+      "action": "She sprints across the shadow-drenched garage toward the flickering glow of the exit ramps.",
+      "duration": 12
+    },
+    {
+      "camera": "Close-up tracking shot on Kael's comms receiver glowing on his wrist rig inside the waiting van.",
+      "action": "Static crackles over the audio feed as Nyx's voice cuts through the background hum of revving engines.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "strained, focused",
+      "text": " Down the maintenance chute. I'm hitting the sub-basement parking tier now."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "urgent, resolute",
+      "text": "Copy that, Nyx. Get to the rendezvous pillar. I'm bringing the van right to you."
+    }
+  ]
+}

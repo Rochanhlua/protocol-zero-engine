@@ -1,0 +1,56 @@
+{
+  "scene": 31,
+  "location": "Air-Gapped Server Vault",
+  "shots": [
+    {
+      "camera": "Wide establishing shot of the vast, subterranean server vault filled with towering, frosted server racks glowing with cold blue LEDs.",
+      "action": "Nyx steps out of the air-lock, her boots crunching lightly on frost-covered grating as she scans the cavernous, isolated facility.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium tracking shot moving alongside Nyx as she navigates between rows of heavy, monolithic hardware mainframes.",
+      "action": "She verifies the complete absence of active network cables, confirming the absolute physical air-gap of the entire server cluster.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up on a heavy braided steel fiber line terminated with thick, military-grade dummy plugs and zero active transceivers.",
+      "action": "Nyx runs a gloved hand along the isolated conduit, noting the absolute lack of external data leakage paths.",
+      "duration": 11
+    },
+    {
+      "camera": "Over-the-shoulder shot looking toward the central master server rack, marked with heavy Aegis corporate plating and tamper-evident seals.",
+      "action": "Nyx approaches the primary rack housing the root signing keys, pulling a diagnostic tool from her tactical vest.",
+      "duration": 11
+    },
+    {
+      "camera": "Macro close-up of an analog status indicator needle pinned firmly against the zero-traffic baseline on the main power console.",
+      "action": "The needle vibrates slightly under the constant hum of heavy internal cooling fans running on local closed-loop power.",
+      "duration": 12
+    },
+    {
+      "camera": "Medium shot of Nyx tapping her encrypted radio comms unit while staring up at the towering expanse of server architecture.",
+      "action": "She confirms her position to Kael, readying the acoustic-optical transducer beacon for deployment.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "analytical, confident",
+      "text": "I'm inside the primary server core. Confirming absolute physical air-gap. Zero network transceivers active."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "focused, warning",
+      "text": "Good. That means no remote telemetry, but it also means our extraction window relies entirely on local side-channels."
+    },
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "determined, quiet",
+      "text": "Understood. Locating the central signing rack now. Setting up the transducer."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "scene": 52,
+  "location": "Abandoned Industrial Siding",
+  "shots": [
+    {
+      "camera": "Wide establishing shot of an abandoned industrial rail yard under a heavy, rust-stained steel overhang.",
+      "action": "The van drifts smoothly into the shadows, its tires crunching over loose gravel before coming to a complete stop beneath the corrugated metal roof.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up of Kael's hand reaching up to the overhead console and flipping the master power switch down.",
+      "action": "The dashboard lights fade, plunging the van's interior into a dim, quiet twilight illuminated only by the faint glow of the terminal screens.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium exterior shot looking past the rusted skeleton of an old boxcar toward the van parked deep in the shadows.",
+      "action": "Above the railway siding, two Aegis pursuit drones sweep past the overhang, their searchlights cutting erratic arcs through the driving rain.",
+      "duration": 11
+    },
+    {
+      "camera": "Close-up interior shot of Nyx's face, illuminated by the cold blue light of a diagnostic handheld device.",
+      "action": "She watches the drone searchlights sweep overhead, her expression tight and calculating as she listens to the rotors fade into the distance.",
+      "duration": 11
+    },
+    {
+      "camera": "Medium interior shot of Kael leaning back against the driver's seat, letting out a long, measured breath.",
+      "action": "He powers down the primary transmission deck and detaches the ruggedized cable from the diagnostic interface.",
+      "duration": 12
+    },
+    {
+      "camera": "Wide shot of the van parked motionless beneath the decaying rail siding as the heavy rain drums rhythmically against the roof.",
+      "action": "The red tail lights blink off, leaving the vehicle entirely blended into the dark, industrial decay of the yard.",
+      "duration": 12
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "Nyx",
+      "voice_id": "af_bella",
+      "emotion": "guarded, low",
+      "text": "They've lost our trail in the old rail district. Cut the remaining transponders."
+    },
+    {
+      "speaker": "Kael",
+      "voice_id": "am_adam",
+      "emotion": "exhausted, analytical",
+      "text": "Radio silence confirmed. Let's see what we pulled from the acoustic dump before Vance moves his timeline up."
+    }
+  ]
+}
